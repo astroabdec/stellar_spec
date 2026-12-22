@@ -1,0 +1,27 @@
+# Local planning, downloaded spectra and generated previews
+/TODO.local.md
+/.local/
+/downloads/
+/build/
+/site/
+Sun_HARPS_*.txt
+Sun_HARPS_*.txt.gz
+Sun_HARPS_*.fits.gz
+Sun_synthetic_*.txt
+Sun_synthetic_*.txt.gz
+Sun_synthetic_*.fits.gz
+
+# Local Python and notebook state
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.env
+.env.local
+
+# Editor and desktop files
+.DS_Store
+Thumbs.db
+*.swp
+*~

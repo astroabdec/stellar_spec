@@ -1,0 +1,118 @@
+# 中英术语表
+
+按英文词或缩写查找。公式中 $\ln$ 表示自然对数， $\log_{10}$ 表示常用对数， $\exp(x)=e^x$。 $\Delta$ 常表示两个值之差， $\delta$ 常表示小改变量，帽号如 $\hat v$ 表示估计值。 $\propto$ 表示成正比， $\simeq$ 表示近似相等。上下文会决定同一个字母的含义，例如 $g$ 在恒星参数里是重力加速度，在原子能级表里是统计权重。
+
+| 英文与缩写                                | 中文           | 查阅                              |
+| ----------------------------------------- | -------------- | --------------------------------- |
+| Abundance                                 | 元素丰度       | [丰度标度](parameters/elemental_abundances.md) |
+| Air / vacuum wavelength | 空气波长与真空波长 | [统一波长标度](analysis/frames.md) |
+| Alpha-shape Fitting to Spectrum, AFS | α 形状光谱拟合 | [从上边界选背景点](analysis/afs.md) |
+| Autocorrelation | 自相关 | [模板和自身比较](analysis/broadening_function.md) |
+| Barycentric correction | 太阳系质心修正 | [速度参考系](analysis/frames.md) |
+| Benchmark star | 基准星 | [对照光谱](resources/benchmarks.md) |
+| Blaze function | 闪耀函数 | [谱级内的仪器响应](analysis/afs.md) |
+| Blend | 混合线 | [分辨邻线](basics/identification.md) |
+| Boltzmann distribution | 玻尔兹曼分布 | [同一电离级的能级布居](physics/populations.md) |
+| Broadening function, BF | 展宽函数 | [不同速度的模板各占多少](analysis/broadening_function.md) |
+| Chi-square | 卡方 | [误差加权的残差平方和](analysis/fitting.md) |
+| Column density | 柱密度 | [沿光路累积的粒子数面密度](analysis/abundance.md) |
+| Continuum                                 | 连续谱         | [物理背景](basics/continuum.md) |
+| Continuum normalization | 连续谱归一化 | [用窗口估计背景](analysis/normalization.md) |
+| Convolution | 卷积 | [加权叠加平移后的轮廓](physics/broadening.md) |
+| Covariance | 协方差 | [两个量怎样一起变化](analysis/uncertainties.md) |
+| Cross-correlation function, CCF | 互相关函数 | [相似程度随位移怎样变化](analysis/ccf.md) |
+| Curve of growth                           | 生长曲线       | [从线强到丰度](analysis/abundance.md) |
+| Data reduction | 数据归算 | [检查观测产品](analysis/quality.md) |
+| Degrees of freedom | 自由度 | [拟合后剩余的独立约束](analysis/fitting.md) |
+| Departure coefficient | 偏离系数 | [实际布居与 LTE 布居之比](physics/lte.md) |
+| dex | 十进对数差的单位 | [从对数差换算倍数](parameters/elemental_abundances.md) |
+| Effective temperature | 有效温度 | [测温方法](parameters/temperature.md) |
+| Equivalent width, EW                      | 等效宽度       | [定义与测量](analysis/equivalent_width.md) |
+| Excitation | 激发 | [能级布居](physics/populations.md) |
+| Fast Fourier transform, FFT | 快速傅里叶变换 | [加速互相关计算](resources/README.md) |
+| FITS | 灵活图像传输系统 | [文件头与坐标](basics/files.md) |
+| Full width at half maximum, FWHM | 半高全宽 | [线形测量](basics/identification.md) |
+| Ionization | 电离 | [电离平衡](physics/populations.md) |
+| Jacobian matrix | 雅可比矩阵 | [每个像素对各参数的响应](analysis/responses.md) |
+| Level population | 能级布居 | [处于某个能级的粒子数](physics/populations.md) |
+| Likelihood | 似然 | [固定观测后比较参数](analysis/fitting.md) |
+| Limb darkening | 临边昏暗 | [日面边缘为什么较暗](physics/atmosphere.md) |
+| Line broadening | 谱线展宽 | [线宽和面积](physics/broadening.md) |
+| Line identification | 谱线辨认 | [钠双线](basics/identification.md) |
+| Line list | 线表 | [原子与分子线表](resources/line_lists.md) |
+| Line spread function, LSF | 仪器线扩散函数 | [仪器展宽](basics/resolution.md) |
+| Local thermodynamic equilibrium, LTE | 局部热动平衡 | [适用条件](physics/lte.md) |
+| Local regression, LOESS | 局部回归 | [在每个波长附近拟合](analysis/afs.md) |
+| Macroturbulence | 宏观湍流 | [轮廓卷积](parameters/turbulence.md) |
+| Mask | 掩膜 | [选择参与比较的点](analysis/quality.md) |
+| Maximum likelihood estimation, MLE | 最大似然估计 | [互相关峰的统计解释](analysis/ccf.md) |
+| Metallicity                               | 金属丰度       | [丰度标度](parameters/metallicity.md) |
+| Microturbulence | 微观湍流 | [强弱线检验](parameters/turbulence.md) |
+| Model atmosphere | 模型大气 | [选择网格](resources/atmospheres.md) |
+| NLTE abundance correction | 非局部热动平衡丰度修正 | [检查修正量的符号和标度](physics/lte.md) |
+| Non-local thermodynamic equilibrium, NLTE | 非局部热动平衡 | [丰度修正](physics/lte.md) |
+| Optical depth | 光学深度 | [光能穿过多远](physics/transfer.md) |
+| Oscillator strength | 振子强度 | [读线表](resources/line_lists.md) |
+| Parameter degeneracy | 参数简并 | [不同参数组合给出相似的谱](analysis/responses.md) |
+| Partition function | 配分函数 | [把能级权重换成粒子比例](physics/populations.md) |
+| Projected rotational velocity | 投影自转速度 | [倾角](parameters/rotation.md) |
+| Radial velocity, RV | 视向速度 | [多普勒位移](parameters/radial_velocity.md) |
+| Radiative transfer | 辐射转移 | [吸收与发射](physics/transfer.md) |
+| Reduced chi-square | 约化卡方 | [每个自由度分到的卡方](analysis/fitting.md) |
+| Residual | 残差 | [观测减模型](analysis/fitting.md) |
+| Resolving power, R | 分辨本领 | [分辨单元](basics/resolution.md) |
+| Saha equation | 萨哈方程 | [相邻电离级的粒子数比](physics/populations.md) |
+| Signal-to-noise ratio, S/N | 信噪比 | [识别噪声](basics/resolution.md) |
+| Solar reference abundances                | 太阳参考丰度   | [换算零点](parameters/elemental_abundances.md) |
+| Source function | 源函数 | [气层的发射](physics/transfer.md) |
+| Spectral synthesis | 光谱合成 | [模型与拟合](analysis/fitting.md) |
+| Statistical equilibrium | 统计平衡 | [能级的流入与流出](physics/lte.md) |
+| Stellar atmosphere | 恒星大气 | [光的来源](physics/atmosphere.md) |
+| Stellar spectrum                          | 恒星光谱       | [如何读谱](basics/spectrum.md)    |
+| Surface gravity | 表面重力 | [压强与电离](parameters/gravity.md) |
+| Telluric absorption | 地球大气吸收 | [质量检查](analysis/quality.md) |
+| Template | 模板光谱 | [作为位移参照的光谱](parameters/radial_velocity.md) |
+| Uncertainty | 不确定度 | [测量误差](analysis/uncertainties.md) |
+| Voigt profile | 沃伊特轮廓 | [高斯和洛伦兹轮廓的卷积](physics/broadening.md) |
+| Weighted least squares | 加权最小二乘 | [按各点精度拟合](analysis/fitting.md) |
+
+## 符号与宽度
+
+| 符号 | 可能含义 |
+| --- | --- |
+| $\epsilon$ | 铁氢数比（[激发温度诊断](parameters/temperature.md)）、临边昏暗系数（[自转](parameters/rotation.md)）、连续谱相对偏差（[误差](analysis/uncertainties.md)）或噪声 |
+| $\sigma$ | 斯忒藩–玻尔兹曼常数（[有效温度](parameters/temperature.md)）、高斯标准差（[展宽](physics/broadening.md)）或测量标准差 |
+| $R$ | 分辨本领（[光谱基础](basics/resolution.md)）或萨哈电离比 $\frac{n_{\mathrm{II}}}{n_{\mathrm I}}$（[激发与电离](physics/populations.md)） |
+| $K$ | 互相关拟合中的常数（[CCF](analysis/ccf.md)）或自转展宽核（[自转](parameters/rotation.md)） |
+| $C$ | 归一化互相关（[CCF](analysis/ccf.md)）或协方差（[误差](analysis/uncertainties.md)） |
+| $h$ | 普朗克常数（[激发与电离](physics/populations.md)）或对数波长步长（[CCF](analysis/ccf.md)） |
+
+下面列出常用谱线宽度； $\sigma$ 是高斯轮廓在相应横轴（速度或波长）上的标准差。
+
+| 名称 | 常见符号 | 换算 |
+| --- | --- | --- |
+| 高斯标准差 | $\sigma$ | 定义本身 |
+| 半高全宽 | FWHM | $2\sqrt{2\ln2}\ \sigma\approx2.355\sigma$ |
+| $e^{-1}$ 时的半宽 | $b$（速度）或 $\Delta\lambda_D$（波长） | $\sqrt2\ \sigma$ |
+| 洛伦兹轮廓的半高半宽 | $\gamma$ | 不属于高斯换算；见[谱线展宽](physics/broadening.md) |
+
+同一条轮廓用速度或波长作横轴时，数值会随之改变；表里的每一行都要在同一横轴下使用。
+
+## 在数据页面遇到缩写
+
+**仪器、巡天和档案各指什么？** 仪器记录光，巡天按计划观测一批目标，档案保存并发布数据。下表与[波段选择表](basics/README.md#选哪个波段)配合使用。
+
+| 标记 | 怎样读？ |
+| --- | --- |
+| HARPS、UVES、CRIRES+ | 高分辨率光谱仪。HARPS 是太阳练习所用的可见光光谱仪；UVES 和近红外的 CRIRES+ 装在甚大望远镜（VLT）上 |
+| HETG、RGS | 分别是 Chandra 的高能透射光栅和 XMM-Newton 的反射光栅光谱仪 |
+| HST、COS、STIS | 哈勃空间望远镜及其宇宙起源光谱仪、空间望远镜成像光谱仪 |
+| JWST、MIRI、MRS | 詹姆斯·韦布空间望远镜、中红外仪器及其中分辨率光谱模式；在 LAMOST 文献中 MRS 则常指中分辨率巡天 |
+| ALMA、VLA | 阿塔卡马大型毫米波和亚毫米波阵列、甚大阵列；由多台天线联合观测 |
+| LAMOST、GALAH、APOGEE | 查找恒星光谱的巡天入口。LAMOST 也是郭守敬望远镜的英文缩写；GALAH 以可见光观测为主，APOGEE 使用近红外。ASPCAP 是 APOGEE 的恒星参数和化学丰度分析管线 |
+| SDSS、DR | 斯隆数字巡天；DR 表示数据发布版本，如 DR17 |
+| ESO、MAST、NRAO | 欧洲南方天文台、米库尔斯基空间望远镜档案、美国国家射电天文台。波段表给出各自的检索入口 |
+| FGK | F、G、K 三类恒星光谱型，按此顺序典型有效温度降低。太阳属于 G 型 |
+| NIST ASD、VALD | 美国国家标准与技术研究院的原子光谱数据库、维也纳原子线数据库。怎样选择跃迁数据见[线表](resources/line_lists.md) |
+
+[首页](README.md)
