@@ -1,0 +1,49 @@
+# 分辨本领、采样与信噪比
+
+同一台仪器、同一次太阳观测，怎么会有两种线深？从基准星光谱库下载下面两个版本，在 615.132–615.192 nm 画出同一条铁线。
+
+| HARPS 太阳光谱 | 最低采样点的归一化流量 | 等效宽度 |
+| --- | ---: | ---: |
+| [原分辨率 RmaxNorm](https://www.blancocuaresma.com/s/repository/gaia_benchmark_stars_library/2025/all/Sun_HARPS_1_RmaxNorm.txt.gz) | 0.691 | 48.0 mÅ |
+| [降至 R42KNorm](https://www.blancocuaresma.com/s/repository/gaia_benchmark_stars_library/2025/all/Sun_HARPS_1_R42KNorm.txt.gz) | 0.772 | 48.1 mÅ |
+
+两份文件都按[同一窗口、同一算法](../tutorials/README.md)积分。第二条线变浅了，面积却几乎没变。两份光谱来自同一次曝光，差别出在光谱库对数据的处理上。
+
+## 能分开多近的两条线？
+
+给光谱仪送入一束波长极集中的光，仪器仍会把它记录成有宽度的峰。这个轮廓叫**仪器线扩散函数**（line spread function，LSF）。常用它的半高全宽 $\Delta\lambda$ 估计一个分辨单元的宽度。
+
+$$
+R=\frac{\lambda}{\Delta\lambda},\qquad \Delta v \simeq \frac{c}{R}.
+$$
+
+分辨本领 $R$ 是波长与仪器线宽之比。按[低速多普勒关系](../parameters/radial_velocity.md)，相对线宽 $\Delta\lambda\ \lambda^{-1}=R^{-1}$ 乘光速 $c$，就得到相应的速度宽度 $\Delta v$。在 615 nm 处， $R=42\ 000$ 对应约 0.0146 nm，折合 $7.1\ \mathrm{km\ s^{-1}}$。相隔 0.005 nm 的两条窄线很容易混在一起。能否看出两个谷底，还取决于线强比、线形和噪声。
+
+<details>
+<summary>怎样把两份光谱调到相同分辨率？</summary>
+
+若两台仪器的线扩散函数都近似高斯形，按[卷积时方差相加](../physics/broadening.md)的规则，从高分辨本领 $R_1$ 降到较低的 $R_2$，额外平滑核的速度半高全宽为
+
+$\displaystyle W_{\mathrm{add}}=c\sqrt{R_2^{-2}-R_1^{-2}}.$
+
+例如，把分辨本领从 84 000 降至 42 000，两者的速度宽度分别约为 $3.57\ \mathrm{km\ s^{-1}}$ 和 $7.14\ \mathrm{km\ s^{-1}}$。代入未舍入的数值，得 $W_{\mathrm{add}}\simeq6.18\ \mathrm{km\ s^{-1}}$。例中的 84 000 是假设值，`RmaxNorm` 的分辨本领取决于原始观测。
+
+若分辨本领随波长变化，要分段计算。反过来根号内为负，说明平滑无法恢复已经丢失的细节。测一条线的[位置精度](../analysis/velocity_precision.md)则可以优于一个分辨单元。
+
+</details>
+
+## 一个分辨单元里有多少个采样点？
+
+文件里相邻点相隔 0.001 nm，一个分辨单元约跨 15 个采样间隔。把曲线插值到两倍点数，独立信息量并没有翻倍。反过来，采样太稀，连最深处都可能恰好落在两点之间。
+
+## 如何区分弱吸收线与噪声？
+
+**信噪比**（S/N）是信号与噪声标准差之比。归一化连续谱附近，若流量约为 1、单点标准差为 0.01，单点 S/N 约为 100。一个低了 2% 的点只偏离约两倍标准差。先看相邻点能否勾出合理的线形，再查另一份曝光。
+
+同一份光谱的 S/N 随波段而变，按像素和按分辨单元计算的结果也不同。只有各点噪声独立、方差相近，且信号水平大致相同时，合并 $n$ 个点才大致带来 $\sqrt n$ 倍的提升。经过平滑或重采样的点往往彼此相关。
+
+> **参考：** [Blanco-Cuaresma et al. (2014)](https://doi.org/10.1051/0004-6361/201323153)，基准星光谱库的分辨率匹配和重采样
+
+谱线的本征宽度取决于[恒星大气](../physics/atmosphere.md)中的热运动、碰撞等[展宽机制](../physics/broadening.md)。
+
+[误差与验证](../analysis/uncertainties.md) · [光谱基础](README.md) · [首页](../README.md)
