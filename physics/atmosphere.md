@@ -12,6 +12,8 @@
 
 ## 为什么太阳边缘偏暗？
 
+从大气外沿视线往里看，**光学深度**（optical depth）记录一路上吸收和散射累积的消光。同一波长下，气体的[不透明度](transfer.md)越大，穿过同样多的柱质量，光学深度就增加得越多。
+
 <p align="center">
   <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Limb_darkening_layers.svg/500px-Limb_darkening_layers.svg.png" alt="临边昏暗示意图，指向观测者的两条光路分别从较深的 A 点和较浅的 B 点出发" width="400"><br>
   <sub>图源：<a href="https://commons.wikimedia.org/wiki/File:Limb_darkening_layers.svg">PAR 原图，Pbroks13 重绘，临边昏暗示意图</a> · 公有领域</sub>
@@ -23,7 +25,7 @@
 
 ## 模型里的一层
 
-翻开一份[模型大气](../resources/atmospheres.md)，各层常按光学深度或柱质量排列。每层有自己的温度、气体压强和电子密度。整颗星的有效温度只有一个，大气各层的温度却可以相差很远。光球向外通常变冷，进入色球后平均温度又会上升。
+翻开一份[模型大气](../resources/atmospheres.md)，各层常按光学深度或柱质量排列。每层有自己的温度、气体压强和电子密度。光球向外通常变冷，进入色球后平均温度又会上升。参数表里的[有效温度](../parameters/temperature.md)则指能辐射出与恒星表面平均总通量相同的黑体温度。
 
 “形成于某一层”是一种简写。不同深度的光都可能到达我们这里，只是贡献大小不同。连同一条强线的线翼和线芯，主要贡献也可能来自不同高度。
 
