@@ -85,4 +85,4 @@ $\displaystyle \int (K\ast d)(\lambda)\ \mathrm d\lambda =\int d(u)\left[\int K(
 
 如果仪器和速度场都能解释线宽，线强却一直对不上，还可以检查[能级布居是否偏离 LTE](lte.md)。
 
-[局部热动平衡与偏离](lte.md) · [谱线物理](README.md) · [首页](../README.md)
+参见：[分辨本领、采样与信噪比](../basics/resolution.md) · 栏目：[谱线物理](README.md) · [首页](../README.md)

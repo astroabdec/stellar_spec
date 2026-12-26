@@ -62,4 +62,4 @@ $\displaystyle I(0,\mu)=\int_0^\infty S(\tau)\exp\left(-\frac{\tau}{\mu}\right)\
 
 > **参考：** Rutten 的 [*Radiative Transfer in Stellar Atmospheres*](https://robrutten.nl/Radiative_Transfer.html)，其中辐射转移方程与源函数是重点。
 
-[激发与电离](populations.md) · [谱线物理](README.md) · [首页](../README.md)
+参见：[恒星大气](atmosphere.md) · 栏目：[谱线物理](README.md) · [首页](../README.md)

@@ -35,4 +35,4 @@ $$
 
 > **参考：** [Heiter et al. (2015)](https://doi.org/10.1051/0004-6361/201526319)，*Gaia FGK benchmark stars: Effective temperatures and surface gravities*
 
-[金属丰度](metallicity.md) · [恒星参数](README.md) · [首页](../README.md)
+栏目：[恒星参数](README.md) · [首页](../README.md)

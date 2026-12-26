@@ -124,4 +124,4 @@
 | FGK | F、G、K 三类恒星光谱型，按此顺序典型有效温度降低。太阳属于 G 型 |
 | NIST ASD、VALD | 美国国家标准与技术研究院的原子光谱数据库、维也纳原子线数据库。怎样选择跃迁数据见[线表](resources/line_lists.md) |
 
-[全站路线](OUTLINE.md) · [首页](README.md)
+总目：[全部词条与学习路线](OUTLINE.md) · [首页](README.md)

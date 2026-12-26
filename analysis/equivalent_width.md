@@ -50,4 +50,4 @@ $$
 
 > **参考：** 谱线轮廓与生长曲线（curve of growth）见 Gray 的 [*The Observation and Analysis of Stellar Photospheres*](https://www.cambridge.org/highereducation/books/the-observation-and-analysis-of-stellar-photospheres/67B340445C56F4421BCBA0AFFAAFDEE0)。等效宽度法与光谱拟合在丰度测量中的应用见 [Jofré et al. (2019)](https://doi.org/10.1146/annurev-astro-091918-104509)，*Accuracy and Precision of Industrial Stellar Abundances*。
 
-[从线强到丰度](abundance.md) · [分析方法](README.md) · [首页](../README.md)
+参见：[从线强到丰度](abundance.md) · 栏目：[分析方法](README.md) · [首页](../README.md)

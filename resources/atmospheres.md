@@ -31,4 +31,4 @@
 
 > **参考：** [Gustafsson et al. (2008)](https://doi.org/10.1051/0004-6361:200809724)，*A grid of MARCS model atmospheres for late-type stars. I. Methods and general properties* · [Gerber et al. (2023)](https://doi.org/10.1051/0004-6361/202243673)，*Non-LTE radiative transfer with Turbospectrum*
 
-[选择分析软件](software.md) · [工具与数据](README.md) · [首页](../README.md)
+栏目：[工具与数据](README.md) · [首页](../README.md)

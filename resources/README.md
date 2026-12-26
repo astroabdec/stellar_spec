@@ -45,4 +45,4 @@
 
 [用 FFT 加速互相关](../analysis/ccf.md#怎样用快速傅里叶变换加速互相关计算) · [PySME 的 NLTE 版本警告](software.md#怎样看待版本和耗时)
 
-[全站路线](../OUTLINE.md) · [首页](../README.md)
+总目：[全部词条与学习路线](../OUTLINE.md) · [首页](../README.md)

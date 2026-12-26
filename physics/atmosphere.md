@@ -44,4 +44,4 @@ $\displaystyle \frac{\mathrm dP}{\mathrm dz}=-\rho g,\qquad \frac{\mathrm dP}{\m
 
 > **参考：** [Rutten, *Radiative Transfer in Stellar Atmospheres*](https://robrutten.nl/Radiative_Transfer.html) · [Puls, *Radiative Transfer, Stellar Atmospheres and Winds*](https://homepages.usm.uni-muenchen.de/puls/stellar_at/stellaratm_imprs19_lecture.pdf)
 
-[吸收、发射与辐射转移](transfer.md) · [谱线物理](README.md) · [首页](../README.md)
+参见：[吸收、发射与辐射转移](transfer.md) · 栏目：[谱线物理](README.md) · [首页](../README.md)

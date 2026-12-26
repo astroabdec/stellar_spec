@@ -38,4 +38,4 @@ $\displaystyle b^2=2kTm^{-1}+\xi^2 .$
 
 如果许多条谱线一起偏向红端，要看[视向速度](radial_velocity.md)；如果线心位置对得上，轮廓却偏宽，再看[投影自转速度](rotation.md)。
 
-[视向速度](radial_velocity.md) · [恒星参数](README.md) · [首页](../README.md)
+参见：[投影自转速度](rotation.md) · 栏目：[恒星参数](README.md) · [首页](../README.md)

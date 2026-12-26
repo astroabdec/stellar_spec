@@ -30,4 +30,4 @@
 
 > **参考：** iSpec 的分析方法见 [Blanco-Cuaresma et al. (2014a)](https://doi.org/10.1051/0004-6361/201423945)，PySME 的拟合方法见 [Wehrhahn et al. (2023)](https://doi.org/10.1051/0004-6361/202244482)。软件功能已于 2026 年 12 月 26 日对照表中各项目的说明和 [iSpec 手册](https://www.blancocuaresma.com/s/iSpec/manual/usage/synthesis)核对。
 
-[安装 iSpec](ispec.md) · [工具与数据](README.md) · [首页](../README.md)
+参见：[合成程序](synthesis_codes.md) · 栏目：[工具与数据](README.md) · [首页](../README.md)

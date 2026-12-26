@@ -44,4 +44,4 @@ $$
 
 > **参考：** [Gaia FGK Benchmark Stars](https://www.blancocuaresma.com/s/benchmarkstars)，可以挑一颗基准星，对照同一波段的观测光谱与合成光谱；Gray 的 [*The Observation and Analysis of Stellar Photospheres*](https://www.cambridge.org/highereducation/books/the-observation-and-analysis-of-stellar-photospheres/67B340445C56F4421BCBA0AFFAAFDEE0)，可进一步了解连续谱和谱线的形成。
 
-[打开光谱文件](files.md) · [光谱基础](README.md) · [首页](../README.md)
+参见：[辨认谱线](identification.md) · 栏目：[光谱基础](README.md) · [首页](../README.md)

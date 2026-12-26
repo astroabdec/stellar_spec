@@ -58,4 +58,4 @@
 
 > **参考：** 实验室波长取自 [NIST 的 Na I 数据表](https://physics.nist.gov/PhysRefData/Handbook/Tables/sodiumtable3.htm)，观测最低点来自[基准星光谱库的太阳样本](../references.md#太阳练习的数据来源)。两者之差还包含采样和线形的影响。
 
-[分辨本领、采样与信噪比](resolution.md) · [光谱基础](README.md) · [首页](../README.md)
+参见：[恒星光谱](spectrum.md) · 栏目：[光谱基础](README.md) · [首页](../README.md)

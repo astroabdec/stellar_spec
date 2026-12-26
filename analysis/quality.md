@@ -34,4 +34,4 @@
 
 > **参考：** [SDSS DR17 APOGEE spectral products](https://www.sdss4.org/dr17/irspec/spectro_data/) · [Blanco-Cuaresma et al. (2014b)](https://doi.org/10.1051/0004-6361/201323153)，*The Gaia FGK benchmark stars: High resolution spectral library*
 
-[核对波长与参考系](frames.md) · [分析方法](README.md) · [首页](../README.md)
+栏目：[分析方法](README.md) · [首页](../README.md)

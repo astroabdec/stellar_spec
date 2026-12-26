@@ -60,4 +60,4 @@ $\displaystyle -2\ln\mathcal L=\chi^2+\sum_i\ln(2\pi\sigma_i^2).$
 
 > **参考：** [García Pérez et al. (2016)](https://doi.org/10.3847/0004-6256/151/6/144)，*ASPCAP: The APOGEE Stellar Parameter and Chemical Abundances Pipeline* · [Aitken (1936)](https://doi.org/10.1017/S0370164600014346)，*IV.—On Least Squares and Linear Combination of Observations*
 
-[误差与验证](uncertainties.md) · [分析方法](README.md) · [首页](../README.md)
+参见：[从谱线响应看参数简并](responses.md) · 栏目：[分析方法](README.md) · [首页](../README.md)

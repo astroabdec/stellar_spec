@@ -85,4 +85,4 @@ $\displaystyle W_\lambda=\int[1-\exp(-N_l s_\lambda)]\ \mathrm d\lambda .$
 
 > **参考：** [Scott et al. (2015)](https://doi.org/10.1051/0004-6361/201424110)，*The elemental composition of the Sun. II. The iron group elements Sc to Ni*，可以对照 Fe I 615.1618 nm 的线表记录和模型轮廓，看看研究者实际采用了多少条铁线；[Heiter et al. (2021)](https://doi.org/10.1051/0004-6361/201936291)，*Atomic data for the Gaia-ESO Survey*，则有助于了解跃迁数据质量和混合线如何影响选线。
 
-[光谱合成与拟合](fitting.md) · [分析方法](README.md) · [首页](../README.md)
+参见：[等效宽度](equivalent_width.md) · 栏目：[分析方法](README.md) · [首页](../README.md)

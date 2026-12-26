@@ -22,4 +22,4 @@
 
 > **参考：** [基准星光谱库及其论文](../references.md#太阳练习的数据来源)。IAG 太阳光谱图集的波长校准见 [Reiners et al. (2016)](https://doi.org/10.1051/0004-6361/201527530)，地球大气吸收校正见 [Baker et al. (2020)](https://doi.org/10.3847/1538-4365/ab6a1c)。
 
-[基准星与光谱库](benchmarks.md) · [工具与数据](README.md) · [首页](../README.md)
+参见：[基准星与光谱库](benchmarks.md) · 栏目：[工具与数据](README.md) · [首页](../README.md)
