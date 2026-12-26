@@ -44,23 +44,39 @@ Fe I 表示中性铁。已经失去一个电子的 Fe II 离子不会参与这�
 
 沿用[模拟铁线](../tutorials/synthetic.md)的简化气层：只有吸收，背景归一化到 1。设 $N_l$ 是沿光路每单位面积处于下能级的粒子数，即下能级的**柱密度**（column density）， $s_\lambda$ 是单个粒子的吸收截面。光学深度 $\tau_\lambda=N_l s_\lambda$，于是
 
-$$W_\lambda=\int[1-\exp(-N_l s_\lambda)]\ \mathrm d\lambda .$$
+<div align="center">
+
+$\displaystyle W_\lambda=\int[1-\exp(-N_l s_\lambda)]\ \mathrm d\lambda .$
+
+</div>
 
 **1. 弱线。** 若各处 $\tau_\lambda\ll1$，展开指数并保留一次项，得
 
-$$W_\lambda\simeq N_l\int s_\lambda\ \mathrm d\lambda.$$
+<div align="center">
+
+$\displaystyle W_\lambda\simeq N_l\int s_\lambda\ \mathrm d\lambda.$
+
+</div>
 
 只要截面积分固定，光学深度摊宽一些并不改变这一阶近似下的面积。
 
 **2. 多普勒线心饱和。** 令 $x=(\lambda-\lambda_0)/\Delta\lambda_D$，其中 $\lambda_0$ 是线心， $\Delta\lambda_D$ 是高斯光学深度轮廓降至峰值 $e^{-1}$ 处的半宽。若 $\tau_\lambda=\tau_0 e^{-x^2}$，令 $\tau_\lambda=1$ 得 $x^2=\ln\tau_0$。当 $\tau_0\gg1$ 且阻尼翼贡献很小时，把两侧边界之间的吸收近似成深度为 1 的矩形，得到
 
-$$W_\lambda\sim2\Delta\lambda_D\sqrt{\ln\tau_0}.$$
+<div align="center">
+
+$\displaystyle W_\lambda\sim2\Delta\lambda_D\sqrt{\ln\tau_0}.$
+
+</div>
 
 例如，固定多普勒宽度，把柱密度增至 10 倍，使 $\tau_0$ 从 10 增到 100， $\sqrt{\ln\tau_0}$ 只从 1.5 增到 2.1。这个矩形只宽了约四成。
 
 **3. 阻尼翼占主导。** 在[洛伦兹远翼](../physics/broadening.md)，固定轮廓参数时 $\tau_\lambda\propto N_l x^{-2}$。令光学深度等于 1，得到边界位置 $|x|\propto\sqrt{N_l}$。把偏移量按这个尺度缩放，远翼的吸收深度曲线就重合了，因此面积也按同一比例增长：
 
-$$W_\lambda\propto\sqrt{N_l}.$$
+<div align="center">
+
+$\displaystyle W_\lambda\propto\sqrt{N_l}.$
+
+</div>
 
 例如，柱密度增至 4 倍时，边界到线心的距离增至 2 倍，等效宽度也约为原来的 2 倍。
 

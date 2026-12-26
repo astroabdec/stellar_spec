@@ -31,11 +31,19 @@ $$
 
 把每个采样点在梯形积分中分到的波长宽度记为 $a_i$，端点只占半格。设归一化流量为 $f_i$，则等效宽度及其变化量为
 
-$$W=\sum_i a_i(1-f_i),\qquad \delta W=-\sum_i a_i\delta f_i.$$
+<div align="center">
+
+$\displaystyle W=\sum_i a_i(1-f_i),\qquad \delta W=-\sum_i a_i\delta f_i.$
+
+</div>
 
 **协方差**（covariance） $C_{ij}$ 是两个量各自偏离均值的乘积的平均值。常常同涨同落，协方差就为正；当 $i=j$ 时，它就是方差 $\sigma_i^2$。将上式平方再取平均，得
 
-$$\sigma_W^2=\sum_i a_i^2\sigma_i^2+ 2\sum_{i\lt j}a_i a_j C_{ij}.$$
+<div align="center">
+
+$\displaystyle \sigma_W^2=\sum_i a_i^2\sigma_i^2+ 2\sum_{i\lt j}a_i a_j C_{ij}.$
+
+</div>
 
 第二项前面的 2 来自 $(i,j)$ 和 $(j,i)$ 成对出现。若各点互不相关， $i\ne j$ 时 $C_{ij}=0$，只剩各点方差乘以权重平方后求和。例如两个等权点各有标准差 $\sigma$，相关系数 $\rho=C_{12}\sigma^{-2}$。两点平均值的方差为 $\tfrac12\sigma^2(1+\rho)$。若 $\rho=1$，平均值的标准差仍为 $\sigma$。
 
@@ -48,7 +56,11 @@ $$\sigma_W^2=\sum_i a_i^2\sigma_i^2+ 2\sum_{i\lt j}a_i a_j C_{ij}.$$
 
 设窗口宽度为 $L$。原来的吸收面积是 $W$，所以窗口内的流量积分是 $L-W$。把连续谱估成原来的 $1+\epsilon$ 倍，归一化流量就变成 $f_\lambda(1+\epsilon)^{-1}$，于是
 
-$$W'=L-\frac{L-W}{1+\epsilon},\qquad W'-W=\frac{\epsilon(L-W)}{1+\epsilon}.$$
+<div align="center">
+
+$\displaystyle W'=L-\frac{L-W}{1+\epsilon},\qquad W'-W=\frac{\epsilon(L-W)}{1+\epsilon}.$
+
+</div>
 
 太阳练习里 $L=600$ mÅ， $W\approx48.0673$ mÅ， $\epsilon=0.005$。代入得 $W'\approx50.81$ mÅ，增加约 2.75 mÅ。窗口越宽，连续谱略微偏高造成的多余面积就越大。若背景从同一份数据拟合，还要考虑背景与流量的相关性。
 

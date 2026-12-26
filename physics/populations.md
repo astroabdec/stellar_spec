@@ -35,19 +35,31 @@ $n$ 是单位体积内的粒子数， $g$ 是能级的统计权重，即同一�
 
 同一电离级 $r$ 内，各能级的相对权重为 $g_i\exp(-\frac{E_i}{kT})$，其中 $E_i$ 从该级最低能量的基态算起。把权重加起来叫**配分函数**（partition function） $U_r$。用每项除以总和，就把相对权重换成了比例：
 
-$$U_r(T)=\sum_i g_i\exp\left(-\frac{E_i}{kT}\right),\qquad n_{r,i}=n_r\frac{g_i}{U_r}\exp\left(-\frac{E_i}{kT}\right).$$
+<div align="center">
+
+$\displaystyle U_r(T)=\sum_i g_i\exp\left(-\frac{E_i}{kT}\right),\qquad n_{r,i}=n_r\frac{g_i}{U_r}\exp\left(-\frac{E_i}{kT}\right).$
+
+</div>
 
 这里 $n_r$ 是电离级 $r$ 的总数密度， $n_{r,i}$ 是其中处于能级 $i$ 的粒子数密度。把同一电离级的两个能级布居相除， $n_r$ 和 $U_r$ 就会消去，得到上面的玻尔兹曼公式。
 
 要算铁在不同电离级之间的分配，可用理想、非简并气体的萨哈方程。其中 $n_{\mathrm I}$ 和 $n_{\mathrm{II}}$ 分别是中性铁与一价铁离子的总数密度， $U_{\mathrm I}$ 和 $U_{\mathrm{II}}$ 是各自的配分函数，均以本电离级的基态为零点； $n_e$、 $m_e$ 是自由电子的数密度和质量， $h$ 是普朗克常数， $\chi_{\mathrm I}$ 是从中性基态移走一个电子所需的能量。相邻两级的数密度比为
 
-$$R=\frac{n_{\mathrm{II}}}{n_{\mathrm I}} =\frac{2U_{\mathrm{II}}}{n_e U_{\mathrm I}} \left(\frac{2\pi m_e kT}{h^2}\right)^{\frac32} \exp\left(-\frac{\chi_{\mathrm I}}{kT}\right).$$
+<div align="center">
+
+$\displaystyle R=\frac{n_{\mathrm{II}}}{n_{\mathrm I}} =\frac{2U_{\mathrm{II}}}{n_e U_{\mathrm I}} \left(\frac{2\pi m_e kT}{h^2}\right)^{\frac32} \exp\left(-\frac{\chi_{\mathrm I}}{kT}\right).$
+
+</div>
 
 这里电子足够稀薄，量子态的占据限制可以忽略。电子密度 $n_e$ 在分母，电子越多越容易复合；温度越高，指数里的 $e^{-\chi_{\mathrm I}(kT)^{-1}}$ 越大，越有利于电离。因子 2 来自电子的两种自旋态。括号内的因子描述自由电子可占据多少量子态；它和 $n_e$ 一起决定电离与复合的平衡，计算时两项要采用一致单位。
 
 若只需考虑 Fe I 和 Fe II，总铁数密度 $n_{\mathrm{Fe}}=n_{\mathrm I}(1+R)$。把它代入布居式，就得到中性铁下能级 $l$ 的数密度：
 
-$$n_{\mathrm I,l}=\frac{n_{\mathrm{Fe}}}{1+R} \frac{g_l}{U_{\mathrm I}}\exp\left(-\frac{E_l}{kT}\right).$$
+<div align="center">
+
+$\displaystyle n_{\mathrm I,l}=\frac{n_{\mathrm{Fe}}}{1+R} \frac{g_l}{U_{\mathrm I}}\exp\left(-\frac{E_l}{kT}\right).$
+
+</div>
 
 例如 $R=9$ 时，中性铁只占一成。固定温度，电子密度翻倍， $R$ 降至 4.5，中性铁比例升到约 18%。即使总铁量没变，能吸收的原子也多了。
 

@@ -96,15 +96,27 @@ $$
 
 记共同的噪声标准差为 $\sigma$，对数似然为 $\ell=\ln\mathcal L$。把原始 $N$ 个独立观测值的高斯概率密度相乘，取对数，再代入最佳背景 $\hat b$，得到
 
-$$\ell=-\frac N2\ln(2\pi\sigma^2)-\frac{Q}{2\sigma^2}.$$
+<div align="center">
+
+$\displaystyle \ell=-\frac N2\ln(2\pi\sigma^2)-\frac{Q}{2\sigma^2}.$
+
+</div>
 
 固定试探速度 $v$，选择使似然最大的 $a$ 和 $\sigma$。由此得到的似然只随 $v$ 变化，称为**剖面似然**。令对数似然关于 $\sigma^2$ 的导数为零，得 $\hat\sigma^2=N^{-1}Q_{\min}$。在正相关分支，把与速度无关的项合并为常数 $K$，得到
 
-$$\ell_{\mathrm{p}}(v)=K-\frac N2\ln[1-C(v)^2].$$
+<div align="center">
+
+$\displaystyle \ell_{\mathrm{p}}(v)=K-\frac N2\ln[1-C(v)^2].$
+
+</div>
 
 在光滑、孤立的峰顶 $\hat v$，一阶导数 $C'(\hat v)=0$。把峰顶附近的对数似然近似成一条开口向下的抛物线，也就是与 $\ell_{\mathrm{p}}(\hat v)-\frac{(v-\hat v)^2}{2\sigma_v^2}$ 比较，得到局部方差估计
 
-$$\sigma_v^2\simeq-\frac{1}{\ell_{\mathrm{p}}''(\hat v)} =-\frac{1-C(\hat v)^2}{N C(\hat v)C''(\hat v)}.$$
+<div align="center">
+
+$\displaystyle \sigma_v^2\simeq-\frac{1}{\ell_{\mathrm{p}}''(\hat v)} =-\frac{1-C(\hat v)^2}{N C(\hat v)C''(\hat v)}.$
+
+</div>
 
 双撇表示对速度求二阶导数。在峰高和采样点数相同的条件下，峰顶的二阶导数绝对值越大，速度标准差 $\sigma_v$ 越小。若横轴以采样间隔为单位，标准差也要乘以峰顶附近每格对应的速度。五点算例中残差恰为零，噪声方差的估计值落在零边界，对数似然发散，无法用峰顶曲率估计误差。实际测量还受模板失配、重采样和波长零点偏差的影响。
 

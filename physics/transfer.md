@@ -40,25 +40,45 @@ $$
 
 固定波长，暂时省略下标。沿光传播方向走一小段 $\mathrm ds$，原光束损失 $\chi I\ \mathrm ds$，又从发射和散射得到 $j\ \mathrm ds$。 $I$ 是沿该方向的辐射强度， $\chi$ 是单位长度的消光系数， $j$ 是每单位路程添入的强度。于是
 
-$$\frac{\mathrm d I}{\mathrm ds}=-\chi I+j,\qquad S=j\chi^{-1}.$$
+<div align="center">
+
+$\displaystyle \frac{\mathrm d I}{\mathrm ds}=-\chi I+j,\qquad S=j\chi^{-1}.$
+
+</div>
 
 从入口沿光路累积光学深度 $t$，有 $\mathrm dt=\chi\ \mathrm ds$。两边除以 $\chi$，移项，再乘以积分因子 $e^t$，左边恰好是乘积 $e^tI$ 对 $t$ 的导数：
 
-$$\frac{\mathrm dI}{\mathrm dt}+I=S,\qquad \frac{\mathrm d}{\mathrm dt}(e^tI)=e^t S.$$
+<div align="center">
+
+$\displaystyle \frac{\mathrm dI}{\mathrm dt}+I=S,\qquad \frac{\mathrm d}{\mathrm dt}(e^tI)=e^t S.$
+
+</div>
 
 从入口积到总光学深度 $T$，再除以 $e^T$，得到
 
-$$I(T)=I(0)e^{-T}+\int_0^T S(t)e^{-(T-t)}\ \mathrm dt .$$
+<div align="center">
+
+$\displaystyle I(T)=I(0)e^{-T}+\int_0^T S(t)e^{-(T-t)}\ \mathrm dt .$
+
+</div>
 
 这种保留源函数待定的解叫**形式解**。若 $S$ 恒定，积分就是 $S(1-e^{-T})$，回到了上面那团钠蒸气。
 
 现在换坐标。把恒星大气近似成平行的薄层，令垂直光学深度 $\tau$ 从表面向内增加。视线与向外法线夹角的余弦为 $\mu$，日面中心 $\mu=1$。同一层沿斜线的光学深度是垂直方向的 $\mu^{-1}$ 倍。假设源函数与方向无关，且表面外没有入射辐射。沿视线把 $\tau$ 换成 $\tau\mu^{-1}$ 代入形式解；若底部足够深，背景项可忽略，表面出射强度为
 
-$$I(0,\mu)=\int_0^\infty S(\tau)\exp\left(-\frac{\tau}{\mu}\right)\frac{\mathrm d\tau}{\mu}.$$
+<div align="center">
+
+$\displaystyle I(0,\mu)=\int_0^\infty S(\tau)\exp\left(-\frac{\tau}{\mu}\right)\frac{\mathrm d\tau}{\mu}.$
+
+</div>
 
 若源函数随深度线性变化，写成 $S(\tau)=a+b\tau$，其中 $a$ 是表面值， $b$ 是斜率。令 $u=\tau\mu^{-1}$。代换后，积分拆成 $a\int_0^\infty e^{-u}\ \mathrm du+b\mu\int_0^\infty u e^{-u}\ \mathrm du$。这两个积分都等于 1，所以
 
-$$I(0,\mu)=a+b\mu=S(\tau=\mu).$$
+<div align="center">
+
+$\displaystyle I(0,\mu)=a+b\mu=S(\tau=\mu).$
+
+</div>
 
 这就是 **Eddington–Barbier 关系**。日面中心对应垂直深度 1，斜看时对应更浅的层。源函数有明显曲率时，这种对应只是近似；即使线性，光也来自一段深度范围。
 

@@ -51,17 +51,29 @@
 
 在温度 $T$ 的热平衡气体中，质量为 $m$ 的粒子沿视线的热速度 $v$ 服从高斯分布。这里用速度作横轴，采用低速近似：速度远小于光速，波长位移与速度近似成正比。由能量均分，每个平动自由度平均分到 $\tfrac12 kT$ 的能量，所以视线方向的 $\tfrac12 m\langle v^2\rangle=\tfrac12 kT$，其中尖括号表示平均， $k$ 是玻尔兹曼常数。扣掉整体运动，速度的标准差为 $\sigma=\sqrt{kT m^{-1}}$，方差就是 $\sigma^2$。归一化的高斯轮廓为
 
-$$G(v)=\frac{1}{\sqrt{2\pi}\sigma}\exp\left(-\frac{v^2}{2\sigma^2}\right).$$
+<div align="center">
+
+$\displaystyle G(v)=\frac{1}{\sqrt{2\pi}\sigma}\exp\left(-\frac{v^2}{2\sigma^2}\right).$
+
+</div>
 
 令 $G(v)$ 等于峰值的一半，两边取对数得 $v^2=2\sigma^2\ln2$。两个交点的间距就是半高全宽：
 
-$$\mathrm{FWHM}=2\sqrt{2\ln 2}\,\sigma\simeq2.355\,\sigma.$$
+<div align="center">
+
+$\displaystyle \mathrm{FWHM}=2\sqrt{2\ln 2}\,\sigma\simeq2.355\,\sigma.$
+
+</div>
 
 两个独立速度偏移相加，方差相加；两者若都是高斯形，合成后仍是高斯形，半高全宽的平方自然也相加。
 
 有限能级寿命和某些碰撞过程会使辐射振荡逐渐衰减。指数衰减对应的功率轮廓是**洛伦兹轮廓**，以 $\gamma$ 表示半高处的半宽（它与 $v$ 同单位），归一化为：
 
-$$L(v)=\frac{\gamma}{\pi(v^2+\gamma^2)},\qquad V(v)=\int_{-\infty}^\infty G(u)L(v-u)\ \mathrm du .$$
+<div align="center">
+
+$\displaystyle L(v)=\frac{\gamma}{\pi(v^2+\gamma^2)},\qquad V(v)=\int_{-\infty}^\infty G(u)L(v-u)\ \mathrm du .$
+
+</div>
 
 右式把各群粒子的洛伦兹轮廓按视向速度 $u$ 平移，再按速度分布加权求和。这种运算叫卷积，得到的 $V$ 叫**沃伊特轮廓**（Voigt profile），也译作福格特轮廓。
 
@@ -79,7 +91,11 @@ $$L(v)=\frac{\gamma}{\pi(v^2+\gamma^2)},\qquad V(v)=\int_{-\infty}^\infty G(u)L(
 
 令线深（吸收深度） $d(\lambda)=1-f_\lambda$，平滑核 $K$ 描述仪器怎样把一个波长的信号分到邻近波长。平坦连续谱下，观测到的线深就是 $K$ 与 $d$ 的卷积。若核的积分为 1，平坦连续谱经过平滑仍为 1。对整条线积分并交换积分顺序：
 
-$$\int (K\ast d)(\lambda)\ \mathrm d\lambda =\int d(u)\left[\int K(\lambda-u)\ \mathrm d\lambda\right]\mathrm du =\int d(u)\ \mathrm du .$$
+<div align="center">
+
+$\displaystyle \int (K\ast d)(\lambda)\ \mathrm d\lambda =\int d(u)\left[\int K(\lambda-u)\ \mathrm d\lambda\right]\mathrm du =\int d(u)\ \mathrm du .$
+
+</div>
 
 方括号内恰好等于 1。若窗口截去了展宽后的线翼，内层积分就可能小于 1。
 

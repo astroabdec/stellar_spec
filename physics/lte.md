@@ -25,7 +25,11 @@ $$
 
 设 $P_{ij}$ 是每个粒子从能级 $i$ 转到 $j$ 的速率，包含碰撞和辐射两部分。稳态下忽略物质输运，流入和流出的粒子数相等，这叫**统计平衡**（statistical equilibrium）：
 
-$$\sum_{j\ne i} n_j P_{ji}=n_i\sum_{j\ne i}P_{ij}.$$
+<div align="center">
+
+$\displaystyle \sum_{j\ne i} n_j P_{ji}=n_i\sum_{j\ne i}P_{ij}.$
+
+</div>
 
 辐射速率取决于别处传来的光，光的传播又取决于各层的布居，所以这组方程要和[辐射转移](transfer.md)一起解。
 
@@ -33,11 +37,19 @@ $$\sum_{j\ne i} n_j P_{ji}=n_i\sum_{j\ne i}P_{ij}.$$
 
 在 LTE 中，谱线源函数等于黑体值，即 $S_{\mathrm{line}}=B_\nu(T)$。由玻尔兹曼分布，
 
-$$\frac{n_u^{\mathrm{LTE}}}{n_l^{\mathrm{LTE}}}=\frac{g_u}{g_l}e^{-x},\qquad \chi_{\mathrm{line}}^{\mathrm{LTE}}\propto n_l^{\mathrm{LTE}}(1-e^{-x}).$$
+<div align="center">
+
+$\displaystyle \frac{n_u^{\mathrm{LTE}}}{n_l^{\mathrm{LTE}}}=\frac{g_u}{g_l}e^{-x},\qquad \chi_{\mathrm{line}}^{\mathrm{LTE}}\propto n_l^{\mathrm{LTE}}(1-e^{-x}).$
+
+</div>
 
 把 $n_l=b_l n_l^{\mathrm{LTE}}$ 和 $n_u=b_u n_u^{\mathrm{LTE}}$ 代入净消光系数。自发发射系数正比于上能级布居，所以在谱线轮廓不变时，发射系数变为 LTE 值的 $b_u$ 倍。再用发射系数除以净消光系数，就得到源函数：
 
-$$\frac{\chi_{\mathrm{line}}}{\chi_{\mathrm{line}}^{\mathrm{LTE}}} =\frac{b_l-b_u e^{-x}}{1-e^{-x}},\qquad \frac{S_{\mathrm{line}}}{B_\nu(T)} =\frac{b_u(1-e^{-x})}{b_l-b_u e^{-x}} .$$
+<div align="center">
+
+$\displaystyle \frac{\chi_{\mathrm{line}}}{\chi_{\mathrm{line}}^{\mathrm{LTE}}} =\frac{b_l-b_u e^{-x}}{1-e^{-x}},\qquad \frac{S_{\mathrm{line}}}{B_\nu(T)} =\frac{b_u(1-e^{-x})}{b_l-b_u e^{-x}} .$
+
+</div>
 
 第一式比较净消光，第二式比较源函数。若两个偏离系数都为 0.8，谱线净消光变为八成，源函数却不变。若两者不同，气体向视线补回的光也会变。
 

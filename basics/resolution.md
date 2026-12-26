@@ -31,7 +31,11 @@ $$
 
 若两台仪器的仪器轮廓都近似高斯形，按[卷积时方差相加](../physics/broadening.md)的规则，从高分辨本领 $R_1$ 降到较低的 $R_2$，额外平滑核的速度半高全宽为
 
-$$W_{\mathrm{add}}=c\sqrt{R_2^{-2}-R_1^{-2}}.$$
+<div align="center">
+
+$\displaystyle W_{\mathrm{add}}=c\sqrt{R_2^{-2}-R_1^{-2}}.$
+
+</div>
 
 例如，把分辨本领从 84 000 降至 42 000，两者的速度宽度分别约为 $3.57\ \mathrm{km\ s^{-1}}$ 和 $7.14\ \mathrm{km\ s^{-1}}$。代入未舍入的数值，得 $W_{\mathrm{add}}\simeq6.18\ \mathrm{km\ s^{-1}}$。例中的 84 000 是假设值，`RmaxNorm` 的分辨本领取决于原始观测。
 
