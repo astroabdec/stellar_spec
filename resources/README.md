@@ -1,6 +1,8 @@
 # 工具与数据
 
-第一次做练习只要一份光谱。等你能在图上指出线心、线翼和连续谱，再决定是否需要下载线表和模型。想自己选样，先看[四份太阳光谱怎样组成一项对照实验](../tutorials/project.md)。
+第一次做练习只要一份光谱。
+等你能在图上指出线心、线翼和连续谱，再决定是否需要下载线表和模型。
+想自己选样，先看[四份太阳光谱怎样组成一项对照实验](../tutorials/project.md)。
 
 | 你手里有什么？ | 从这里开始 |
 | --- | --- |
@@ -10,10 +12,15 @@
 
 ## 从哪里找光谱？
 
-第一次下载？跟着[太阳钠双线练习](../basics/README.md#练习一辨认太阳钠双线)画一条观测光谱。同页的波段表列出了从 X 射线到厘米波的常用仪器与数据入口。想对照模型，直接下载[同一波段的一对太阳光谱](benchmarks.md)。
+第一次下载？
+跟着[太阳钠双线练习](../basics/README.md#练习一辨认太阳钠双线)画一条观测光谱。
+同页的波段表列出了从 X 射线到厘米波的常用仪器与数据入口。
+想对照模型，直接下载[同一波段的一对太阳光谱](benchmarks.md)。
 
-- **基准星**（benchmark stars）：[Gaia FGK Benchmark Stars](https://www.blancocuaresma.com/s/benchmarkstars) 提供观测光谱、合成光谱和参考参数。初次练习可以选同一颗星、同一波段，先检查两份光谱的分辨率和波长标度。
-- **巡天数据**（spectroscopic surveys）：[GALAH](https://www.galah-survey.org/)、[APOGEE](https://www.sdss4.org/surveys/apogee-2/) 和 [LAMOST](https://www.lamost.org/) 各有不同的波段、分辨率和数据产品。使用时记下数据发布版本和质量标记。
+- **基准星**（benchmark stars）：[Gaia FGK Benchmark Stars](https://www.blancocuaresma.com/s/benchmarkstars) 提供观测光谱、合成光谱和参考参数。
+  初次练习可以选同一颗星、同一波段，先检查两份光谱的分辨率和波长标度。
+- **巡天数据**（spectroscopic surveys）：[GALAH](https://www.galah-survey.org/)、[APOGEE](https://www.sdss4.org/surveys/apogee-2/) 和 [LAMOST](https://www.lamost.org/) 各有不同的波段、分辨率和数据产品。
+  使用时记下数据发布版本和质量标记。
 
 ## 从观测光谱到合成光谱
 
@@ -25,17 +32,20 @@
 
 ## 一个谱级内的连续谱为什么两端低、中间高？
 
-阶梯光栅的衍射效率随波长变化。先查[闪耀函数和谱级背景](../analysis/afs.md)，再按数据处理阶段[比较 AFS、ALSFS、滤波与样条拟合以及 RASSINE 的选点方法](../analysis/normalization.md#如何选择归一化方法)。
+阶梯光栅的衍射效率随波长变化。
+先查[闪耀函数和谱级背景](../analysis/afs.md)，再按数据处理阶段[比较 AFS、ALSFS、滤波与样条拟合以及 RASSINE 的选点方法](../analysis/normalization.md#如何选择归一化方法)。
 
 ## 选软件之前
 
-做[三个入门练习](../tutorials/README.md#入门练习)只需电子表格。准备测丰度时，先读[分析软件与合成程序的区别](software.md)。想复现不同程序之间的差异，可按[对照实验](../tutorials/README.md#对照实验)逐步检查。
+做[三个入门练习](../tutorials/README.md#入门练习)只需电子表格。
+准备测丰度时，先读[分析软件与合成程序的区别](software.md)。
+想复现不同程序之间的差异，可按[对照实验](../tutorials/README.md#对照实验)逐步检查。
 
 ## 处理一批光谱时，哪些步骤可以复用？
 
 | 任务 | 工具或方法 | 用什么检查结果？ |
 | --- | --- | --- |
-| 逐谱级拟合连续谱 | 用 [pyAFS](https://fengshun124.github.io/pyAFS/zh-cn/) 的 `afs(..., mode="classic")` 检查选出的连续谱点 | 对照 [AFS 的太阳示例](../analysis/afs.md)，比较线翼和等效宽度 |
+| 逐谱级拟合连续谱 | 用 [pyAFS](https://fengshun124.github.io/pyAFS/zh-cn/) 的 `afs(..., mode="classic")` 检查选出的连续谱点 | 对照 [AFS 的太阳示例](../analysis/afs.md)，比较线翼和等值宽度 |
 | 把光谱换到另一组波长格点 | [specutils 的守恒重采样](https://docs.astropy.org/projects/specutils/en/stable/api/specutils.manipulation.FluxConservingResampler.html)按波长区间重新分配流量 | 在共同覆盖区比较流量积分。重采样只换格点，[匹配分辨率](../basics/resolution.md)还需处理仪器轮廓 |
 | 计算太阳系质心修正 | [Astropy 的速度修正](https://docs.astropy.org/en/stable/api/astropy.coordinates.SkyCoord.html#astropy.coordinates.SkyCoord.radial_velocity_correction)用目标方向、观测时间和台址计算修正量 | 先查[波长参考系](../analysis/frames.md)，避免给已经修正的产品再加一次 |
 | 比较模板和观测谱 | [specutils 的模板互相关](https://docs.astropy.org/projects/specutils/en/stable/api/specutils.analysis.template_correlate.html)和 [laspec 的互相关接口](https://laspec.readthedocs.io/en/latest/api.html#module-laspec.ccf)采用不同的采样和相关计算方法 | 给模板加已知红移，检查返回的位移方向、峰位和归一化约定 |
