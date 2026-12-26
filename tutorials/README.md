@@ -31,11 +31,11 @@
 
 这个宽度就是[等效宽度](../analysis/equivalent_width.md)（equivalent width，EW）。吸收线取正值时，定义为
 
-$\displaystyle W_\lambda = \int_{\lambda_1}^{\lambda_2} (1-f_\lambda)\ \mathrm{d}\lambda .$
+$$W_\lambda = \int_{\lambda_1}^{\lambda_2} (1-f_\lambda)\ \mathrm{d}\lambda .$$
 
 这里的吸收区域恰好是个三角形。底宽 0.04 nm，高 0.20，所以
 
-$\displaystyle W_\lambda = \tfrac12 \times 0.04\ \mathrm{nm} \times 0.20 = 0.004\ \mathrm{nm} = 40\ \text{mÅ} .$
+$$W_\lambda = \tfrac12 \times 0.04\ \mathrm{nm} \times 0.20 = 0.004\ \mathrm{nm} = 40\ \text{mÅ} .$$
 
 </details>
 

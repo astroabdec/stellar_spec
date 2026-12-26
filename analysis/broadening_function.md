@@ -17,7 +17,13 @@ $F$ 是观测谱， $\epsilon$ 是噪声。若同一模板足以描述双星的�
 
 ## 峰里还带着模板的形状
 
-定义未归一化的互相关 $(T\star F)(s)=\int T(x)F(x+s)\ \mathrm dx$，其中 $s$ 是试探位移。代入上一式，交换积分顺序：
+令 $s$ 为试探位移，定义未归一化的互相关：
+
+$$
+(T\star F)(s)=\int T(x)F(x+s)\ \mathrm dx .
+$$
+
+代入上面的光谱模型，交换积分顺序：
 
 $$
 (T\star F)(s)=\int B(u)\left[\int T(x)T(x+s-u)\ \mathrm dx\right]\mathrm du

@@ -30,7 +30,7 @@ $$
 
 设距离为 $D$，半径为 $R$。这里的 $\theta$ 是以弧度表示的角直径，约为 $2RD^{-1}$，不是角半径。把总光度 $L=4\pi R^2F_{\mathrm{bol}}$ 摊到半径为 $D$ 的球面上，地球处收到的消光改正后总流量就是 $f_{\mathrm{bol}}=F_{\mathrm{bol}}(RD^{-1})^2$，于是
 
-$\displaystyle T_{\mathrm{eff}}=\sqrt[4]{\frac{4f_{\mathrm{bol}}}{\sigma\theta^2}}.$
+$$T_{\mathrm{eff}}=\sqrt[4]{\frac{4f_{\mathrm{bol}}}{\sigma\theta^2}}.$$
 
 把角半径误当角直径代入，算出的温度会偏高约 41%。
 
@@ -39,11 +39,13 @@ $\displaystyle T_{\mathrm{eff}}=\sqrt[4]{\frac{4f_{\mathrm{bol}}}{\sigma\theta^2
 <details>
 <summary>高激发能的线给出偏高的铁丰度，该往哪个方向试温度？</summary>
 
-只看形成条件相近的中性铁弱线。设 $\epsilon$ 为铁氢数比， $E_i$ 为第 $i$ 条线的下能级激发能， $W_i$ 是它的等效宽度， $k$ 为玻尔兹曼常数。把每条线自身的跃迁强度、配分函数和电离比例等因素收进 $K_i$，并暂把它们视为不随所试温度变化的常数，只保留[激发分布](../physics/populations.md)对线间差异的影响，得到 $W_i\simeq K_i\epsilon\exp(-E_i(kT)^{-1})$。
+只看形成条件相近的中性铁弱线。设 $\epsilon$ 为铁氢数比， $E_i$ 为第 $i$ 条线的下能级激发能， $W_i$ 是它的等效宽度， $k$ 为玻尔兹曼常数。把每条线自身的跃迁强度、配分函数和电离比例等因素收进 $K_i$，并暂把它们视为不随所试温度变化的常数，只保留[激发分布](../physics/populations.md)对线间差异的影响，得到
+
+$$W_i\simeq K_i\epsilon\exp\!\left(-\frac{E_i}{kT}\right).$$
 
 设实际激发温度是 $T_\star$，分析用的温度是 $T_m$。令模型和观测的等效宽度 $W_i$ 相等，两边取常用对数，消去 $K_i$，得到
 
-$\displaystyle \log_{10}\epsilon_i-\log_{10}\epsilon_\star= \frac{E_i}{k\ln 10}\left(T_m^{-1}-T_\star^{-1}\right).$
+$$\log_{10}\epsilon_i-\log_{10}\epsilon_\star= \frac{E_i}{k\ln 10}\left(T_m^{-1}-T_\star^{-1}\right).$$
 
 以 $E_i$ 为横轴、逐线得到的 $\log_{10}\epsilon_i$ 为纵轴，右边随 $E_i$ 线性变化，斜率正比于 $T_m^{-1}-T_\star^{-1}$。
 

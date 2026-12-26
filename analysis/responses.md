@@ -37,15 +37,15 @@ $$
 
 把观测减初始模型的残差排成列向量 $r$。设 $C$ 为已知的[观测协方差矩阵](uncertainties.md)， $C^{-1}$ 表示矩阵的逆，右上角 $\mathsf T$ 表示转置，即交换行与列。用列向量 $\delta\theta$ 表示各参数的改变量， $J\delta\theta$ 就是模型流量的一阶变化。若 $C$ 可逆，调整后的残差加权平方和为
 
-$\displaystyle \chi^2=(r-J\delta\theta)^{\mathsf T}C^{-1}(r-J\delta\theta).$
+$$\chi^2=(r-J\delta\theta)^{\mathsf T}C^{-1}(r-J\delta\theta).$$
 
 对参数改变量 $\delta\theta$ 求导，令导数为零，得到
 
-$\displaystyle H\delta\hat\theta=J^{\mathsf T}C^{-1}r,\qquad H=J^{\mathsf T}C^{-1}J.$
+$$H\delta\hat\theta=J^{\mathsf T}C^{-1}r,\qquad H=J^{\mathsf T}C^{-1}J.$$
 
 从最佳拟合点沿某个方向移动一小步 $u$，加权平方和增加 $u^{\mathsf T}Hu$。在相同的参数标度下，同样长的一步使这个量增加得越多，数据对这个方向的约束就越紧。若 $H$ 可逆，令 $A=H^{-1}J^{\mathsf T}C^{-1}$，解就是 $Ar$。把残差的协方差传播到解上：
 
-$\displaystyle \operatorname{Cov}(\delta\hat\theta)=ACA^{\mathsf T}=H^{-1}.$
+$$\operatorname{Cov}(\delta\hat\theta)=ACA^{\mathsf T}=H^{-1}.$$
 
 对角元开方给出各参数的标准差，非对角元反映参数估计怎样一起变化。若两列完全成比例， $H$ 没有逆。即使能求逆，这里的误差也只描述给定模型附近的随机起伏，未计入线表零点等系统偏差。
 

@@ -12,22 +12,32 @@
 
 碰撞倾向于让能级布居接近当地的热平衡值。在稀薄气体里，来自其他区域的辐射可能更有影响。举例说，紫外光能使部分中性铁原子电离。如果某条 Fe I 线下能级的粒子因此减少，其他条件相近时，这条线可能比 LTE 预测的弱。
 
-**偏离系数**（departure coefficient） $b_i=\frac{n_i}{n_i^{\mathrm{LTE}}}$ 比较第 $i$ 个能级的实际粒子数密度和当地 LTE 值。 $b_i=0.8$ 表示这个能级的布居低了 20%，线深还要看上能级和源函数。
+**偏离系数**（departure coefficient）是第 $i$ 个能级的实际粒子数密度与当地 LTE 值之比：
+
+$$
+b_i=\frac{n_i}{n_i^{\mathrm{LTE}}}.
+$$
+
+例如， $b_i=0.8$ 表示这个能级的布居低了 20%，线深还要看上能级和源函数。
 
 <details>
 <summary>为什么下能级少了 20%，线深未必少 20%？</summary>
 
 设 $P_{ij}$ 是每个粒子从能级 $i$ 转到 $j$ 的速率，包含碰撞和辐射两部分。稳态下忽略物质输运，流入和流出的粒子数相等，这叫**统计平衡**（statistical equilibrium）：
 
-$\displaystyle \sum_{j\ne i} n_j P_{ji}=n_i\sum_{j\ne i}P_{ij}.$
+$$\sum_{j\ne i} n_j P_{ji}=n_i\sum_{j\ne i}P_{ij}.$$
 
 辐射速率取决于别处传来的光，光的传播又取决于各层的布居，所以这组方程要和[辐射转移](transfer.md)一起解。
 
 设下、上能级为 $l,u$，统计权重为 $g_l,g_u$。设 $\nu$ 为跃迁频率，光子能量与热能尺度之比为 $x=h\nu(kT)^{-1}$。 $h$ 为普朗克常数， $k$ 为玻尔兹曼常数， $T$ 为当地温度。下面比较实际谱线与 LTE 的情形： $\chi_{\mathrm{line}}$ 是谱线净消光系数， $S_{\mathrm{line}}$ 是谱线源函数（发射系数除以净消光系数）， $B_\nu(T)$ 是温度 $T$ 的黑体在该频率的辐射强度。若吸收与发射轮廓相同， $\chi_{\mathrm{line}}$ 正比于 $n_l-g_l g_u^{-1}n_u$。第二项是受激发射：入射光能诱发上能级粒子发出同方向的光子。
 
-在 LTE 中，谱线源函数等于黑体值，即 $S_{\mathrm{line}}=B_\nu(T)$；同时 $\frac{n_u^{\mathrm{LTE}}}{n_l^{\mathrm{LTE}}}=\frac{g_u}{g_l}e^{-x}$，所以 $\chi_{\mathrm{line}}^{\mathrm{LTE}}\propto n_l^{\mathrm{LTE}}(1-e^{-x})$。把 $n_l=b_l n_l^{\mathrm{LTE}}$ 和 $n_u=b_u n_u^{\mathrm{LTE}}$ 代入，就得到
+在 LTE 中，谱线源函数等于黑体值，即 $S_{\mathrm{line}}=B_\nu(T)$。由玻尔兹曼分布，
 
-$\displaystyle \frac{\chi_{\mathrm{line}}}{\chi_{\mathrm{line}}^{\mathrm{LTE}}} =\frac{b_l-b_u e^{-x}}{1-e^{-x}},\qquad \frac{S_{\mathrm{line}}}{B_\nu(T)} =\frac{b_u(1-e^{-x})}{b_l-b_u e^{-x}} .$
+$$\frac{n_u^{\mathrm{LTE}}}{n_l^{\mathrm{LTE}}}=\frac{g_u}{g_l}e^{-x},\qquad \chi_{\mathrm{line}}^{\mathrm{LTE}}\propto n_l^{\mathrm{LTE}}(1-e^{-x}).$$
+
+把 $n_l=b_l n_l^{\mathrm{LTE}}$ 和 $n_u=b_u n_u^{\mathrm{LTE}}$ 代入净消光系数。自发发射系数正比于上能级布居，所以在谱线轮廓不变时，发射系数变为 LTE 值的 $b_u$ 倍。再用发射系数除以净消光系数，就得到源函数：
+
+$$\frac{\chi_{\mathrm{line}}}{\chi_{\mathrm{line}}^{\mathrm{LTE}}} =\frac{b_l-b_u e^{-x}}{1-e^{-x}},\qquad \frac{S_{\mathrm{line}}}{B_\nu(T)} =\frac{b_u(1-e^{-x})}{b_l-b_u e^{-x}} .$$
 
 第一式比较净消光，第二式比较源函数。若两个偏离系数都为 0.8，谱线净消光变为八成，源函数却不变。若两者不同，气体向视线补回的光也会变。
 

@@ -4,7 +4,13 @@
 
 ## 空气波长还是真空波长？
 
-同一频率的光在空气中传播得较慢，波长也较短。空气折射率为 $n$ 时， $\lambda_{\mathrm{vac}}=n\lambda_{\mathrm{air}}$。可见光附近若取 $n\approx1.00028$，在 600 nm 附近两者相差约 0.17 nm。若把这 0.17 nm 当成多普勒位移，速度偏差约 $84\ \mathrm{km\ s^{-1}}$。
+同一频率的光在空气中传播得较慢，波长也较短。空气折射率为 $n$ 时，真空波长和空气波长满足
+
+$$
+\lambda_{\mathrm{vac}}=n\lambda_{\mathrm{air}}.
+$$
+
+可见光附近若取 $n\approx1.00028$，在 600 nm 附近两者相差约 0.17 nm。若把这 0.17 nm 当成多普勒位移，速度偏差约 $84\ \mathrm{km\ s^{-1}}$。
 
 上面的数用来估量级。折射率随波长变化，实际转换要核对数据和线表采用的空气折射率公式。练习用 FITS 文件头中的 `AWAV` 表示空气波长；文本练习文件的 `waveobs` 列同样采用空气波长。对照[钠双线](../basics/identification.md)时，就查相应的空气波长。
 
@@ -23,9 +29,13 @@
 
 定义红移因子 $1+z=\lambda_{\mathrm{obs}}\lambda_0^{-1}$，即观测波长相对静止波长的倍数。若只有沿视线的相对运动，令 $\beta=v_r c^{-1}$，狭义相对论给出
 
-$\displaystyle 1+z=\sqrt{\frac{1+\beta}{1-\beta}},\qquad \beta=\frac{(1+z)^2-1}{(1+z)^2+1}.$
+$$1+z=\sqrt{\frac{1+\beta}{1-\beta}},\qquad \beta=\frac{(1+z)^2-1}{(1+z)^2+1}.$$
 
-第二式由第一式平方后解出。低速时只保留一次项就有 $z\simeq\beta$。若质心修正定义为再将波长乘以 $1+z_B$，两次缩放相乘，得到 $z_{\mathrm{corr}}=z+z_B+zz_B$。把上例两数分别看作 $cz$ 和 $cz_B$，交叉项 $czz_B$ 约为 $0.72\ \mathrm{m\ s^{-1}}$。精密质心修正还涉及观测时间、方向和引力效应，详见 [Wright & Eastman (2014)](https://doi.org/10.1086/678541) 的式（10）。
+第二式由第一式平方后解出。低速时只保留一次项就有 $z\simeq\beta$。若质心修正定义为再将波长乘以 $1+z_B$，两次缩放相乘，得到
+
+$$1+z_{\mathrm{corr}}=(1+z)(1+z_B),\qquad z_{\mathrm{corr}}=z+z_B+zz_B.$$
+
+把上例两数分别看作 $cz$ 和 $cz_B$，交叉项 $czz_B$ 约为 $0.72\ \mathrm{m\ s^{-1}}$。精密质心修正还涉及观测时间、方向和引力效应，详见 [Wright & Eastman (2014)](https://doi.org/10.1086/678541) 的式（10）。
 
 </details>
 

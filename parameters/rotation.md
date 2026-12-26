@@ -11,7 +11,13 @@
 | $20\ \mathrm{km\ s^{-1}}$ | 90° | $20\ \mathrm{km\ s^{-1}}$ |
 | $40\ \mathrm{km\ s^{-1}}$ | 30° | $20\ \mathrm{km\ s^{-1}}$ |
 
-只测得 $20\ \mathrm{km\ s^{-1}}$，无法从这两种情形中挑出一个。若另有自转周期 $P$ 和半径 $R$，在各纬度角速度相同的刚体自转近似下，可用 $v_{\mathrm{eq}}=2\pi RP^{-1}$ 交叉检查。由星斑得到的周期可能对应特定纬度。
+只测得 $20\ \mathrm{km\ s^{-1}}$，无法从这两种情形中挑出一个。若另有自转周期 $P$ 和半径 $R$，在各纬度角速度相同的刚体自转近似下，可用赤道周长和周期交叉检查：
+
+$$
+v_{\mathrm{eq}}=\frac{2\pi R}{P},\qquad v\sin i=v_{\mathrm{eq}}\sin i.
+$$
+
+由星斑得到的周期可能对应特定纬度。
 
 <details>
 <summary>动手检查：半径和周期能排除哪一种解释？</summary>
@@ -35,11 +41,15 @@
 
 把恒星投影圆盘半径取为 1，令自转轴在天球上的投影竖直。这里速度远小于光速，可用低速多普勒关系把视向速度看成速度轴上的位移。刚体自转时，横坐标为 $x$ 的整条竖带都有同一个视向速度 $v=Vx$，其中 $V=v_{\mathrm{eq}}\sin i\gt 0$。竖带长 $2\sqrt{1-x^2}$。若星面亮度均匀、各处谱线形状相同，用竖带面积除以圆盘面积 $\pi$，再由 $\mathrm dx=V^{-1}\mathrm dv$ 换成速度分布：
 
-$\displaystyle K(v)=\frac{2}{\pi V}\sqrt{1-x^2},\qquad x=vV^{-1},\quad -1\le x\le1 .$
+$$K(v)=\frac{2}{\pi V}\sqrt{1-x^2},\qquad x=vV^{-1},\quad -1\le x\le1 .$$
 
-区间外 $K=0$。若边缘较暗，可用线性临边昏暗律 $I(\mu)=I(1)(1-\epsilon+\epsilon\mu)$。这里 $I$ 是连续谱强度， $\epsilon$ 控制边缘变暗的程度，通常取 $0\le\epsilon\le1$； $\mu=\sqrt{1-x^2-y^2}$ 是表面法线与视线夹角的余弦， $y$ 为竖直坐标。沿带积分，常数项仍给出带长， $\mu$ 的积分则是半圆面积 $\tfrac{\pi}{2}(1-x^2)$。固定 $x$ 的竖带亮度正比于 $2(1-\epsilon)\sqrt{1-x^2}+\tfrac{\pi}{2}\epsilon(1-x^2)$。对全盘积分，利用 $\int\mu\ \mathrm dA=\frac{2\pi}{3}$，总亮度为 $\pi I(1)(1-\tfrac13\epsilon)$。把竖带亮度除以总亮度和 $V$，得
+区间外 $K=0$。若边缘较暗，可用线性临边昏暗律：
 
-$\displaystyle K(v)=\frac{2(1-\epsilon)\sqrt{1-x^2}+\tfrac{\pi}{2}\epsilon(1-x^2)} {\pi V(1-\tfrac13\epsilon)} .$
+$$I(\mu)=I(1)(1-\epsilon+\epsilon\mu).$$
+
+这里 $I$ 是连续谱强度， $\epsilon$ 控制边缘变暗的程度，通常取 $0\le\epsilon\le1$； $\mu=\sqrt{1-x^2-y^2}$ 是表面法线与视线夹角的余弦， $y$ 为竖直坐标。沿带积分，常数项仍给出带长， $\mu$ 的积分则是半圆面积 $\tfrac{\pi}{2}(1-x^2)$。固定 $x$ 的竖带亮度正比于 $2(1-\epsilon)\sqrt{1-x^2}+\tfrac{\pi}{2}\epsilon(1-x^2)$。对全盘积分，利用 $\int\mu\ \mathrm dA=\frac{2\pi}{3}$，总亮度为 $\pi I(1)(1-\tfrac13\epsilon)$。把竖带亮度除以总亮度和 $V$，得
+
+$$K(v)=\frac{2(1-\epsilon)\sqrt{1-x^2}+\tfrac{\pi}{2}\epsilon(1-x^2)} {\pi V(1-\tfrac13\epsilon)} .$$
 
 这里 $K(v)$ 已按 $\int_{-\infty}^{\infty}K(v)\ \mathrm dv=1$ 归一化。令 $\epsilon=0$ 就回到第一式。若局部谱线形状本身随位置明显变化，需要在星面上分别计算，再叠加各处的谱线。
 

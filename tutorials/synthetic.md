@@ -49,13 +49,13 @@ B 的铁氢比是 A 的 2 倍，为什么面积只有约 1.97 倍？[弱线近�
 
 设 $q$ 为铁氢比相对 A 的倍数， $T$ 为激发温度， $E$ 为下能级激发能。用玻尔兹曼因子相对于 5000 K 的变化调节线心光学深度，使两条线在 A 中的线心光学深度都为 0.04：
 
-$\displaystyle \tau_0=0.04\ q\exp\left[\frac{E}{k} \left(\frac{1}{5000\ \mathrm{K}}-\frac{1}{T}\right)\right].$
+$$\tau_0=0.04\ q\exp\left[\frac{E}{k} \left(\frac{1}{5000\ \mathrm{K}}-\frac{1}{T}\right)\right].$$
 
 当激发温度为 5000 K 时，括号里的两项相消，指数因子等于 1。若只升高激发温度，下能级激发能 $E$ 越高，线心光学深度增加的比例就越大。
 
 取玻尔兹曼常数 $k=8.617333262\times10^{-5}\ \mathrm{eV\ K^{-1}}$，其中 eV 是能量单位电子伏特，K 是温度单位开尔文。令高斯轮廓的标准差 $\sigma=0.005\ \mathrm{nm}$，线心波长为 $\lambda_0$。各窗口只计算本条线，用[辐射转移方程](../physics/transfer.md)中透过气层的背景项得到流量：
 
-$\displaystyle \tau_\lambda=\tau_0\exp\left[-\frac{(\lambda-\lambda_0)^2}{2\sigma^2}\right], \qquad f_\lambda=\exp(-\tau_\lambda).$
+$$\tau_\lambda=\tau_0\exp\left[-\frac{(\lambda-\lambda_0)^2}{2\sigma^2}\right], \qquad f_\lambda=\exp(-\tau_\lambda).$$
 
 例如 B 的线心流量是 $\exp(-0.08)\approx0.9231$。线心光学深度翻倍，线深还差一点才翻倍。
 

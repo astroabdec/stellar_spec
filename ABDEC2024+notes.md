@@ -144,7 +144,9 @@
 
 记氢、氦和其余元素的质量分数分别为 $X$、 $Y$ 和 $Z$，则
 
-$\displaystyle X+Y+Z=1$
+$$
+X+Y+Z=1
+$$
 
 [Asplund et al. (2009)](https://doi.org/10.1146/annurev.astro.46.060407.145222) 的表 4 给出的现今太阳光球质量分数为 $X_\odot=0.7381,\ Y_\odot=0.2485,\ Z_\odot=0.0134$。
 
@@ -156,11 +158,15 @@ $\displaystyle X+Y+Z=1$
 
 ~~铁是核聚变能够产生的最重的元素。~~ 大质量恒星核心的硅燃烧主要产生铁峰元素。许多晚型恒星的可见光谱中有大量可测的铁线，因此常用铁丰度作为金属丰度的指标：
 
-$\displaystyle [\mathrm{Fe/H}]=\log_{10}\frac{N_{\mathrm{Fe},\star}}{N_{\mathrm{H},\star}}-\log_{10}\frac{N_{\mathrm{Fe},\odot}}{N_{\mathrm{H},\odot}}$
+$$
+[\mathrm{Fe/H}]=\log_{10}\frac{N_{\mathrm{Fe},\star}}{N_{\mathrm{H},\star}}-\log_{10}\frac{N_{\mathrm{Fe},\odot}}{N_{\mathrm{H},\odot}}
+$$
 
 元素丰度 $\mathrm{A(X)}$ 表示恒星中某种元素 $\mathrm{X}$ 相对于 $\mathrm{H}$ 的原子数密度比的对数值。定义为
 
-$\displaystyle A(\mathrm{X})=\log_{10}\left(\frac{N_{\mathrm{X}}}{N_{\mathrm{H}}}\right)_{\star}+12$
+$$
+A(\mathrm{X})=\log_{10}\left(\frac{N_{\mathrm{X}}}{N_{\mathrm{H}}}\right)_{\star}+12
+$$
 
 不同模型和代码采用的丰度标度可能不同。
 
