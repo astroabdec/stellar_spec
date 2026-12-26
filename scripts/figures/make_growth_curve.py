@@ -2,17 +2,23 @@
 
 import matplotlib.pyplot as plt
 import numpy as np
+from scipy.integrate import quad
 from scipy.special import voigt_profile
 
 from style import BLUE, GOLD, GRAY, INK, apply_style, panel_title, save, style_axis
 
 apply_style()
 
-x = np.linspace(-300.0, 300.0, 240001)
-phi = voigt_profile(x, 1.0, 0.35)  # sigma = 1, Lorentz HWHM = 0.35
+def equivalent_width(strength):
+    # Symmetry lets us integrate both wings without a fixed wavelength cutoff.
+    def depth(x):
+        return -np.expm1(-strength * voigt_profile(x, 1.0, 0.35))
+
+    return 2 * quad(depth, 0, np.inf, epsabs=1e-11)[0]
+
 
 a = np.logspace(-3, 4, 260)
-w = np.array([np.trapezoid(1.0 - np.exp(-ai * phi), x) for ai in a])
+w = np.array([equivalent_width(ai) for ai in a])
 
 fig, ax = plt.subplots(figsize=(8.8, 5.0), layout="constrained")
 ax.loglog(a, w, color=BLUE, lw=1.8)

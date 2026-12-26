@@ -1,4 +1,4 @@
-"""Four residual patterns from analysis/fitting.md, as a 2-column schematic."""
+"""Residual patterns from analysis/fitting.md, as a 2-column schematic."""
 
 import matplotlib.pyplot as plt
 import numpy as np
@@ -29,14 +29,17 @@ cases.append(("Wing / resolution mismatch", obs_b, model))
 obs_c = model - 0.11 * gauss(x, center=0.39, sigma=0.055)
 cases.append(("Unmodeled narrow blend", obs_c, model))
 
-# (d) continuum offset
+# (d) constant additive background
 obs_d = model + 0.035
-cases.append(("Continuum offset", obs_d, model))
+cases.append(("Additive background", obs_d, model))
+
+# (e) divide by a continuum overestimated by 3.5 percent
+cases.append(("Continuum too high", model / 1.035, model))
 
 fig, axes = plt.subplots(
-    4,
+    len(cases),
     2,
-    figsize=(9.0, 9.6),
+    figsize=(9.0, 11.8),
     sharex=True,
     gridspec_kw={"width_ratios": [1.35, 1.0]},
     layout="constrained",

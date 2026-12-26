@@ -1,5 +1,9 @@
 # Figure scripts
 
+For the full set, use Python ≥ 3.11, NumPy ≥ 2.0, Matplotlib, pandas and SciPy.
+Only `make_afs_classic.py` needs pyAFS (install `pyafs-astro`, import `pyafs`).
+The published AFS figure uses version 1.0.0 (commit `1df1f9a`) with `mode="classic"`.
+
 Generate the custom figures used in `assets/figures/`:
 
 ```sh
@@ -9,14 +13,11 @@ for script in make_*.py; do
 done
 ```
 
-Requirements: Python with `numpy`, `matplotlib`, `pandas` and `scipy`.
-`make_afs_classic.py` also needs pyAFS ≥ 1.0. The published figure uses pyAFS 1.0.0 (commit `1df1f9a`) with `mode="classic"`.
-
-The HARPS, NARVAL and synthetic solar spectra are downloaded on first use from the Gaia FGK
-Benchmark Stars library into `~/.cache/stellar_spec_figures` by default. Set
-`STELLAR_SPEC_FIGURE_CACHE` to use another cache directory. The spectra are
-not stored in this repository. The synthetic Fe I exercise reads
-`tutorials/iron_demo.csv` directly.
+On first use, the scripts download HARPS, NARVAL and synthetic solar spectra from the Gaia FGK Benchmark Stars library.
+The default cache is `~/.cache/stellar_spec_figures`.
+Set `STELLAR_SPEC_FIGURE_CACHE` to use another directory.
+The spectra are not stored in this repository.
+The synthetic Fe I exercise reads `tutorials/iron_demo.csv` directly.
 
 | Script | Output | Notes |
 | --- | --- | --- |
@@ -28,7 +29,7 @@ not stored in this repository. The synthetic Fe I exercise reads
 | `make_two_window_normalization.py` | `two_window_normalization.png` | two-window continuum and EW |
 | `make_ew_windows.py` | `ew_windows.png` | EW vs integration window |
 | `make_synthetic_fe_lines.py` | `synthetic_fe_lines.png` | A/B/C synthetic Fe I lines |
-| `make_residual_patterns.py` | `residual_patterns.png` | synthetic residual schematic |
+| `make_residual_patterns.py` | `residual_patterns.png` | five residual patterns, including additive background and continuum errors |
 | `make_excitation_balance.py` | `excitation_balance.png` | synthetic excitation-balance schematic |
 | `make_convolution_area.py` | `convolution_area.png` | synthetic broadening schematic |
 | `make_growth_curve.py` | `growth_curve.png` | illustrative Voigt curve of growth |

@@ -3,7 +3,7 @@
 import matplotlib.pyplot as plt
 import numpy as np
 
-from figdata import load_harps
+from figdata import load_harps, select_rounded
 from style import BLUE, GOLD, INK, RED, apply_style, panel_title, save, style_axis
 
 apply_style()
@@ -12,7 +12,7 @@ sun = load_harps("Sun_HARPS_1_R42KNorm.txt.gz")
 wave = sun["waveobs"]
 flux = sun["flux"]
 
-window = (wave >= 588.7) & (wave <= 589.9)
+window = select_rounded(wave, 588.7, 589.9)
 w = wave[window]
 f = flux[window]
 
@@ -60,7 +60,7 @@ ax.set_xlim(588.68, 589.94)
 ax.set_ylim(0.04, 1.06)
 ax.set_xlabel("Wavelength [nm]")
 ax.set_ylabel("Normalized flux")
-panel_title(ax, "Solar sodium D doublet (1,200 pixels)")
+panel_title(ax, f"Solar sodium D doublet ({w.size:,} samples)")
 style_axis(ax)
 ax.legend(loc="lower center", bbox_to_anchor=(0.5, 0.02))
 save(fig, "na_doublet.png")
