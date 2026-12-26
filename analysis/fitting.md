@@ -8,7 +8,7 @@
 
 1. **定初值。** 可从测光估计目标的有效温度。若用[基准星](../resources/benchmarks.md)（benchmark star）检验方法，这类恒星已有独立测定的参考参数，可用来核对拟合结果。记下温度、表面重力初值和参考丰度，查[模型网格](../resources/atmospheres.md)能否覆盖这些参数。
 2. **定波段。** 从[线表](../resources/line_lists.md)选出目标线和邻线，给计算窗口两端留出展宽余量。先合成完整窗口，再遮掉不参与比较的坏点。
-3. **算出模型轮廓。** 由大气结构和元素丰度计算各层的吸收与发射，求解辐射转移。对一维合成谱，按需加入自转和[宏观湍流](../parameters/turbulence.md)展宽，再用观测对应的仪器轮廓做卷积。统一速度参考系、采样和归一化方式。
+3. **算出模型轮廓。** 由大气结构和元素丰度计算各层的吸收与发射，求解辐射转移。对一维合成光谱，按需加入自转和[宏观湍流](../parameters/turbulence.md)展宽，再用观测对应的仪器轮廓做卷积。统一速度参考系、采样和归一化方式。
 4. **一次只改一个量。** 先固定其他参数，改变铁丰度，观察铁线和邻线分别怎样变化。再改变温度，看看同一组线是否仍能同时吻合。
 
 ## 残差的形状与偏差来源
@@ -60,4 +60,4 @@ $\displaystyle -2\ln\mathcal L=\chi^2+\sum_i\ln(2\pi\sigma_i^2).$
 
 > **参考：** [García Pérez et al. (2016)](https://doi.org/10.3847/0004-6256/151/6/144)，*ASPCAP: The APOGEE Stellar Parameter and Chemical Abundances Pipeline* · [Aitken (1936)](https://doi.org/10.1017/S0370164600014346)，*IV.—On Least Squares and Linear Combination of Observations*
 
-[从谱线响应看参数简并](responses.md) · [比较两条模拟铁线](../tutorials/synthetic.md) · [误差与验证](uncertainties.md) · [分析方法](README.md) · [首页](../README.md)
+[下一步：误差与验证](uncertainties.md) · [分析方法](README.md) · [首页](../README.md)

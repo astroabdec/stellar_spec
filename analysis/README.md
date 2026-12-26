@@ -2,7 +2,7 @@
 
 拿到一维光谱，先查数据说明和文件头。地球的运动会影响观测到的谱线位置，处理管线可能已经做过修正。
 
-[检查数据](quality.md) → [核对波长](frames.md) → [估计连续谱](normalization.md) → [量面积](equivalent_width.md)或[拟合轮廓](fitting.md) → [估计误差](uncertainties.md)
+[检查数据](quality.md) → [核对波长](frames.md) → [估计连续谱](normalization.md) → [等效宽度](equivalent_width.md) → [从线强到丰度](abundance.md)，或[拟合轮廓](fitting.md) → [估计误差](uncertainties.md)
 
 ## 先检查数据
 
@@ -16,6 +16,8 @@
 | -------------------------------- | ------------------------------------------------ | ------------------------------------------ |
 | 谱线相对孤立，连续谱清楚         | 等效宽度法（equivalent width method）            | 积分区间、混合线、谱线是否饱和             |
 | 多条谱线重叠，或需要利用轮廓信息 | 光谱合成与拟合（spectral synthesis and fitting） | 线表是否完整、仪器轮廓、速度偏移、参数简并 |
+
+先用[从线强到丰度](abundance.md)中的弱线近似判断面积与吸收粒子数是否成正比；谱线饱和或多条线重叠时，改用[光谱拟合](fitting.md)。
 
 **误差与验证**（uncertainties and validation）：换一组合理的连续谱窗口，重复测量并比较差异。这个差异反映的是结果对窗口选择的敏感程度；完整的误差预算还需考虑观测噪声和模型等因素。
 
@@ -32,4 +34,4 @@
 
 > **参考：** [参数与丰度测量中的系统误差](../references.md#化学组成与丰度标度) · [视向速度与展宽的算法依据](../references.md#连续谱视向速度与展宽)。
 
-[从线强到丰度](abundance.md) · [工具与数据](../resources/README.md) · [动手练习](../tutorials/README.md) · [首页](../README.md)
+[全站路线](../OUTLINE.md) · [首页](../README.md)

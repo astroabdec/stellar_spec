@@ -1,12 +1,12 @@
 # 有效温度
 
-太阳光球各层的温度不同，为什么参数表里只填一个数？想象一个黑体，它每平方米每秒辐射的能量与恒星表面的平均值相同。这个黑体的温度就是恒星的**有效温度**（effective temperature）。把恒星表面的出射通量密度对波长积分，得到总通量：
+太阳光球各层的温度不同，为什么参数表里只填一个数？想象一个黑体，它每平方米每秒辐射的能量与恒星表面的平均值相同。这个黑体的温度就是恒星的**有效温度**（effective temperature）。把恒星表面的出射流量密度对波长积分，得到总流量：
 
 $$
 F_{\mathrm{bol}}=\sigma T_{\mathrm{eff}}^4 .
 $$
 
-这里 $\sigma$ 是斯忒藩–玻尔兹曼常数。表面总通量翻倍，有效温度只增加约 19%。两颗星即使总通量相同，各波长分到的能量也可以不同。
+这里 $\sigma$ 是斯特藩–玻尔兹曼常数。表面总流量翻倍，有效温度只增加约 19%。两颗星即使总流量相同，各波长分到的能量也可以不同。
 
 ## 光谱里哪里看得出温度？
 
@@ -62,4 +62,4 @@ $\displaystyle \log_{10}\epsilon_i-\log_{10}\epsilon_\star= \frac{E_i}{k\ln 10}\
 
 > **参考：** [Heiter et al. (2015)](https://doi.org/10.1051/0004-6361/201526319)，*Gaia FGK benchmark stars: Effective temperatures and surface gravities* · [Casagrande et al. (2010)](https://doi.org/10.1051/0004-6361/200913204)，*An absolutely calibrated T<sub>eff</sub> scale from the infrared flux method. Dwarfs and subgiants* · [Amarsi et al. (2018)](https://doi.org/10.1051/0004-6361/201732546)，*Effective temperature determinations of late-type stars based on 3D non-LTE Balmer line formation*
 
-[表面重力](gravity.md) · [激发与电离](../physics/populations.md) · [恒星参数](README.md) · [首页](../README.md)
+[下一步：表面重力](gravity.md) · [恒星参数](README.md) · [首页](../README.md)

@@ -2,7 +2,7 @@
 
 [练习一](../basics/README.md)用波长和间距辨认钠双线，[练习二](README.md)用等效宽度衡量铁线的强度。线深和等效宽度都可能随温度变化。怎样区分温度和铁丰度的影响？
 
-下载[这份模拟光谱 CSV](iron_demo.csv)，里面有三条谱。A 是基准，B 和 C 各改了一个条件：一份把铁氢比加倍，另一份只升高激发温度。哪一份更富铁？
+下载[这份模拟光谱 CSV](iron_demo.csv)，里面有三条光谱。A 是基准，B 和 C 各改了一个条件：一份把铁氢比加倍，另一份只升高激发温度。哪一份更富铁？怎样区分温度和[铁丰度](../parameters/metallicity.md#怎样读懂铁丰度)的影响？
 
 这里的**激发温度**只控制中性铁原子在各能级上的分布，不能直接当作恒星的有效温度。[有效温度](../parameters/temperature.md)则由恒星表面每平方米每秒辐射的总能量决定。
 
@@ -17,7 +17,7 @@
 <details>
 <summary>两条线的深浅排序为什么不同？</summary>
 
-用 1 减去线心流量，得到下表的相对深度。
+用 1 减去线心流量，得到下表的线深。
 
 | 模拟谱 | 600 nm，低激发能 | 601 nm，高激发能 | 改了什么？ |
 | --- | ---: | ---: | --- |
@@ -30,13 +30,13 @@
   <sub>数据来源：<a href="iron_demo.csv">iron_demo.csv</a>；本仓库自绘</sub>
 </p>
 
-第一张图里 B 最深，第二张却是 C。两条线一起看，B 的增强幅度一致，C 的高激发能线增强得更多。**B 的铁氢比最高，A 和 C 的铁氢比相同。**
+第一张图里 B 最深，第二张却是 C。两条线一起看，B 的增强幅度一致，C 的高激发能线增强得更多。B 的铁氢比最高，A 和 C 的铁氢比相同。
 
 为什么 C 连 600 nm 的线也变深了？“低激发能”是相对 3 eV 而言的，1 eV 仍比基态高。本练习固定了中性铁比例和[配分函数](../physics/populations.md)，只让玻尔兹曼因子随温度变化。升温后，两个下能级上的原子都增多，3 eV 那一级增加的比例更大。
 
 再用[梯形法](README.md)量一遍，每条线各积 8 个小梯形。600 nm 处，A、B、C 的等效宽度依次约为 4.94、9.75、7.23 mÅ；601 nm 处则为 4.94、9.75、15.30 mÅ。改用吸收面积比较，B 和 C 的排序仍会交换。
 
-B 的铁氢比是 A 的 2 倍，为什么面积只有约 1.97 倍？[弱线近似](../analysis/abundance.md)把吸收深度看成与吸收粒子数成正比。这里线心已开始轻微饱和，粒子数翻倍，吸收深度从 3.92% 增至 7.69%，略低于 7.84%。下一节可以复算这个差别。
+B 的铁氢比是 A 的 2 倍，为什么面积只有约 1.97 倍？[弱线近似](../analysis/abundance.md)把线深看成与吸收粒子数成正比。这里线心已开始轻微饱和，粒子数翻倍，线深从 3.92% 增至 7.69%，略低于 7.84%。[从线强到丰度](../analysis/abundance.md#什么时候可以按比例算)一节可复算这个差别。
 
 </details>
 
@@ -57,7 +57,7 @@ $\displaystyle \tau_0=0.04\ q\exp\left[\frac{E}{k} \left(\frac{1}{5000\ \mathrm{
 
 $\displaystyle \tau_\lambda=\tau_0\exp\left[-\frac{(\lambda-\lambda_0)^2}{2\sigma^2}\right], \qquad f_\lambda=\exp(-\tau_\lambda).$
 
-例如 B 的线心流量是 $\exp(-0.08)\approx0.9231$。线心光学深度翻倍，吸收深度还差一点才翻倍。
+例如 B 的线心流量是 $\exp(-0.08)\approx0.9231$。线心光学深度翻倍，线深还差一点才翻倍。
 
 </details>
 
@@ -67,8 +67,8 @@ $\displaystyle \tau_\lambda=\tau_0\exp\left[-\frac{(\lambda-\lambda_0)^2}{2\sigm
 
 比较两份观测谱前，先[匹配分辨率](../basics/resolution.md)：把分辨率较高的光谱展宽到与另一份具有相同的仪器轮廓。单把波长采样点对齐，窄线仍会一深一浅。再分别约束两颗星的温度和重力，检查多条不同激发能、不同强度的铁线能否给出一致的丰度。
 
-把[太阳观测谱和 Turbospectrum 合成谱](../resources/benchmarks.md)叠在一起，差异可能集中在线心，也可能只出现在一侧的线翼。[残差图](../analysis/fitting.md)可以帮助区分波长偏移、展宽和邻线的影响。
+把[太阳观测谱和 Turbospectrum 合成光谱](../resources/benchmarks.md)叠在一起，差异可能集中在线心，也可能只出现在一侧的线翼。[残差图](../analysis/fitting.md)可以帮助区分波长偏移、展宽和邻线的影响。
 
 > **模型依据：** [玻尔兹曼分布](../physics/populations.md)与[单层气体的透射项](../physics/transfer.md)，参见 Rutten 的 [*Radiative Transfer in Stellar Atmospheres*](https://robrutten.nl/Radiative_Transfer.html)。本页波长、光学深度和温度均为教学设定。真实太阳铁线的选择见 [Scott et al. (2015)](https://doi.org/10.1051/0004-6361/201424110)。
 
-[下一步：比较三份太阳光谱](observed_synthetic.md) · [铁丰度与金属丰度](../parameters/metallicity.md#怎样读懂铁丰度) · [动手练习](README.md#入门练习) · [首页](../README.md)
+[下一步：比较三份太阳光谱](observed_synthetic.md) · [动手练习](README.md#入门练习) · [首页](../README.md)

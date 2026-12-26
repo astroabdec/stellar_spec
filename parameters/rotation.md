@@ -16,15 +16,15 @@
 <details>
 <summary>动手检查：半径和周期能排除哪一种解释？</summary>
 
-设一颗模拟恒星的半径为 690 000 km，自转周期为 2 天。一天有 86 400 秒，赤道速度约为 $2\pi\times690000/(2\times86400)=25.1$ km/s。若测得 $v\sin i=20$ km/s，则 $\sin i\approx0.80$，按常用的 0°–90° 范围取 $i\approx53°$。若测得 30 km/s，反推的正弦值会超过 1。此时先复查半径、周期、仪器展宽和测量误差。
+设一颗模拟恒星的半径为 690 000 km，自转周期为 2 天。一天有 86 400 秒，赤道速度约为 $2\pi\times690000/(2\times86400)=25.1\ \mathrm{km\ s^{-1}}$。若测得 $v\sin i=20\ \mathrm{km\ s^{-1}}$，则 $\sin i\approx0.80$，按常用的 0°–90° 范围取 $i\approx53°$。若测得 $30\ \mathrm{km\ s^{-1}}$，反推的正弦值会超过 1。此时先复查半径、周期、仪器展宽和测量误差。
 
 </details>
 
 ## 为什么不直接量半高全宽？
 
-先选几条混合较少的金属线，用大气模型和线表[算出预测光谱](../analysis/fitting.md)，即**合成谱**（synthetic spectrum）。仪器的响应曲线乘在流量上，影响背景高低；**仪器轮廓**（line spread function，LSF）描述单色光在相邻波长上的分布，直接影响线宽。
+先选几条混合较少的金属线，用大气模型和线表[算出预测光谱](../analysis/fitting.md)，即**合成光谱**（synthetic spectrum）。仪器的响应曲线乘在流量上，影响背景高低；**仪器轮廓**（instrumental profile，即线扩散函数 line spread function，LSF）描述单色光在相邻波长上的分布，直接影响线宽。
 
-用观测对应的仪器轮廓对合成谱做卷积，再比较不同自转和宏观湍流组合的线芯与两翼。自转展宽还取决于星面亮度怎样从中心向边缘变化。两条半高全宽相同的轮廓，翼部仍可能不同。
+用观测对应的仪器轮廓对合成光谱做卷积，再比较不同自转和宏观湍流组合的线心与两翼。自转展宽还取决于星面亮度怎样从中心向边缘变化。两条半高全宽相同的轮廓，翼部仍可能不同。
 
 如果从零到每秒几千米的模型在观测噪声内都能解释数据，报告允许的范围或上限更合适。测量下限还取决于信噪比和其他展宽机制，不能仅由仪器的分辨本领确定。
 
@@ -47,4 +47,4 @@ $\displaystyle K(v)=\frac{2(1-\epsilon)\sqrt{1-x^2}+\tfrac{\pi}{2}\epsilon(1-x^2
 
 > **参考：** Gray 的 [*The Observation and Analysis of Stellar Photospheres*](https://www.cambridge.org/highereducation/books/the-observation-and-analysis-of-stellar-photospheres/67B340445C56F4421BCBA0AFFAAFDEE0)，其中讨论了恒星光球的速度场与线形。
 
-[检查观测数据](../analysis/quality.md) · [光谱拟合](../analysis/fitting.md) · [恒星参数](README.md) · [首页](../README.md)
+[下一步：互相关与展宽函数](../analysis/broadening_function.md) · [恒星参数](README.md) · [首页](../README.md)

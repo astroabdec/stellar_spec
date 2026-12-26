@@ -4,7 +4,7 @@
 
 | 手头的问题 | 相关词条和练习 |
 | --- | --- |
-| 怎样从一份太阳光谱画出两条钠线？ | [下载数据并画图](basics/README.md) · [读懂纵轴](basics/spectrum.md) |
+| 怎样从一份太阳光谱画出两条钠线？ | [用五个点读懂坐标](basics/first_steps.md) · [下载数据并画图](basics/README.md#练习一辨认太阳钠双线) · [读懂纵轴](basics/spectrum.md) |
 | 一条吸收线有多强？ | [用五个点算面积](tutorials/README.md) · [比较两种分辨率](basics/resolution.md) |
 | 观测文件里的波长和流量能直接用吗？ | [文件格式](basics/files.md) · [分析前的检查](analysis/README.md) |
 | 论文里的符号和缩写是什么意思？ | [中英术语表](glossary.md) · [恒星参数表](parameters/README.md) |
@@ -31,7 +31,7 @@
 
 ### 自己提出问题
 
-选定一个可测量的量，提前写下判断标准。[四份太阳光谱的小课题](tutorials/project.md)给出从选样到报告的完整示例。想检验模型时，再做[更换线表](tutorials/line_list_comparison.md)和[合成程序](tutorials/synthesis_codes.md)的实验。
+先用[三份太阳光谱和归一化对照](tutorials/README.md#对照实验)检查观测、合成和连续谱差异，再选一个可测量的量，提前写下判断标准。[四份太阳光谱的小课题](tutorials/project.md)给出从选样到报告的完整示例。想检验模型时，再做[更换线表](tutorials/line_list_comparison.md)和[合成程序](tutorials/synthesis_codes.md)的实验。
 
 ## 三、完整目录
 
@@ -115,4 +115,4 @@
 
 想从物理上推一遍线强，可以依次展开[静力平衡](physics/atmosphere.md)、[辐射转移的形式解](physics/transfer.md)、[萨哈与玻尔兹曼分布](physics/populations.md)和[生长曲线](analysis/abundance.md)。若文献用了丰度修正，再看[能级布居偏离热平衡的影响](physics/lte.md)。
 
-[首页](README.md) · [延伸阅读](references.md) · [研讨班资料](slides/README.md) · [参与编写](CONTRIBUTING.md)
+[从光谱基础开始](basics/README.md) · [首页](README.md)

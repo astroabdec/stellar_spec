@@ -4,7 +4,7 @@
 
 ## 空气波长还是真空波长？
 
-同一频率的光在空气中传播得较慢，波长也较短。空气折射率为 $n$ 时， $\lambda_{\mathrm{vac}}=n\lambda_{\mathrm{air}}$。可见光附近若取 $n\approx1.00028$，600 nm 左右的差距约为 0.17 nm。若将这段差值误认为多普勒位移，速度偏差可达约 $84\ \mathrm{km\ s^{-1}}$。
+同一频率的光在空气中传播得较慢，波长也较短。空气折射率为 $n$ 时， $\lambda_{\mathrm{vac}}=n\lambda_{\mathrm{air}}$。可见光附近若取 $n\approx1.00028$，在 600 nm 附近两者相差约 0.17 nm。若把这 0.17 nm 当成多普勒位移，速度偏差约 $84\ \mathrm{km\ s^{-1}}$。
 
 上面的数用来估量级。折射率随波长变化，实际转换要核对数据和线表采用的空气折射率公式。练习用 FITS 文件头中的 `AWAV` 表示空气波长；文本练习文件的 `waveobs` 列同样采用空气波长。对照[钠双线](../basics/identification.md)时，就查相应的空气波长。
 
@@ -35,4 +35,4 @@ $\displaystyle 1+z=\sqrt{\frac{1+\beta}{1-\beta}},\qquad \beta=\frac{(1+z)^2-1}{
 
 > **参考：** [Blanco-Cuaresma et al. (2014b)](https://doi.org/10.1051/0004-6361/201323153)，*The Gaia FGK benchmark stars: High resolution spectral library* · [NIST Atomic Spectra Database](https://www.nist.gov/pml/atomic-spectra-database)
 
-[估计连续谱](normalization.md) · [分析方法](README.md) · [首页](../README.md)
+[下一步：估计连续谱](normalization.md) · [分析方法](README.md) · [首页](../README.md)

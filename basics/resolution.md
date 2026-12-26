@@ -18,18 +18,18 @@
 
 ## 能分开多近的两条线？
 
-给光谱仪送入一束波长极集中的光，仪器仍会把它记录成有宽度的峰。这个轮廓叫**仪器线扩散函数**（line spread function，LSF）。常用它的半高全宽 $\Delta\lambda$ 估计一个分辨单元的宽度。
+给光谱仪送入一束波长极集中的光，仪器仍会把它记录成有宽度的峰。这个轮廓叫**仪器轮廓**（instrumental profile，即线扩散函数 line spread function，LSF）。常用它的半高全宽 $\Delta\lambda$ 估计一个分辨单元的宽度。
 
 $$
 R=\frac{\lambda}{\Delta\lambda},\qquad \Delta v \simeq \frac{c}{R}.
 $$
 
-分辨本领 $R$ 是波长与仪器线宽之比。按[低速多普勒关系](../parameters/radial_velocity.md)，相对线宽 $\Delta\lambda\ \lambda^{-1}=R^{-1}$ 乘光速 $c$，就得到相应的速度宽度 $\Delta v$。在 615 nm 处， $R=42\ 000$ 对应约 0.0146 nm，折合 $7.1\ \mathrm{km\ s^{-1}}$。相隔 0.005 nm 的两条窄线很容易混在一起。能否看出两个谷底，还取决于线强比、线形和噪声。
+分辨本领 $R$ 是波长与仪器线宽之比。按[低速多普勒关系](../parameters/radial_velocity.md)，把相对线宽 $\Delta\lambda\,\lambda^{-1}=R^{-1}$ 乘以光速 $c$，就得到速度宽度 $\Delta v$。在 615 nm 处， $R=42\ 000$ 对应约 0.0146 nm，折合 $7.1\ \mathrm{km\ s^{-1}}$。相隔 0.005 nm 的两条窄线很容易混在一起。能否看出两个谷底，还取决于线强比、线形和噪声。
 
 <details>
 <summary>怎样把两份光谱调到相同分辨率？</summary>
 
-若两台仪器的线扩散函数都近似高斯形，按[卷积时方差相加](../physics/broadening.md)的规则，从高分辨本领 $R_1$ 降到较低的 $R_2$，额外平滑核的速度半高全宽为
+若两台仪器的仪器轮廓都近似高斯形，按[卷积时方差相加](../physics/broadening.md)的规则，从高分辨本领 $R_1$ 降到较低的 $R_2$，额外平滑核的速度半高全宽为
 
 $\displaystyle W_{\mathrm{add}}=c\sqrt{R_2^{-2}-R_1^{-2}}.$
 
@@ -45,7 +45,7 @@ $\displaystyle W_{\mathrm{add}}=c\sqrt{R_2^{-2}-R_1^{-2}}.$
 
 ## 如何区分弱吸收线与噪声？
 
-**信噪比**（S/N）是信号与噪声标准差之比。归一化连续谱附近，若流量约为 1、单点标准差为 0.01，单点 S/N 约为 100。一个低了 2% 的点只偏离约两倍标准差。先看相邻点能否勾出合理的线形，再查另一份曝光。
+**信噪比**（S/N）是信号与噪声标准差之比。连续谱归一化后，在流量约为 1 处，若单点标准差为 0.01，单点 S/N 约为 100。一个低了 2% 的点只偏离约两倍标准差。先看相邻点能否勾出合理的线形，再查另一份曝光。
 
 同一份光谱的 S/N 随波段而变，按像素和按分辨单元计算的结果也不同。只有各点噪声独立、方差相近，且信号水平大致相同时，合并 $n$ 个点才大致带来 $\sqrt n$ 倍的提升。经过平滑或重采样的点往往彼此相关。
 
@@ -53,4 +53,4 @@ $\displaystyle W_{\mathrm{add}}=c\sqrt{R_2^{-2}-R_1^{-2}}.$
 
 谱线的本征宽度取决于[恒星大气](../physics/atmosphere.md)中的热运动、碰撞等[展宽机制](../physics/broadening.md)。
 
-[误差与验证](../analysis/uncertainties.md) · [光谱基础](README.md) · [首页](../README.md)
+[下一步：谱线展宽](../physics/broadening.md) · [光谱基础](README.md) · [首页](../README.md)

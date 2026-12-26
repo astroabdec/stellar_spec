@@ -14,4 +14,4 @@
 
 资料中的临时线表仅供测试。
 
-[软件版本与数据来源](../resources/README.md) · [首页](../README.md)
+[研讨班笔记](../ABDEC2024+notes.md) · [首页](../README.md)

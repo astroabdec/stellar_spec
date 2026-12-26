@@ -1,14 +1,14 @@
 # 谱线展宽
 
-即使能把望远镜和恒星之间的相对运动完全扣掉，谱线仍有宽度。同一跃迁的吸收或发射信号在波长上铺开，叫**谱线展宽**（line broadening）。要判断宽度从哪里来，先看[线芯和线翼](../basics/identification.md)。
+即使能把望远镜和恒星之间的相对运动完全扣掉，谱线仍有宽度。同一跃迁的吸收或发射信号在波长上铺开，叫**谱线展宽**（line broadening）。要判断宽度从哪里来，先看[线心和线翼](../basics/identification.md)。
 
 | 机制 | 在轮廓上找什么？ | 怎样交叉检查？ |
 | --- | --- | --- |
-| 热运动 Thermal Doppler broadening | 沿视线的热速度分量近似服从高斯分布，主要影响线芯 | 温度相同，质量小的粒子速度分布较宽 |
+| 热运动 Thermal Doppler broadening | 沿视线的热速度分量近似服从高斯分布，主要影响线心 | 温度相同，质量小的粒子速度分布较宽 |
 | 自然与碰撞展宽 Damping | 能级寿命有限及碰撞都能产生延伸较远的翼 | 对强线检查阻尼常数、当地粒子密度和压强 |
 | 微观湍流 Microturbulence | 一维模型中增加局部多普勒宽度 | 看强弱线推得的丰度是否一致 |
-| 自转与宏观湍流 Rotation and macroturbulence | 不同表面区域的谱线错开后叠加 | 比较多条孤立线的完整轮廓 |
-| 仪器展宽 Instrumental broadening | 仪器把单色光分散到相邻的波长位置 | 查看同一波段的标定线或仪器线扩散函数 |
+| [自转](../parameters/rotation.md)与宏观湍流 Rotation and macroturbulence | 不同表面区域的谱线错开后叠加 | 比较多条孤立线的完整轮廓 |
+| 仪器展宽 Instrumental broadening | 仪器把单色光分散到相邻的波长位置 | 查看同一波段的标定线或仪器轮廓 |
 
 ## 展宽会把面积也变大吗？
 
@@ -16,14 +16,14 @@
 
 <p align="center">
   <img src="../assets/figures/convolution_area.png" alt="高斯卷积核把较窄的吸收线展宽变浅；左右两图对比显示半高全宽增大但吸收面积不变" width="760"><br>
-  <sub>示意图：左为 σ = 7 km/s 的高斯卷积核，右为卷积前后的谱线；本仓库自绘</sub>
+  <sub>示意图：左为 σ = 7 km s⁻¹ 的高斯卷积核，右为卷积前后的谱线；本仓库自绘</sub>
 </p>
 
 微观湍流作用在谱线形成过程中。对于线心已饱和的吸收线，增加局部多普勒宽度能让原本吸收较弱的两侧吸收更多光，等效宽度也可能增加。若看到面积改变，先检查积分窗口、连续谱和邻线，再考虑这类物理效应。
 
 ### 窗口太窄会漏掉多少吸收？
 
-把 HARPS 的同一次太阳观测降到分辨本领 42 000，Fe I 615.162 nm 的线深从 0.309 降至 0.228，减少约 26%。用[练习二的梯形法](../tutorials/README.md)分别量两次，先只取线芯附近的 21 个点，再扩到 61 个点：
+把 HARPS 的同一次太阳观测降到分辨本领 42 000，Fe I 615.162 nm 的线深从 0.309 降至 0.228，减少约 26%。用[练习二的梯形法](../tutorials/README.md)分别量两次，先只取线心附近的 21 个点，再扩到 61 个点：
 
 | 积分窗口（nm，含两端） | 原分辨率的等效宽度（mÅ） | 降低分辨率后的等效宽度（mÅ） |
 | --- | ---: | ---: |
@@ -66,14 +66,14 @@ $\displaystyle L(v)=\frac{\gamma}{\pi(v^2+\gamma^2)},\qquad V(v)=\int_{-\infty}^
   <sub>图源：<a href="https://commons.wikimedia.org/wiki/File:VoigtPDF.svg">Shiyu Ji，沃伊特轮廓</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></sub>
 </p>
 
-把横轴看作相对线心的速度，纵轴表示单位速度区间内的相对权重。品红线是纯高斯轮廓，红线是纯洛伦兹轮廓，蓝线和绿线兼有两种展宽。看远离线心的两端，洛伦兹轮廓按 $v^{-2}$ 衰减，比高斯轮廓下降得慢。图中画的是展宽轮廓。要得到观测流量，还要计算辐射转移。
+图中横轴为相对线心的速度，纵轴为单位速度区间内的相对权重。品红线是纯高斯轮廓，红线是纯洛伦兹轮廓，蓝线和绿线兼有两种展宽。在远离线心的两端，洛伦兹轮廓按 $v^{-2}$ 衰减，比高斯轮廓下降得慢。图中画的是展宽轮廓。要得到观测流量，还要计算辐射转移。
 
 </details>
 
 <details>
 <summary>卷积展宽在什么条件下保持等效宽度不变？</summary>
 
-令吸收深度 $d(\lambda)=1-f_\lambda$，平滑核 $K$ 描述仪器怎样把一个波长的信号分到邻近波长。平坦连续谱下，观测到的吸收深度就是 $K$ 与 $d$ 的卷积。若核的积分为 1，平坦连续谱经过平滑仍为 1。对整条线积分并交换积分顺序：
+令线深（吸收深度） $d(\lambda)=1-f_\lambda$，平滑核 $K$ 描述仪器怎样把一个波长的信号分到邻近波长。平坦连续谱下，观测到的线深就是 $K$ 与 $d$ 的卷积。若核的积分为 1，平坦连续谱经过平滑仍为 1。对整条线积分并交换积分顺序：
 
 $\displaystyle \int (K\ast d)(\lambda)\ \mathrm d\lambda =\int d(u)\left[\int K(\lambda-u)\ \mathrm d\lambda\right]\mathrm du =\int d(u)\ \mathrm du .$
 
@@ -85,4 +85,4 @@ $\displaystyle \int (K\ast d)(\lambda)\ \mathrm d\lambda =\int d(u)\left[\int K(
 
 如果仪器和速度场都能解释线宽，线强却一直对不上，还可以检查[能级布居是否偏离 LTE](lte.md)。
 
-[微观与宏观湍流](../parameters/turbulence.md) · [投影自转速度](../parameters/rotation.md) · [谱线物理](README.md) · [首页](../README.md)
+[下一步：局部热动平衡与偏离](lte.md) · [谱线物理](README.md) · [首页](../README.md)

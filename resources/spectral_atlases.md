@@ -8,7 +8,7 @@
 | --- | --- | --- |
 | 同一目标在不同仪器上的观测 | [Gaia FGK 基准星光谱库](https://www.blancocuaresma.com/s/benchmarkstars) | 找 `Sun` 下的 HARPS 和 NARVAL，先选相同分辨率、相同归一化状态的产品 |
 | 太阳吸收线的位置和细微不对称 | [IAG 太阳光谱图集](https://doi.org/10.1051/0004-6361/201527530) | 这是用傅里叶变换光谱仪（FTS）取得的全日面积分光谱。先核对波长标度和地球大气吸收 |
-| 同一颗星的观测谱和现成合成谱 | [基准星光谱库中的配对文件](benchmarks.md) | `synthetic_turbospectrum` 标记合成谱；名字里的 `Sun` 也会出现在合成谱中 |
+| 同一颗星的观测谱和现成合成光谱 | [基准星光谱库中的配对文件](benchmarks.md) | `synthetic_turbospectrum` 标记合成光谱；名字里的 `Sun` 也会出现在合成光谱中 |
 | 温度或表面重力变化时，整段光谱怎样变 | [Göttingen PHOENIX 光谱库](https://phoenix.astro.physik.uni-goettingen.de/) | 选相邻网格点，保持其他参数相同，核对波长数组和流量单位 |
 | 想找不同化学组成的模型光谱 | [MAST 的 BOSZ 光谱库](https://archive.stsci.edu/hlsp/bosz) | 记下发布版本、模型大气、化学组成和分辨率，确认目标波段有足够的采样点 |
 
@@ -22,4 +22,4 @@
 
 > **参考：** [基准星光谱库及其论文](../references.md#太阳练习的数据来源)。IAG 太阳光谱图集的波长校准见 [Reiners et al. (2016)](https://doi.org/10.1051/0004-6361/201527530)，地球大气吸收校正见 [Baker et al. (2020)](https://doi.org/10.3847/1538-4365/ab6a1c)。
 
-[基准星与光谱库](benchmarks.md) · [原子与分子线表](line_lists.md) · [工具与数据](README.md) · [首页](../README.md)
+[下一步：基准星与光谱库](benchmarks.md) · [工具与数据](README.md) · [首页](../README.md)

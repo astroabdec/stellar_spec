@@ -1,6 +1,6 @@
 # 从线强到丰度
 
-把[连续谱归一化](../basics/continuum.md)到 1，沿波长积分吸收深度，就得到[等效宽度](equivalent_width.md)（EW）。这里用等效宽度衡量线强，而不是线心深度：线变宽时，即使线心变浅，面积仍可能不变。同一条太阳铁线在[降低分辨率](../basics/resolution.md)后，最低点的归一化流量从 0.691 升到 0.772；吸收明显变浅，等效宽度却只从 48.0 mÅ 变到 48.1 mÅ。
+把[连续谱归一化](../basics/continuum.md)到 1，沿波长积分线深，就得到[等效宽度](equivalent_width.md)（EW）。这里用等效宽度衡量线强，而不是线深：线变宽时，即使线心变浅，面积仍可能不变。同一条太阳铁线在[降低分辨率](../basics/resolution.md)后，最低点的归一化流量从 0.691 升到 0.772；吸收明显变浅，等效宽度却只从 48.0 mÅ 变到 48.1 mÅ。
 
 假如另一颗星的同一条 Fe I 线只有 24 mÅ，能直接说它的铁氢比只有太阳的一半吗？这取决于谱线是否饱和，也取决于两颗星的大气条件。
 
@@ -29,13 +29,13 @@ Fe I 表示中性铁。已经失去一个电子的 Fe II 离子不会参与这�
 当线心已吸收了大部分背景光，继续增加铁丰度，线心就很难再按原来的比例变深。把一系列丰度和相应的等效宽度画成图，就得到这条线在给定模型下的**生长曲线**（curve of growth）。
 
 <p align="center">
-  <img src="../assets/figures/growth_curve.png" alt="双对数坐标上的生长曲线：初始弱线段斜率约 1，线芯饱和后曲线变平，阻尼翼主导后斜率趋近 1/2" width="700"><br>
+  <img src="../assets/figures/growth_curve.png" alt="双对数坐标上的生长曲线：初始弱线段斜率约 1，线心饱和后曲线变平，阻尼翼主导后斜率趋近 1/2" width="700"><br>
   <sub>示意曲线：归一化 Voigt 轮廓（σ = 1，γ = 0.35），纵横坐标按模型缩放；本仓库自绘</sub>
 </p>
 
-横轴表示吸收粒子数的对数，纵轴表示等效宽度的对数。从左向右看，弱线段的斜率接近 1，线芯饱和后曲线变平，阻尼翼占主导时斜率趋近 0.5。图中的标度来自简化的 Voigt 模型，数值是任意的，不能直接用来定位太阳铁线。
+横轴表示吸收粒子数的对数，纵轴表示等效宽度的对数。从左向右看，弱线段的斜率接近 1，线心饱和后曲线变平，阻尼翼占主导时斜率趋近 0.5。图中的标度来自简化的 Voigt 模型，数值是任意的，不能直接用来定位太阳铁线。
 
-为什么曲线又变陡了？能级寿命有限和粒子碰撞使吸收轮廓带上延伸很远的翼。远离线心时，这部分吸收近似按离线心距离的平方反比衰减，称为[洛伦兹远翼](../physics/broadening.md)（Lorentzian wings）。即使线芯已饱和，增加吸收粒子仍能让远翼明显变强。**阻尼参数**（damping parameter）在这里指洛伦兹半高半宽与多普勒宽度之比；多普勒宽度相同时，阻尼参数越大，远翼越早对面积产生明显影响。
+为什么曲线又变陡了？能级寿命有限和粒子碰撞使吸收轮廓带上延伸很远的翼。远离线心时，这部分吸收近似按离线心距离的平方反比衰减，称为[洛伦兹远翼](../physics/broadening.md)（Lorentzian wings）。即使线心已饱和，增加吸收粒子仍能让远翼明显变强。**阻尼参数**（damping parameter）在这里指洛伦兹半高半宽与多普勒宽度之比；多普勒宽度相同时，阻尼参数越大，远翼越早对面积产生明显影响。
 
 要判断 48.1 mÅ 附近还能不能按比例算，可以用同一套模型，在拟合值两侧各改动一点铁丰度。若铁丰度增加 0.1 dex，等效宽度的常用对数也增加约 0.1，局部斜率就接近 1，符合弱线近似。若后者只增加了 0.04，就不能用面积比直接推算丰度比。
 
@@ -47,7 +47,7 @@ Fe I 表示中性铁。已经失去一个电子的 Fe II 离子不会参与这�
 $\displaystyle W_\lambda=\int[1-\exp(-N_l s_\lambda)]\ \mathrm d\lambda .$
 
 1. **弱线。** 若各处 $\tau_\lambda\ll1$，展开指数并保留一次项，得 $W_\lambda\simeq N_l\int s_\lambda\ \mathrm d\lambda$。只要截面积分固定，光学深度摊宽一些并不改变面积。
-2. **多普勒线芯饱和。** 令 $x=(\lambda-\lambda_0)\Delta\lambda_D^{-1}$，其中 $\lambda_0$ 是线心， $\Delta\lambda_D$ 是高斯光学深度轮廓降至峰值 $e^{-1}$ 处的半宽（对应标准差 $\sigma=\frac{\Delta\lambda_D}{\sqrt{2}}$）。若 $\tau_\lambda=\tau_0 e^{-x^2}$，当线心光学深度 $\tau_0\gg1$ 时，令 $\tau_\lambda=1$ 得 $x^2=\ln\tau_0$。把这段近乎全黑的区域当矩形，估得 $W_\lambda\sim2\Delta\lambda_D\sqrt{\ln\tau_0}$。例如 $\tau_0$ 从 10 增到 100， $\sqrt{\ln\tau_0}$ 只从 1.5 增到 2.1：粒子数变为 10 倍，这个矩形只宽了约四成。增加粒子主要把饱和区略微推宽。
+2. **多普勒线心饱和。** 令 $x=(\lambda-\lambda_0)\Delta\lambda_D^{-1}$，其中 $\lambda_0$ 是线心， $\Delta\lambda_D$ 是高斯光学深度轮廓降至峰值 $e^{-1}$ 处的半宽（对应标准差 $\sigma=\frac{\Delta\lambda_D}{\sqrt{2}}$）。若 $\tau_\lambda=\tau_0 e^{-x^2}$，当线心光学深度 $\tau_0\gg1$ 时，令 $\tau_\lambda=1$ 得 $x^2=\ln\tau_0$。把这段近乎全黑的区域当矩形，估得 $W_\lambda\sim2\Delta\lambda_D\sqrt{\ln\tau_0}$。例如 $\tau_0$ 从 10 增到 100， $\sqrt{\ln\tau_0}$ 只从 1.5 增到 2.1：粒子数变为 10 倍，这个矩形只宽了约四成。增加粒子主要把饱和区略微推宽。
 3. **阻尼翼占主导。** 若吸收延伸到[洛伦兹远翼](../physics/broadening.md)，固定阻尼参数时 $\tau_\lambda\propto N_l x^{-2}$。令其等于 1，边界距离就正比于 $\sqrt{N_l}$，等效宽度也近似按这个比例增长。例如 $N_l$ 增为 4 倍时，边界退到 2 倍远，等效宽度也约为 2 倍。
 
 三段描述的是不同极限。把横轴从下能级柱密度换成铁丰度，还要保证电离和激发比例等条件近似不变。真实恒星大气还会发光，具体转折点要用模型计算。
@@ -67,7 +67,7 @@ $\displaystyle W_\lambda=\int[1-\exp(-N_l s_\lambda)]\ \mathrm d\lambda .$
 <details>
 <summary>手里有多条铁线的测量值，怎样开始试模型？</summary>
 
-用[分析软件](../resources/README.md)为同一颗星选定一套[模型大气](../resources/atmospheres.md)，从[线表](../resources/line_lists.md)取每条线的波长、激发能和跃迁强度。固定温度、重力和微观湍流，先试几个铁丰度。每次对合成谱和观测谱用相同的连续谱定义和积分窗口。
+用[分析软件](../resources/README.md)为同一颗星选定一套[模型大气](../resources/atmospheres.md)，从[线表](../resources/line_lists.md)取每条线的波长、激发能和跃迁强度。固定温度、重力和微观湍流，先试几个铁丰度。每次对合成光谱和观测谱用相同的连续谱定义和积分窗口。
 
 这里的对数丰度是 $A(\mathrm{Fe})=12+\log_{10}(N_{\mathrm{Fe}}N_{\mathrm{H}}^{-1})$，具体标度见[元素丰度与丰度标度](../parameters/elemental_abundances.md)。先比较两次模型计算：把 $A(\mathrm{Fe})$ 从 7.40 提到 7.50，假设某条弱线的预测等效宽度从 40 增至 50 mÅ，增加了 25%。等效宽度的常用对数增加约 0.097，接近丰度的变化量 0.10 dex。
 
@@ -85,4 +85,4 @@ $\displaystyle W_\lambda=\int[1-\exp(-N_l s_\lambda)]\ \mathrm d\lambda .$
 
 > **参考：** [Scott et al. (2015)](https://doi.org/10.1051/0004-6361/201424110)，*The elemental composition of the Sun. II. The iron group elements Sc to Ni*，可以对照 Fe I 615.1618 nm 的线表记录和模型轮廓，看看研究者实际采用了多少条铁线；[Heiter et al. (2021)](https://doi.org/10.1051/0004-6361/201936291)，*Atomic data for the Gaia-ESO Survey*，则有助于了解跃迁数据质量和混合线如何影响选线。
 
-[比较两条模拟铁线](../tutorials/synthetic.md) · [金属丰度](../parameters/metallicity.md) · [分析方法](README.md) · [首页](../README.md)
+[下一步：光谱合成与拟合](fitting.md) · [分析方法](README.md) · [首页](../README.md)

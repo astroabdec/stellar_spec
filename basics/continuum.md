@@ -2,7 +2,7 @@
 
 假设两条吸收线的线心读数都是 80。第一条附近的背景是 100，第二条附近却是 160。哪条更深？
 
-| 模拟读数（同一单位） | 线心 | 估计的连续谱 | 归一化流量 | 相对深度 |
+| 模拟读数（同一单位） | 线心 | 估计的连续谱 | 归一化流量 | 线深 |
 | --- | ---: | ---: | ---: | ---: |
 | 甲 | 80 | 100 | 0.80 | 20% |
 | 乙 | 80 | 160 | 0.50 | 50% |
@@ -24,7 +24,7 @@ f_\lambda = \frac{F_\lambda}{\widehat F_{\mathrm{c},\lambda}},
 \qquad d_\lambda = 1-f_\lambda .
 $$
 
-这里的 $f_\lambda$ 是归一化流量， $d_\lambda$ 是相对吸收深度。把窗口稍微挪一挪，重新计算。如果线深明显改变，先检查窗口里有没有弱线，或是目标线的宽翼。
+这里的 $f_\lambda$ 是归一化流量， $d_\lambda$ 是线深（吸收深度）。把窗口稍微挪一挪，重新计算。如果线深明显改变，先检查窗口里有没有弱线，或是目标线的宽翼。
 
 > [!NOTE]
 > 冷星光谱里的分子线有时挤得连空隙都找不到。沿着高点拟合出的背景可能仍低于物理连续谱，通常称为**伪连续谱**（pseudo-continuum）。比较观测和模型时，两边要用一致的窗口和处理方法。
@@ -37,4 +37,4 @@ $$
 
 > **参考：** [Rutten, *Radiative Transfer in Stellar Atmospheres*](https://robrutten.nl/Radiative_Transfer.html) · [Blanco-Cuaresma et al. (2014b)](https://doi.org/10.1051/0004-6361/201323153)，*The Gaia FGK benchmark stars: High resolution spectral library*
 
-[辨认谱线](identification.md) · [双窗口归一化](../analysis/normalization.md) · [光谱基础](README.md) · [首页](../README.md)
+[下一步：辨认谱线](identification.md) · [光谱基础](README.md) · [首页](../README.md)

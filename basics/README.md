@@ -4,7 +4,7 @@
 
 ## 从一束阳光说起
 
-把光按波长分开，记录各个波长处的光强，就得到一条**光谱**（spectrum，复数为 spectra）。研究光谱如何产生、又能告诉我们什么，是**光谱学**（spectroscopy）的课题。
+把光按波长分开，记录各个波长处的光强，就得到一条[**光谱**](spectrum.md)（spectrum，复数为 spectra）。研究光谱如何产生、又能告诉我们什么，是**光谱学**（spectroscopy）的课题。
 
 17 世纪，牛顿用三棱镜把阳光分解成一条彩色光带。19 世纪初，夫琅禾费（Joseph von Fraunhofer）测量了太阳光谱中数百条暗线的位置。其中有两条靠得很近，落在黄色区域，合称 D 线。
 
@@ -29,7 +29,7 @@
 
 1. **打开文件。** 解压 `.gz` 文件，用电子表格打开里面的 `.txt` 文件，分隔符选“制表符”（Tab）。
 2. **选两列。** 横轴用 `waveobs`（波长，单位 nm），纵轴用 `flux`（归一化流量）。`err` 是流量的不确定度，先放一边。
-3. **画图。** 筛选 588.7–589.9 nm，按波长顺序画带直线的 XY 散点图。如果筛选后图上没有点，把筛选出的行复制到新表再画。图上两个很深的凹口分别在 **589.0 nm** 和 **589.6 nm** 附近。
+3. **画图。** 筛选 588.7–589.9 nm，按波长顺序画带直线的 XY 散点图。如果筛选后图上没有点，把筛选出的行复制到新表再画。图上两个很深的凹口分别在 589.0 nm 和 589.6 nm 附近。
 
 <details>
 <summary>核对两个凹口的位置和深浅</summary>
@@ -95,7 +95,7 @@
 
 想看钠 D 双线，先确认仪器的波长范围覆盖 589 nm。想测其他恒星的[日冕](../physics/atmosphere.md)温度，可以去 X 射线波段找高电离态的谱线。下表中斜线左边是望远镜，右边是所用仪器。缩写见[仪器、巡天和档案](../glossary.md#在数据页面遇到缩写)。
 
-元素符号后的罗马数字从 I 开始计数：I 表示中性，IV 表示失去了三个电子。共振线连接基态和较高能级。CO 是一氧化碳分子，H 和 K 是两个近红外波段的名称。水脉泽则是水分子通过受激发射放大的微波信号。
+元素符号后的罗马数字比失去的电子数多 1：I 表示中性，II 表示失去一个电子，IV 表示失去三个电子。共振线连接基态和较高能级。CO 是一氧化碳分子，H 和 K 是两个近红外波段的名称。水脉泽则是水分子通过受激发射放大的微波信号。
 
 | 波段                    | 常见用途                                                           | 望远镜、仪器或巡天            | 数据入口                                                                                                         |
 | ----------------------- | ------------------------------------------------------------------ | ----------------------------- | ---------------------------------------------------------------------------------------------------------------- |
@@ -104,7 +104,7 @@
 | 可见光 Visible          | 用巴耳末线翼约束温度或表面重力，用铁线测丰度，用谱线位移测视向速度 | HARPS、VLT/UVES；LAMOST       | [ESO](https://archive.eso.org/scienceportal/home) · [LAMOST DR10](https://www.lamost.org/dr10/)                  |
 | 近红外 NIR              | 研究冷星和受尘埃遮挡的恒星，测 H 波段金属线或 K 波段 CO 分子带     | APOGEE（H 波段）、VLT/CRIRES+ | [SDSS DR17](https://www.sdss4.org/dr17/irspec/spectro_data/) · [ESO](https://archive.eso.org/scienceportal/home) |
 | 中红外 MIR              | 从约 10 μm 处的硅酸盐特征研究星周尘埃                              | JWST/MIRI（MRS 模式）         | [MAST](https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html)                                            |
-| 毫米及亚毫米波 mm/submm | 从 CO 转动谱线的轮廓估计星周包层的膨胀速度 | 阿塔卡马大型毫米波/亚毫米波阵（ALMA） | [ALMA Science Archive](https://almascience.eso.org/aq/) |
+| 毫米及亚毫米波 mm/submm | 从 CO 转动谱线的轮廓估计星周包层的膨胀速度 | 阿塔卡马大型毫米波/亚毫米波阵列（ALMA） | [ALMA Science Archive](https://almascience.eso.org/aq/) |
 | 厘米波 cm | 用水脉泽（water maser）谱线追踪星周气体的运动 | 欧洲甚长基线干涉测量网（EVN） | [EVN Data Archive](https://archive.jive.eu/scripts/portal.php)，提供干涉测量数据，需进一步处理 |
 
 <details>
@@ -130,4 +130,4 @@
 
 想看仪器怎样改变线深，可以把[同一次太阳观测的两个分辨率版本](resolution.md)叠在一起。若手头只有一排流量，见[怎样从文件头读出波长](files.md)。
 
-[辨认谱线](identification.md) · [恒星光谱](spectrum.md) · [谱线物理](../physics/README.md) · [等效宽度练习](../tutorials/README.md) · [首页](../README.md)
+[全站路线](../OUTLINE.md) · [首页](../README.md)

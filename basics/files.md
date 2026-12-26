@@ -40,4 +40,4 @@ $$
 
 > **参考：** [NASA, *A Primer on the FITS Data Format*](https://fits.gsfc.nasa.gov/fits_primer.html) · [Blanco-Cuaresma et al. (2014b)](https://doi.org/10.1051/0004-6361/201323153)，*The Gaia FGK benchmark stars: High resolution spectral library*
 
-[连续谱与归一化](continuum.md) · [分辨本领与采样](resolution.md) · [光谱基础](README.md) · [首页](../README.md)
+[下一步：连续谱与归一化](continuum.md) · [光谱基础](README.md) · [首页](../README.md)

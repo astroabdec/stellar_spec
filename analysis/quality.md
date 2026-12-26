@@ -30,8 +30,8 @@
 
 位掩膜（bitmask）用一个整数的各个二进制位分别记录不同的质量标记，具体含义要查该版本的数据字典。
 
-回到第一个数据点。把缺失的误差当作零，会让逆方差权重发散。没有可靠误差估计的点可以暂时排除在加权拟合之外。若缺失的恰好是目标线的线芯，再找一次观测通常比插值可靠。
+回到第一个数据点。把缺失的误差当作零，会让逆方差权重发散。没有可靠误差估计的点可以暂时排除在加权拟合之外。若缺失的恰好是目标线的线心，再找一次观测通常比插值可靠。
 
 > **参考：** [SDSS DR17 APOGEE spectral products](https://www.sdss4.org/dr17/irspec/spectro_data/) · [Blanco-Cuaresma et al. (2014b)](https://doi.org/10.1051/0004-6361/201323153)，*The Gaia FGK benchmark stars: High resolution spectral library*
 
-[核对波长与参考系](frames.md) · [分析方法](README.md) · [首页](../README.md)
+[下一步：核对波长与参考系](frames.md) · [分析方法](README.md) · [首页](../README.md)

@@ -48,7 +48,7 @@ $\displaystyle I(T)=I(0)e^{-T}+\int_0^T S(t)e^{-(T-t)}\ \mathrm dt .$
 
 这种保留源函数待定的解叫**形式解**。若 $S$ 恒定，积分就是 $S(1-e^{-T})$，回到了上面那团钠蒸气。
 
-现在换坐标。把恒星大气近似成平行的薄层，令垂直光学深度 $\tau$ 从表面向内增加。视线与向外法线夹角的余弦为 $\mu$，日面中心 $\mu=1$。同一层沿斜线的光学厚度是垂直方向的 $\mu^{-1}$ 倍。假设源函数与方向无关，且表面外没有入射辐射。沿视线把 $\tau$ 换成 $\tau\mu^{-1}$ 代入形式解；若底部足够深，背景项可忽略，表面出射强度为
+现在换坐标。把恒星大气近似成平行的薄层，令垂直光学深度 $\tau$ 从表面向内增加。视线与向外法线夹角的余弦为 $\mu$，日面中心 $\mu=1$。同一层沿斜线的光学深度是垂直方向的 $\mu^{-1}$ 倍。假设源函数与方向无关，且表面外没有入射辐射。沿视线把 $\tau$ 换成 $\tau\mu^{-1}$ 代入形式解；若底部足够深，背景项可忽略，表面出射强度为
 
 $\displaystyle I(0,\mu)=\int_0^\infty S(\tau)\exp\left(-\frac{\tau}{\mu}\right)\frac{\mathrm d\tau}{\mu}.$
 
@@ -62,4 +62,4 @@ $\displaystyle I(0,\mu)=\int_0^\infty S(\tau)\exp\left(-\frac{\tau}{\mu}\right)\
 
 > **参考：** Rutten 的 [*Radiative Transfer in Stellar Atmospheres*](https://robrutten.nl/Radiative_Transfer.html)，其中辐射转移方程与源函数是重点。
 
-[激发与电离](populations.md) · [LTE 与 NLTE](lte.md) · [谱线物理](README.md) · [首页](../README.md)
+[下一步：激发与电离](populations.md) · [谱线物理](README.md) · [首页](../README.md)

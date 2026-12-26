@@ -36,7 +36,7 @@ python -m pip check
 bash test.command
 ```
 
-输入 `2`，按回车，打开 Narval 观测的太阳光谱。把横轴放大到 588–591 nm，找一找 589.0 和 589.6 nm 附近的两条钠吸收线。可以对照[太阳钠双线练习](../basics/README.md)认线。练习用的是 HARPS 数据，两份光谱的分辨本领不同，线心深度也可能不同。
+输入 `2`，按回车，打开 NARVAL 观测的太阳光谱。把横轴放大到 588–591 nm，找一找 589.0 和 589.6 nm 附近的两条钠吸收线。可以对照[太阳钠双线练习](../basics/README.md)认线。练习用的是 HARPS 数据，两份光谱的分辨本领不同，线深也可能不同。
 
 如果菜单出现了，选 `2` 后却提示找不到文件，先核对上面的示例数据路径。若报错提到 `_tkinter`，检查系统的 Python 是否装有 Tk 支持。
 
@@ -70,4 +70,4 @@ bash iSpec.command
 
 > **方法文献：** [Blanco-Cuaresma et al. (2014a)](https://doi.org/10.1051/0004-6361/201423945)，*Determining stellar atmospheric parameters and chemical abundances of FGK stars with iSpec*。从归一化步骤读起，再比较等效宽度法和合成光谱拟合各用到了哪些观测信息。
 
-[连续谱归一化](../analysis/normalization.md) · [拟合谱线轮廓](../analysis/fitting.md) · [工具与数据](README.md) · [首页](../README.md)
+[下一步：比较合成程序](synthesis_codes.md) · [工具与数据](README.md) · [首页](../README.md)

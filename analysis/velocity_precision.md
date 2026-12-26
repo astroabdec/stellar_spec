@@ -28,4 +28,4 @@ $$
 
 > **参考：** [Beatty & Gaudi (2015)](https://doi.org/10.1086/684264)，*Astrophysical Sources of Statistical Uncertainty in Precision Radial Velocities and Their Approximations*
 
-[互相关峰的曲率](ccf.md) · [分辨本领](../basics/resolution.md) · [分析方法](README.md) · [首页](../README.md)
+[下一步：误差与验证](uncertainties.md) · [分析方法](README.md) · [首页](../README.md)

@@ -1,14 +1,14 @@
 # 恒星光谱分析软件怎么选？
 
-如果想知道太阳铁线的等效宽度，先用[电子表格量一次](../tutorials/README.md)。如果还想知道什么样的铁丰度能重现这条线，就要决定用哪些数据约束模型：只用吸收面积，还是同时利用线芯和线翼的形状？
+如果想知道太阳铁线的等效宽度，先用[电子表格量一次](../tutorials/README.md)。如果还想知道什么样的铁丰度能重现这条线，就要决定用哪些数据约束模型：只用吸收面积，还是同时利用线心和线翼的形状？
 
 ## 按手里的数据选第一步
 
 | 你想做什么？ | 可以从哪里开始？ | 第一次运行时检查什么？ |
 | --- | --- | --- |
 | 打开一条观测谱，试调连续谱，再测视向速度 | [iSpec 图形界面与 Python 脚本](ispec.md) | 先认出钠双线，检查波长单位、参考系和归一化状态 |
-| 在 Python 中选几段谱线，拟合线轮廓 | [PySME](https://github.com/SpectroscopyMadeEasy/PySME) | 只放开一个丰度参数，检查拟合掩膜、模型大气和线翼残差 |
-| 用现成的合成谱拟合流程测恒星大气参数 | [FASMA-synthesis](https://github.com/MariaTsantaki/FASMA-synthesis) | 先核对所选模型网格、拟合波段和参数范围，记录它调用的 MOOG 版本 |
+| 在 Python 中选几段谱线，拟合谱线轮廓 | [PySME](https://github.com/SpectroscopyMadeEasy/PySME) | 只放开一个丰度参数，检查拟合掩膜、模型大气和线翼残差 |
+| 用现成的合成光谱拟合流程测恒星大气参数 | [FASMA-synthesis](https://github.com/MariaTsantaki/FASMA-synthesis) | 先核对所选模型网格、拟合波段和参数范围，记录它调用的 MOOG 版本 |
 | 反复改变元素丰度，计算同一波段的光谱 | [Korg](https://github.com/ajwheeler/Korg.jl)（Julia 或 Python） | 核对输入丰度标度和波长单位，保存连续谱与合成流量 |
 
 只想比较连续谱？先看[逐谱级拟合与拼接谱归一化](../analysis/normalization.md#如何选择归一化方法)。选用哪一种方法，取决于还有没有原始谱级和参考光源观测。
@@ -30,4 +30,4 @@
 
 > **参考：** iSpec 的分析方法见 [Blanco-Cuaresma et al. (2014a)](https://doi.org/10.1051/0004-6361/201423945)，PySME 的拟合方法见 [Wehrhahn et al. (2023)](https://doi.org/10.1051/0004-6361/202244482)。软件功能已于 2026 年 12 月 26 日对照表中各项目的说明和 [iSpec 手册](https://www.blancocuaresma.com/s/iSpec/manual/usage/synthesis)核对。
 
-[光谱合成程序](synthesis_codes.md) · [参考光谱](spectral_atlases.md) · [工具与数据](README.md) · [首页](../README.md)
+[下一步：安装 iSpec](ispec.md) · [工具与数据](README.md) · [首页](../README.md)

@@ -7,7 +7,7 @@
 | 区域 | 在太阳上看什么？ | 为什么选它？ |
 | --- | --- | --- |
 | 光球 Photosphere | 可见光连续谱、许多弱金属吸收线 | 大部分可见光从这里逸出，适合测光球丰度 |
-| 色球 Chromosphere | Hα、Ca II H 和 K 强线的线芯 | 这些波长的不透明度很高，线芯能反映较高层的活动 |
+| 色球 Chromosphere | Hα、Ca II H 和 K 强线的线心 | 这些波长的不透明度很高，线心能反映较高层的活动 |
 | 日冕 Corona | 高电离态离子的极紫外和 X 射线发射 | 百万开尔文量级的稀薄气体中存在高度电离的元素 |
 
 ## 为什么太阳边缘偏暗？
@@ -25,9 +25,9 @@
 
 ## 模型里的一层
 
-翻开一份[模型大气](../resources/atmospheres.md)，各层常按光学深度或柱质量排列。每层有自己的温度、气体压强和电子密度。光球向外通常变冷，进入色球后平均温度又会上升。参数表里的[有效温度](../parameters/temperature.md)则指能辐射出与恒星表面平均总通量相同的黑体温度。
+翻开一份[模型大气](../resources/atmospheres.md)，各层常按光学深度或柱质量排列。每层有自己的温度、气体压强和电子密度。光球向外通常变冷，进入色球后平均温度又会上升。参数表里的[有效温度](../parameters/temperature.md)则指能辐射出与恒星表面平均总流量相同的黑体温度。
 
-“形成于某一层”是一种简写。不同深度的光都可能到达我们这里，只是贡献大小不同。连同一条强线的线翼和线芯，主要贡献也可能来自不同高度。
+“形成于某一层”是一种简写。不同深度的光都可能到达我们这里，只是贡献大小不同。连同一条强线的线翼和线心，主要贡献也可能来自不同高度。
 
 <details>
 <summary>怎样把高度换成压强和光学深度？</summary>
@@ -44,4 +44,4 @@ $\displaystyle \frac{\mathrm dP}{\mathrm dz}=-\rho g,\qquad \frac{\mathrm dP}{\m
 
 > **参考：** [Rutten, *Radiative Transfer in Stellar Atmospheres*](https://robrutten.nl/Radiative_Transfer.html) · [Puls, *Radiative Transfer, Stellar Atmospheres and Winds*](https://homepages.usm.uni-muenchen.de/puls/stellar_at/stellaratm_imprs19_lecture.pdf)
 
-[辐射转移](transfer.md) · [有效温度](../parameters/temperature.md) · [谱线物理](README.md) · [首页](../README.md)
+[下一步：吸收、发射与辐射转移](transfer.md) · [谱线物理](README.md) · [首页](../README.md)

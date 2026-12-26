@@ -1,6 +1,6 @@
 # 恒星光谱
 
-把恒星的光按波长分开，记录各个波长处的光强，就得到了一条**恒星光谱**（stellar spectrum）。在彩色光带上，暗线看起来像一条细缝。把波长放在横轴、光强放在纵轴，同一条暗线就成了曲线上的凹口。
+把恒星的光按波长分开，记录各个波长处的光强，就得到了一条**恒星光谱**（stellar spectrum）。在彩色光带上，暗线看起来像一条细缝；以波长为横坐标、光强为纵坐标作图，同一条暗线就表现为流量曲线上的凹口。
 
 <p align="center">
   <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/UVES_spectrum_of_the_Sun_%28eso9854d%29.jpg/500px-UVES_spectrum_of_the_Sun_%28eso9854d%29.jpg" alt="UVES 太阳测试光谱，横轴约为 6700 至 6720 Å，吸收线表现为向下的凹口" width="460"><br>
@@ -32,16 +32,16 @@ $$
 
 在一小段波长范围内，恒星光谱的背景通常随波长平滑变化。我们称这个背景为**连续谱**（continuum）。在某些波长处，原子或离子能吸收光子，跃迁到更高的能级。
 
-以太阳的可见光谱为例。在许多吸收线的中心波长处，太阳大气比在邻近的连续谱波段更不透明。深层发出的光更难直接穿过上方的气体，所以我们能看到的层次就浅一些。光球里这些较高的区域通常也较冷，发出的光较弱，画在谱图上就是一个凹口。
+以太阳的可见光谱为例。在许多吸收线的线心波长处，太阳大气比邻近的连续谱波段更不透明。深层发出的光更难直接穿过上方的气体，所以我们能看到的层次就浅一些。光球里这些较高的区域通常也较冷，发出的光较弱，画在谱图上就是一个凹口。
 
 ## 从一个凹口能读出什么？
 
 - **位置**：与静止波长比较，可以估计视向速度。先确认两者采用相同的波长标度和合适的参考系。
 - **宽度**：热运动、自转和仪器响应都可能使谱线变宽。详见[谱线物理](../physics/README.md)。
-- **面积**：把相对于连续谱的吸收深度沿波长积分，就得到[等效宽度](../analysis/equivalent_width.md)。
+- **面积**：把相对于连续谱的线深沿波长积分，就得到[等效宽度](../analysis/equivalent_width.md)。
 
-要用吸收线估计[金属丰度](../parameters/metallicity.md)，得先认出是哪种元素产生了这条线。即使确定是铁线，也得考虑温度和电离状态对线强的影响。
+要用吸收线估计[元素丰度](../parameters/elemental_abundances.md)，得先认出是哪种元素产生了这条线。即使确定是铁线，也得考虑温度和电离状态对线强的影响。
 
 > **参考：** [Gaia FGK Benchmark Stars](https://www.blancocuaresma.com/s/benchmarkstars)，可以挑一颗基准星，对照同一波段的观测光谱与合成光谱；Gray 的 [*The Observation and Analysis of Stellar Photospheres*](https://www.cambridge.org/highereducation/books/the-observation-and-analysis-of-stellar-photospheres/67B340445C56F4421BCBA0AFFAAFDEE0)，可进一步了解连续谱和谱线的形成。
 
-[打开光谱文件](files.md) · [光谱基础](README.md) · [首页](../README.md)
+[下一步：打开光谱文件](files.md) · [光谱基础](README.md) · [首页](../README.md)

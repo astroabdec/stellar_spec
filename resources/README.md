@@ -1,6 +1,6 @@
 # 工具与数据
 
-第一次做练习只要一份光谱。等你能在图上指出线芯、线翼和连续谱，再决定是否需要下载线表和模型。想自己选样，先看[四份太阳光谱怎样组成一项对照实验](../tutorials/project.md)。
+第一次做练习只要一份光谱。等你能在图上指出线心、线翼和连续谱，再决定是否需要下载线表和模型。想自己选样，先看[四份太阳光谱怎样组成一项对照实验](../tutorials/project.md)。
 
 | 你手里有什么？ | 从这里开始 |
 | --- | --- |
@@ -41,8 +41,8 @@
 | 比较模板和观测谱 | [specutils 的模板互相关](https://specutils.readthedocs.io/en/stable/api/specutils.analysis.template_correlate.html)和 [laspec 的测速代码](https://github.com/hypergravity/laspec/blob/master/laspec/ccf.py)采用不同的采样和相关计算方法 | 给模板加已知红移，检查返回的位移方向、峰位和归一化约定 |
 | 同一颗星有多次曝光 | [SERVAL](https://github.com/mzechmeister/serval) 把多次观测对齐、叠加成高信噪比模板，再逐次拟合相对速度（[Zechmeister et al. 2018](https://doi.org/10.1051/0004-6361/201731483)） | 分谱级检查速度随波长的变化，并单独确定绝对速度零点 |
 | 多参数模型拟合 | [SciPy 的非线性最小二乘](https://docs.scipy.org/doc/scipy/reference/generated/scipy.optimize.least_squares.html)允许设置参数边界和[雅可比矩阵](../analysis/responses.md) | 换初值重算，检查是否停在边界，以及残差是否有规律 |
-| 反复预测不同参数下的合成谱 | The Payne 用预先计算的合成谱训练插值模型，快速预测不同参数组合下的光谱（[Ting et al. 2019](https://doi.org/10.3847/1538-4357/ab2331)） | 留出未参与训练的模型逐线比较，尤其检查参数范围边缘 |
+| 反复预测不同参数下的合成光谱 | The Payne 用预先计算的合成光谱训练插值模型，快速预测不同参数组合下的光谱（[Ting et al. 2019](https://doi.org/10.3847/1538-4357/ab2331)） | 留出未参与训练的模型逐线比较，尤其检查参数范围边缘 |
 
 [用 FFT 加速互相关](../analysis/ccf.md#怎样用快速傅里叶变换加速互相关计算) · [PySME 的 NLTE 版本警告](software.md#怎样看待版本和耗时)
 
-[延伸阅读](../references.md) · [研讨班资料](../slides/README.md) · [首页](../README.md)
+[全站路线](../OUTLINE.md) · [首页](../README.md)

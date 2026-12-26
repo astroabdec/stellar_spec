@@ -16,9 +16,10 @@
 
 | 物理量 | 常用符号 | 读结果时先看什么？ |
 | --- | --- | --- |
-| 有效温度 Effective temperature | $T_{\mathrm{eff}}$ | 单位为 K。由恒星表面单位面积的总辐射通量定义，和某一层大气的局部温度有区别。 |
+| 有效温度 Effective temperature | $T_{\mathrm{eff}}$ | 单位为 K。由恒星表面单位面积的总辐射流量定义，和某一层大气的局部温度有区别。 |
 | 表面重力 Surface gravity | $\log g$ | 通常取以 $\mathrm{cm\ s^{-2}}$ 为单位的表面重力数值的常用对数。 |
-| 金属丰度 Metallicity | $[\mathrm{M/H}]$、 $[\mathrm{Fe/H}]$ | 前者常表示模型的整体金属标度，后者专指铁氢比相对太阳的对数差。 |
+| 金属丰度 Metallicity | $Z$、 $[\mathrm{M/H}]$ | $Z$ 是氢和氦以外元素的质量分数； $[\mathrm{M/H}]$ 常表示模型的整体金属标度。 |
+| 铁丰度 Iron abundance | $[\mathrm{Fe/H}]$ | 铁氢原子数比相对太阳参考值的对数差，见[怎样读懂铁丰度](metallicity.md#怎样读懂铁丰度)。 |
 | [元素丰度 Elemental abundance](elemental_abundances.md) | $A(X)$、 $[X/H]$、 $[X/Fe]$ | 先查所用的丰度标度和太阳参考值。 |
 | 微观与宏观湍流 Micro- and macroturbulence | $\xi$、 $v_{\mathrm{mac}}$ | 在常见的一维模型中，微观湍流可改变饱和线的等效宽度；宏观湍流常用轮廓卷积来描述。 |
 | 视向速度 Radial velocity | $v_r$ | 先核对速度参考系、正负号和已做过的修正。 |
@@ -30,4 +31,4 @@
 
 > **参考：** [基准星的温度与重力](../references.md#恒星温度与表面重力) · [太阳丰度、线表与误差来源](../references.md#化学组成与丰度标度)。
 
-[中英术语表](../glossary.md) · [谱线物理](../physics/README.md) · [首页](../README.md)
+[全站路线](../OUTLINE.md) · [首页](../README.md)

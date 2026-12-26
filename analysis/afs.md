@@ -6,7 +6,7 @@
 
 设波长 $\lambda_i$ 处的观测强度为 $y_i$。忽略噪声和加性背景时，可近似写成 $y_i=B_i C_i f_i$。这里 $B_i$ 是仪器响应， $C_i$ 是恒星连续谱， $f_i$ 是归一化谱线轮廓。仪器响应和恒星本身的颜色都会影响拟合出的背景曲线。
 
-这里的“仪器响应”指乘在流量上的**响应曲线**（response curve），它决定各波长的光有多少被记录下来。单色光被记录成多宽，则由**仪器轮廓**（line spread function，LSF，也称线扩散函数）描述。除以平滑背景能校正谱级的起伏，已经被仪器[展宽](../physics/broadening.md)的谱线仍然是宽的。
+这里的“仪器响应”指乘在流量上的**响应曲线**（response curve），它决定各波长的光有多少被记录下来。单色光被记录成多宽，则由**仪器轮廓**（instrumental profile，即线扩散函数 line spread function，LSF）描述。除以平滑背景能校正谱级的起伏，已经被仪器[展宽](../physics/broadening.md)的谱线仍然是宽的。
 
 ## 为什么要拟合两次？
 
@@ -76,7 +76,7 @@ $$
 
 ## 用 pyAFS 的 classic 模式走一遍
 
-从 [Gaia FGK 基准星光谱库](../references.md#太阳练习的数据来源)的 `Sun_HARPS_1_R42K.txt.gz` 中取出 585–593 nm 和 610–620 nm 两段太阳光谱，用 [pyAFS](https://github.com/fengshun124/pyAFS) 1.0 的 `classic` 模式分别拟合，看看连续谱的选法怎样影响[线轮廓](../basics/identification.md)。
+从 [Gaia FGK 基准星光谱库](../references.md#太阳练习的数据来源)的 `Sun_HARPS_1_R42K.txt.gz` 中取出 585–593 nm 和 610–620 nm 两段太阳光谱，用 [pyAFS](https://github.com/fengshun124/pyAFS) 1.0 的 `classic` 模式分别拟合，看看连续谱的选法怎样影响[谱线轮廓](../basics/identification.md)。
 
 光谱库已把各谱级拼接起来，文件里没有保留原始谱级的边界。如果手里有尚未拼接的阶梯光栅光谱，可以逐个谱级拟合，再检查相邻谱级重叠处的归一化流量是否一致。
 
@@ -102,13 +102,13 @@ pyAFS 1.0.0（提交 `1df1f9a`）的 `classic` 模式默认取谱段波长跨度
 分窗选点时，pyAFS 用线性插值求分位数。用第 4 步的五个点试算，取 $q=0.8$，分位数落在 0.99 和 1.01 之间，为 $0.99+0.2\times(1.01-0.99)=0.994$。pyAFS 只选中 1.01，论文的经验分位规则还会选中 0.99。
 
 <p align="center">
-  <img src="../assets/figures/afs_classic_profiles.png" alt="pyAFS classic 模式对太阳两个谱段的连续谱拟合与归一化线轮廓：上行为 Na I D 双线，下行为 Fe I 615.162 nm；左列为原始流量、第一次背景、最终背景和入选像素，右列为归一化后的放大轮廓" width="760"><br>
+  <img src="../assets/figures/afs_classic_profiles.png" alt="pyAFS classic 模式对太阳两个谱段的连续谱拟合与归一化谱线轮廓：上行为 Na I D 双线，下行为 Fe I 615.162 nm；左列为原始流量、第一次背景、最终背景和入选像素，右列为归一化后的放大轮廓" width="760"><br>
   <sub>数据来源：<a href="../references.md#太阳练习的数据来源">Gaia FGK 基准星光谱库</a>；pyAFS 1.0 classic 模式计算，本仓库自绘</sub>
 </p>
 
 左列的蓝色虚线和金色实线分别是第一次和第二次拟合的背景。红点是第二次拟合用的采样点：钠双线谱段的 8 000 个点中选了 546 个，铁线谱段的 10 000 个点中选了 665 个。右列画出归一化流量 `fit.norm_flux`，水平点线标出连续谱 1。
 
-**钠双线。** 图 (b) 中，Na I D₂、D₁ 的最低点仍在 588.996 和 589.594 nm 附近，归一化流量分别为 **0.111** 和 **0.134**，都略高于[光谱库给出的 0.108 和 0.131](../basics/identification.md)。回看图 (a)，双线附近的入选点和拟合背景一起下弯。如果把部分宽线翼当成了连续谱，拟合的背景就会偏低，归一化后的线翼也会显得偏浅。可以换几组参数，看看线翼的形状是否稳定。
+**钠双线。** 图 (b) 中，Na I D₂、D₁ 的最低点仍在 588.996 和 589.594 nm 附近，归一化流量分别为 0.111 和 0.134，都略高于[光谱库给出的 0.108 和 0.131](../basics/identification.md)。回看图 (a)，双线附近的入选点和拟合背景一起下弯。如果把部分宽线翼当成了连续谱，拟合的背景就会偏低，归一化后的线翼也会显得偏浅。可以换几组参数，看看线翼的形状是否稳定。
 
 **铁线。** 图 (d) 中的 Fe I 615.162 nm 线和[练习二](../tutorials/README.md)用的是同一次观测。固定积分窗口为 615.132–615.192 nm，换三种方法估计连续谱，结果相差多少？
 
@@ -139,4 +139,4 @@ pyAFS 1.0.0（提交 `1df1f9a`）的 `classic` 模式默认取谱段波长跨度
 
 对照论文图 2 和[原论文配套的 R 实现](https://github.com/xinxuyale/AFS)，可以逐步查看哪些点入选。pyAFS 的[用户指南](https://github.com/fengshun124/pyAFS/blob/main/docs/en/user-guide.md)介绍了怎样读取拟合结果。[分窗选点](https://github.com/fengshun124/pyAFS/blob/1df1f9ab8e03330744171552af18d82e63bfe13c/pyafs/fitting.py#L171-L189)时，比较 `fit.vertex_mask` 和 `fit.continuum_mask`，就能看出哪些点划分了窗口，哪些点参与了第二次拟合。
 
-[双窗口归一化](normalization.md) · [等效宽度](equivalent_width.md) · [分析方法](README.md) · [首页](../README.md)
+[下一步：连续谱归一化对照](../tutorials/normalization.md) · [分析方法](README.md) · [首页](../README.md)

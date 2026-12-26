@@ -122,7 +122,7 @@
 
 ### 有效温度 Effective Temperature $T_\mathrm{eff}$
 
-~~有效温度指和某天体发出等量电磁辐射的黑体的温度。~~ 如果一个黑体与恒星的表面积相同，辐射总功率也相同，它的温度就是这颗恒星的有效温度。恒星表面的辐射总通量为 $F_{\mathrm{bol}}=\sigma T_{\mathrm{eff}}^4$（[astro4edu 术语表](https://astro4edu.org/resources/glossary/term/440)）。
+~~有效温度指和某天体发出等量电磁辐射的黑体的温度。~~ 如果一个黑体与恒星的表面积相同，辐射总功率也相同，它的温度就是这颗恒星的有效温度。恒星表面的辐射总流量为 $F_{\mathrm{bol}}=\sigma T_{\mathrm{eff}}^4$（[astro4edu 术语表](https://astro4edu.org/resources/glossary/term/440)）。
 
 ~~模型依赖的方法通常基于理论预测，而非模型依赖的方法则直接从观测数据中提取信息。~~ 不同测温方法对模型的依赖程度不同。
 
@@ -136,7 +136,7 @@
 - 线深比（line-depth ratio，LDR）常用来估计有效温度，部分线对的深度比也对表面重力敏感（[Matsunaga et al. 2021](https://doi.org/10.1093/mnras/stab1770)）。
 - **利用电离平衡性确定 $\log{g}$**
 
-### 金属丰度（化学丰度）与元素丰度 Metallicity and Abundance $\mathrm{[M/H]}$ & $\mathrm{A(X)}$
+### 金属丰度与元素丰度 Metallicity and Abundance $\mathrm{[M/H]}$ & $\mathrm{A(X)}$
 
 丰度是描述恒星和其他天体中元素组成的重要指标。
 ~~金属丰度通常表示相对于太阳，恒星中所有金属元素（除 H 和 He 之外的元素）的总量。~~ 金属丰度描述氢、氦以外的元素在恒星物质中所占的比例，可用质量分数或相对太阳的对数标度表示。
@@ -192,3 +192,5 @@ $\displaystyle A(\mathrm{X})=\log_{10}\left(\frac{N_{\mathrm{X}}}{N_{\mathrm{H}}
 
 - [*Theory of Stellar Atmospheres*](https://press.princeton.edu/books/paperback/9780691163291/theory-of-stellar-atmospheres)
     > Dictionary, Wikipedia, Bible
+
+[研讨班资料](slides/README.md) · [首页](README.md)

@@ -13,7 +13,7 @@
 
 ## 定义
 
-用 $F_\lambda$ 表示观测流量密度， $F_{\mathrm{c},\lambda}$ 表示同一波长处估计的连续谱流量密度。选一段覆盖整条谱线的波长区间，对吸收深度积分：
+用 $F_\lambda$ 表示观测流量密度， $F_{\mathrm{c},\lambda}$ 表示同一波长处估计的连续谱流量密度。选一段覆盖整条谱线的波长区间，对线深积分：
 
 $$
 W_\lambda =
@@ -22,21 +22,21 @@ W_\lambda =
 \ \mathrm{d}\lambda .
 $$
 
-括号里的量是无量纲的吸收深度，所以等效宽度的单位与波长相同，常用 Å 或 mÅ。
+括号里的量是无量纲的线深，所以等效宽度的单位与波长相同，常用 Å 或 mÅ。
 
 > [!NOTE]
 > 按上式的约定，纯吸收线的等效宽度为正，纯发射线为负。有些文献采用相反的约定，比较测量值之前先核对符号。
 
 ## 谱线变浅，等效宽度会变小吗？
 
-假设一条吸收线呈三角形，底宽 0.04 nm，中心深度为 0.20。三角形的面积是
+假设一条吸收线呈三角形，底宽 0.04 nm，线深为 0.20。三角形的面积是
 
 $$
 W_\lambda = \frac{1}{2} \times 0.04\ \mathrm{nm} \times 0.20
 = 0.004\ \mathrm{nm}.
 $$
 
-把三角形的底宽加倍、深度减半，面积不变，等效宽度仍是 **40 mÅ**。在一半深度处量得的宽度叫作半高全宽（full width at half maximum，FWHM）。它倒是从 0.02 nm 翻到了 0.04 nm。
+把三角形的底宽加倍、深度减半，面积不变，等效宽度仍是 40 mÅ。在一半深度处量得的宽度叫作半高全宽（full width at half maximum，FWHM）。它倒是从 0.02 nm 翻到了 0.04 nm。
 
 换一台分辨率较低的仪器观测，也可能看到更宽、更浅的吸收线。假设这条线附近的连续谱平坦，没有其他谱线混入，仪器展宽又可以用积分为 1 的卷积核描述。只要积分时把展宽后的线翼也算全，等效宽度就不变。
 
@@ -46,8 +46,8 @@ $$
 
 1. **连续谱位置。** 在积分区间固定时，连续谱估得偏高，吸收就显得偏深，测得的等效宽度也偏大。
 2. **积分边界。** 窗口太窄会漏掉线翼，太宽又可能把邻近谱线算进来。
-3. **谱线饱和。** 固定大气模型和跃迁参数时，弱线的等效宽度与元素丰度近似成正比。线芯饱和后，丰度翻倍，等效宽度通常达不到原来的两倍。
+3. **谱线饱和。** 固定大气模型和跃迁参数时，弱线的等效宽度与元素丰度近似成正比。线心饱和后，丰度翻倍，等效宽度通常达不到原来的两倍。
 
 > **参考：** 谱线轮廓与生长曲线（curve of growth）见 Gray 的 [*The Observation and Analysis of Stellar Photospheres*](https://www.cambridge.org/highereducation/books/the-observation-and-analysis-of-stellar-photospheres/67B340445C56F4421BCBA0AFFAAFDEE0)。等效宽度法与光谱拟合在丰度测量中的应用见 [Jofré et al. (2019)](https://doi.org/10.1146/annurev-astro-091918-104509)，*Accuracy and Precision of Industrial Stellar Abundances*。
 
-[从面积推断丰度](abundance.md) · [拟合整条轮廓](fitting.md) · [分析方法](README.md) · [首页](../README.md)
+[下一步：从线强到丰度](abundance.md) · [分析方法](README.md) · [首页](../README.md)

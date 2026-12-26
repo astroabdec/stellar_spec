@@ -34,10 +34,10 @@ $$
 
 求 BF 时，可以把每个试探位移的模板作为一列，直接[拟合各列的权重](responses.md)。邻近列越相似，噪声越容易让权重上下剧烈摆动。用平滑约束压低这些起伏，也会抹掉一些细节。
 
-解释峰宽前，先核对模板和观测的**仪器轮廓**（line spread function，LSF）。即使已校正乘在流量上的[响应曲线](afs.md)，若观测的仪器轮廓比模板的宽，求出的 BF 仍会包含这部分额外展宽。若把它全归给[自转和宏观湍流](../parameters/rotation.md)，就会高估恒星自身的展宽。
+解释峰宽前，先核对模板和观测的**仪器轮廓**（instrumental profile，即线扩散函数 line spread function，LSF）。即使已经扣除乘在流量上的[响应曲线](afs.md)，只要观测的仪器轮廓比模板的宽，求出的 BF 仍会包含这部分额外展宽。若把它全归给[自转和宏观湍流](../parameters/rotation.md)，就会高估恒星自身的展宽。
 
-可以用同一份窄线合成谱做检验：给它加上已知的自转展宽和观测的仪器轮廓，再用原模板求 BF。比较几组已知转速下的结果，看看同一套拟合和平滑步骤能否分辨这些转速。
+可以用同一份窄线合成光谱做检验：给它加上已知的自转展宽和观测的仪器轮廓，再用原模板求 BF。比较几组已知转速下的结果，看看同一套拟合和平滑步骤能否分辨这些转速。
 
 > **参考：** [Rucinski (1999)](https://doi.org/10.1017/S0252921100048405)，*Determination of Broadening Functions using the Singular Value Decomposition (SVD) Technique*
 
-[互相关峰的曲率](ccf.md) · [视向速度](../parameters/radial_velocity.md) · [分析方法](README.md) · [首页](../README.md)
+[下一步：误差与验证](uncertainties.md) · [分析方法](README.md) · [首页](../README.md)

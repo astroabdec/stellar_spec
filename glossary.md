@@ -6,7 +6,7 @@
 
 | 英文与缩写                                | 中文           | 查阅                              |
 | ----------------------------------------- | -------------- | --------------------------------- |
-| Abundance                                 | 元素丰度       | [丰度标度](parameters/elemental_abundances.md) |
+| Abundance / Elemental abundance | 丰度 / 元素丰度 | [丰度标度](parameters/elemental_abundances.md) |
 | Air / vacuum wavelength | 空气波长与真空波长 | [统一波长标度](analysis/frames.md) |
 | Alpha-shape and Lab Source Fitting to Spectrum, ALSFS | 用连续光源的参考光谱约束闪耀函数 | [逐谱级归一化](analysis/normalization.md#如何选择归一化方法) |
 | Alpha-shape Fitting to Spectrum, AFS | 基于 α 形状的连续谱拟合 | [从上边界筛选连续谱点](analysis/afs.md) |
@@ -34,7 +34,9 @@
 | Excitation | 激发 | [能级布居](physics/populations.md) |
 | Fast Fourier transform, FFT | 快速傅里叶变换 | [加速互相关计算](analysis/ccf.md#怎样用快速傅里叶变换加速互相关计算) |
 | FITS | 灵活图像传输系统 | [文件头与坐标](basics/files.md) |
+| Flux density | 流量密度 | [光谱文件中的流量与坐标](basics/spectrum.md) |
 | Full width at half maximum, FWHM | 半高全宽 | [线形测量](basics/identification.md) |
+| Instrumental profile / Line spread function, LSF | 仪器轮廓（线扩散函数） | [仪器展宽](basics/resolution.md) |
 | Ionization | 电离 | [电离平衡](physics/populations.md) |
 | iSpec | 恒星光谱分析软件 | [安装与太阳光谱测试](resources/ispec.md) |
 | Jacobian matrix | 雅可比矩阵 | [每个像素对各参数的响应](analysis/responses.md) |
@@ -42,9 +44,10 @@
 | Likelihood | 似然 | [固定观测后比较参数](analysis/fitting.md) |
 | Limb darkening | 临边昏暗 | [日面边缘为什么较暗](physics/atmosphere.md) |
 | Line broadening | 谱线展宽 | [线宽和面积](physics/broadening.md) |
+| Line centre / Line core | 线心 | [谱线轮廓](basics/identification.md) |
+| Line depth | 线深（吸收深度） | [连续谱与归一化](basics/continuum.md) |
 | Line identification | 谱线辨认 | [钠双线](basics/identification.md) |
 | Line list | 线表 | [原子与分子线表](resources/line_lists.md) |
-| Line spread function, LSF | 仪器线扩散函数 | [仪器展宽](basics/resolution.md) |
 | Local thermodynamic equilibrium, LTE | 局部热动平衡 | [适用条件](physics/lte.md) |
 | Local regression, LOESS | 局部回归 | [在每个波长附近拟合](analysis/afs.md) |
 | Macroturbulence | 宏观湍流 | [轮廓卷积](parameters/turbulence.md) |
@@ -71,6 +74,7 @@
 | Source function | 源函数 | [气层的发射](physics/transfer.md) |
 | Spectral atlas | 光谱图集 | [参考光谱与太阳光谱图集](resources/spectral_atlases.md) |
 | Spectral synthesis | 光谱合成 | [模型与拟合](analysis/fitting.md) · [合成程序](resources/synthesis_codes.md) |
+| Synthetic spectrum | 合成光谱 | [基准星与光谱库](resources/benchmarks.md) |
 | Statistical equilibrium | 统计平衡 | [能级的流入与流出](physics/lte.md) |
 | Stellar atmosphere | 恒星大气 | [光的来源](physics/atmosphere.md) |
 | Stellar spectrum                          | 恒星光谱       | [如何读谱](basics/spectrum.md)    |
@@ -86,7 +90,7 @@
 | 符号 | 可能含义 |
 | --- | --- |
 | $\epsilon$ | 铁氢数比（[激发温度诊断](parameters/temperature.md)）、临边昏暗系数（[自转](parameters/rotation.md)）、连续谱相对偏差（[误差](analysis/uncertainties.md)）或噪声 |
-| $\sigma$ | 斯忒藩–玻尔兹曼常数（[有效温度](parameters/temperature.md)）、高斯标准差（[展宽](physics/broadening.md)）或测量标准差 |
+| $\sigma$ | 斯特藩–玻尔兹曼常数（[有效温度](parameters/temperature.md)）、高斯标准差（[展宽](physics/broadening.md)）或测量标准差 |
 | $R$ | 分辨本领（[光谱基础](basics/resolution.md)）或萨哈电离比 $\frac{n_{\mathrm{II}}}{n_{\mathrm I}}$（[激发与电离](physics/populations.md)） |
 | $K$ | 互相关拟合中的常数（[CCF](analysis/ccf.md)）或自转展宽核（[自转](parameters/rotation.md)） |
 | $C$ | 归一化互相关（[CCF](analysis/ccf.md)）或协方差（[误差](analysis/uncertainties.md)） |
@@ -113,11 +117,11 @@
 | HETG、RGS | 分别是 Chandra 的高能透射光栅和 XMM-Newton 的反射光栅光谱仪 |
 | HST、COS、STIS | 哈勃空间望远镜及其宇宙起源光谱仪、空间望远镜成像光谱仪 |
 | JWST、MIRI、MRS | 詹姆斯·韦布空间望远镜、中红外仪器及其中分辨率光谱模式；在 LAMOST 文献中 MRS 则常指中分辨率巡天 |
-| ALMA、VLA | 阿塔卡马大型毫米波和亚毫米波阵列、甚大阵列；由多台天线联合观测 |
-| LAMOST、GALAH、APOGEE | 查找恒星光谱的巡天入口。LAMOST 也是郭守敬望远镜的英文缩写；GALAH 以可见光观测为主，APOGEE 使用近红外。ASPCAP 是 APOGEE 的恒星参数和化学丰度分析管线 |
+| ALMA、VLA | 阿塔卡马大型毫米波/亚毫米波阵列、甚大阵列；由多台天线联合观测 |
+| LAMOST、GALAH、APOGEE | 查找恒星光谱的巡天入口。LAMOST 也是郭守敬望远镜的英文缩写；GALAH 以可见光观测为主，APOGEE 使用近红外。ASPCAP 是 APOGEE 的恒星参数和元素丰度分析管线 |
 | SDSS、DR | 斯隆数字巡天；DR 表示数据发布版本，如 DR17 |
 | ESO、MAST、NRAO | 欧洲南方天文台、米库尔斯基空间望远镜档案、美国国家射电天文台。波段表给出各自的检索入口 |
 | FGK | F、G、K 三类恒星光谱型，按此顺序典型有效温度降低。太阳属于 G 型 |
 | NIST ASD、VALD | 美国国家标准与技术研究院的原子光谱数据库、维也纳原子线数据库。怎样选择跃迁数据见[线表](resources/line_lists.md) |
 
-[首页](README.md)
+[全站路线](OUTLINE.md) · [首页](README.md)

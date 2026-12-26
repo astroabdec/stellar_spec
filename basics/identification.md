@@ -4,21 +4,21 @@
 
 ## 先遮住第二条线
 
-先查 [NIST 中性钠谱线表](https://physics.nist.gov/PhysRefData/Handbook/Tables/sodiumtable3.htm)。元素符号后的罗马数字 I 表示中性原子，II 表示失去一个电子的离子。这里查的是 Na I。表中这两条线用空气波长，单位是 Å；太阳文件的空气波长以 nm 为单位，换算时除以 10。
+先查 [NIST 的中性钠线表](https://physics.nist.gov/PhysRefData/Handbook/Tables/sodiumtable3.htm)。元素符号后的罗马数字 I 表示中性原子，II 表示失去一个电子的离子。这里查的是 Na I。表中这两条线用空气波长，单位是 Å；太阳文件的空气波长以 nm 为单位，换算时除以 10。
 
 | 谱线 | 实验室空气波长（Å） | 换算后（nm） |
 | --- | ---: | ---: |
 | Na I D₂ | 5889.950 | 588.9950 |
 | Na I D₁ | 5895.924 | 589.5924 |
 
-两条线相隔 0.5974 nm。甲的最低点在 588.996 nm 附近。对这份位移很小的太阳光谱，直接加上实验室间距，预测乙在 **589.5934 nm** 附近。
+两条线相隔 0.5974 nm。甲的最低点在 588.996 nm 附近。对这份位移很小的太阳光谱，直接加上实验室间距，预测乙在 589.5934 nm 附近。
 
 <details>
 <summary>核对结果：差了多少？</summary>
 
 在 `Sun_HARPS_1_R42KNorm.txt.gz` 中，以 589.3 nm 为界，分别在图的左右两半找 `flux` 最小的那一行。
 
-| 凹口 | 最低点波长（nm） | 归一化流量 | 相对深度 |
+| 凹口 | 最低点波长（nm） | 归一化流量 | 线深 |
 | --- | ---: | ---: | ---: |
 | 甲 | 588.996 | 0.108 | 89.2% |
 | 乙 | 589.594 | 0.131 | 86.9% |
@@ -39,12 +39,12 @@
 
 ## 线宽从哪里量？
 
-沿波长画出的流量曲线给出**谱线轮廓**（line profile）。在归一化光谱里，最低点可以粗略标出线心（line centre）。线心附近的一段叫**线芯**（line core），两侧逐渐回到连续谱的部分叫**线翼**（line wings）。强吸收线的线芯不透明度通常更大，较高的气层就能挡住深处的光；在线翼上，我们往往能[看到更深的气层](../physics/transfer.md)。
+沿波长画出的流量曲线给出**谱线轮廓**（line profile）。在归一化光谱里，最低点可以粗略标出**线心**（line centre / line core）。从线心向两侧逐渐回到连续谱的部分叫**线翼**（line wings）。强吸收线的线心不透明度通常更大，较高的气层就能挡住深处的光；在线翼上，我们往往能[看到更深的气层](../physics/transfer.md)。
 
 以甲为例，最低点归一化流量约为 0.108，线深（吸收深度）就是 $1-0.108\approx0.892$。半深处的流量便是 $1-\tfrac12\times0.892=0.554$。找出两翼穿过这条水平线的波长，相减就得到半高全宽（full width at half maximum，FWHM）。对这份太阳谱，在相邻采样点之间线性插值，得到 FWHM 约为 0.060 nm。
 
 <p align="center">
-  <img src="../assets/figures/line_profile.png" alt="太阳 Na I D2 吸收线轮廓：标出连续谱、线芯、两侧线翼，以及在半高流量 0.554 处量得的 FWHM" width="760"><br>
+  <img src="../assets/figures/line_profile.png" alt="太阳 Na I D2 吸收谱线轮廓：标出连续谱、线心、两侧线翼，以及在半高流量 0.554 处量得的 FWHM" width="760"><br>
   <sub>数据来源：<a href="../references.md#太阳练习的数据来源">Gaia FGK 基准星光谱库</a>；本仓库自绘</sub>
 </p>
 
@@ -58,4 +58,4 @@
 
 > **参考：** 实验室波长取自 [NIST 的 Na I 数据表](https://physics.nist.gov/PhysRefData/Handbook/Tables/sodiumtable3.htm)，观测最低点来自[基准星光谱库的太阳样本](../references.md#太阳练习的数据来源)。两者之差还包含采样和线形的影响。
 
-[测量等效宽度](../tutorials/README.md) · [连续谱](continuum.md) · [光谱基础](README.md) · [首页](../README.md)
+[下一步：分辨本领、采样与信噪比](resolution.md) · [光谱基础](README.md) · [首页](../README.md)

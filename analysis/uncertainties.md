@@ -60,4 +60,4 @@ $\displaystyle W'=L-\frac{L-W}{1+\epsilon},\qquad W'-W=\frac{\epsilon(L-W)}{1+\e
 
 > **参考：** [Jofré et al. (2019)](https://doi.org/10.1146/annurev-astro-091918-104509)，*Accuracy and Precision of Industrial Stellar Abundances*
 
-[工具与数据](../resources/README.md) · [分析方法](README.md) · [首页](../README.md)
+[下一步：工具与数据](../resources/README.md) · [分析方法](README.md) · [首页](../README.md)

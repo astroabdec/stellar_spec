@@ -59,4 +59,4 @@ $$
 
 > **参考：** [光谱库的处理与版本说明、太阳铁线的文献来源](../references.md#太阳练习的数据来源)；[Jofré et al. (2019)](https://doi.org/10.1146/annurev-astro-091918-104509)，*Accuracy and Precision of Industrial Stellar Abundances*。窗口、阈值与上表数值均为本练习的设定和计算结果。
 
-[怎样报告不确定度](../analysis/uncertainties.md) · [动手练习](README.md) · [首页](../README.md)
+[下一步：怎样报告不确定度](../analysis/uncertainties.md) · [动手练习](README.md) · [首页](../README.md)
