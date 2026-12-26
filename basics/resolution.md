@@ -9,6 +9,13 @@
 
 两份文件都按[同一窗口、同一算法](../tutorials/README.md)积分。第二条线变浅了，面积却几乎没变。两份光谱来自同一次曝光，差别出在光谱库对数据的处理上。
 
+<p align="center">
+  <img src="../assets/figures/resolution_fe_line.png" alt="太阳 Fe I 615.162 nm 吸收线在两个分辨率版本中的对比：原分辨率最低流量 0.691，R=42,000 版本最低流量 0.772，等效宽度分别为 48.0 和 48.1 mÅ" width="760"><br>
+  <sub>数据来源：<a href="../references.md#太阳练习的数据来源">Gaia FGK 基准星光谱库</a>；本仓库自绘</sub>
+</p>
+
+图上两条曲线的最低点相差 0.081，积分得到的等效宽度却只差 0.1 mÅ。
+
 ## 能分开多近的两条线？
 
 给光谱仪送入一束波长极集中的光，仪器仍会把它记录成有宽度的峰。这个轮廓叫**仪器线扩散函数**（line spread function，LSF）。常用它的半高全宽 $\Delta\lambda$ 估计一个分辨单元的宽度。
@@ -42,7 +49,7 @@ $\displaystyle W_{\mathrm{add}}=c\sqrt{R_2^{-2}-R_1^{-2}}.$
 
 同一份光谱的 S/N 随波段而变，按像素和按分辨单元计算的结果也不同。只有各点噪声独立、方差相近，且信号水平大致相同时，合并 $n$ 个点才大致带来 $\sqrt n$ 倍的提升。经过平滑或重采样的点往往彼此相关。
 
-> **参考：** [Blanco-Cuaresma et al. (2014)](https://doi.org/10.1051/0004-6361/201323153)，基准星光谱库的分辨率匹配和重采样
+> **参考：** [Blanco-Cuaresma et al. (2014b)](https://doi.org/10.1051/0004-6361/201323153)，*The Gaia FGK benchmark stars: High resolution spectral library*
 
 谱线的本征宽度取决于[恒星大气](../physics/atmosphere.md)中的热运动、碰撞等[展宽机制](../physics/broadening.md)。
 

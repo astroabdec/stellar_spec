@@ -2,6 +2,8 @@
 
 2024.7.12-2024.7.16，云南大学中国西南天文研究所 SWIFAR
 
+> **资料说明：** 这里保留研讨班笔记和校注。第一次学习请从[五点光谱](basics/first_steps.md)开始，按[完整目录](OUTLINE.md)查阅现行词条。安装步骤、版本提示和资料来源分别见[软件选择](resources/software.md)、[iSpec 安装与入门](resources/ispec.md)和[延伸阅读](references.md)。
+
 ## 准备工作 Prerequisites
 
 - **辐射转移代码 Radiative Transfer Code**
@@ -24,13 +26,13 @@
     - **iSpec**
 
         iSpec 是一个用于光谱分析的开源框架，能够创建光谱库并确定天体物理参数。它集成了多个辐射转移代码，并支持 SAMP 协议以实现与其他天文软件的互操作性。
-        详细的安装指南请参考[官方安装指南](https://www.blancocuaresma.com/s/iSpec/manual/introduction)或[iSpec安装](https://www.notion.so/iSpec-53cf364299a24bf0801d5bb1489fe919)。
+        安装步骤见[《iSpec 安装与入门》](resources/ispec.md)（原 Notion 讲义修订版）或[官方安装指南](https://www.blancocuaresma.com/s/iSpec/manual/installation)。
 
         iSpec is an open-source framework for spectral analysis, capable of creating spectral libraries and determining astrophysical parameters.
         It integrates with various radiative transfer codes and supports the SAMP protocol for interoperability with astronomical software.
-        For installation instructions, see [the official guide](https://www.blancocuaresma.com/s/iSpec/manual/introduction) or [the Chinese guide](https://www.notion.so/iSpec-53cf364299a24bf0801d5bb1489fe919).
+        See the [official installation guide](https://www.blancocuaresma.com/s/iSpec/manual/installation) or the [Chinese guide](resources/ispec.md), now maintained here as a continuation of the original Notion notes.
 
-    - SME (Spectroscopy Made Easy) [[Valenti & Piskunov, 1996](https://aas.aanda.org/articles/aas/abs/1996/12/dst6803/dst6803.html) & [Piskunov & Valenti, 2017](https://doi.org/10.1051/0004-6361/201629124)] 与 pySME [[Wehrhahn+2023]](https://doi.org/10.1051/0004-6361/202244482)
+    - SME (Spectroscopy Made Easy) 与 pySME：早期版本的 SME 见 [Valenti & Piskunov (1996)](https://aas.aanda.org/articles/aas/abs/1996/12/dst6803/dst6803.html)，演化见 [Piskunov & Valenti (2017)](https://doi.org/10.1051/0004-6361/201629124)，Python 版本见 [Wehrhahn et al. (2023)](https://doi.org/10.1051/0004-6361/202244482)。
 
         [SME](https://www.stsci.edu/~valenti/sme.html) 是一款基于 IDL 的光谱分析软件，集成于 iSpec 中。其具有如下特色：
 
@@ -44,7 +46,7 @@
 
         在此基础上，学者们开发了[pySME](https://github.com/SpectroscopyMadeEasy/PySME)。 pySME 重构了原始 SME 中基于商业软件 IDL 的代码，同时保留了 SME 基于 C++ 和 FORTRAN 的核心计算功能，使研究人员可以更自由地访问和利用这一工具。
         在本次研讨班中，我们使用 pySME 进行光谱分析。
-        有关 PySME 的安装和使用，请参阅[PySME快速上手指南](slides/ABDEC2024-pySME_quick_guide-Jian.pdf)或[PySME GitHub](https://github.com/SpectroscopyMadeEasy/PySME)。
+        有关 PySME 的安装和使用，请参阅[PySME 快速上手指南](slides/ABDEC2024-pySME_quick_guide-Jian.pdf)或[PySME GitHub](https://github.com/SpectroscopyMadeEasy/PySME)。
 
     - MOOG 与 pyMOOG
 
@@ -69,7 +71,7 @@
 
         基于 Fortran 和 IDL 的光谱分析软件，支持 NLTE 计算。
 
-        > **校注：** SIU 由 Reetz（1991）开发，是运行在 IDL 环境中的 Fortran 代码；NLTE 计算则是把 DETAIL 算出的偏离系数输入 SIU（详见：[Zhang et al. 2016](https://doi.org/10.3847/1538-4357/833/2/137)；[Spectral Synthesis Codes and Methods of Analysis, Springer 2014](https://link.springer.com/chapter/10.1007/978-3-319-06956-2_24)）。
+        > **校注：** SIU 由 Reetz (1991) 开发，是运行在 IDL 环境中的 Fortran 代码；NLTE 计算则是把 DETAIL 算出的偏离系数输入 SIU（详见：[Zhang et al. 2016](https://doi.org/10.3847/1538-4357/833/2/137)；[*Spectral Synthesis Codes and Methods of Analysis*](https://link.springer.com/chapter/10.1007/978-3-319-06956-2_24)，Springer，2014）。
 
 - **恒星大气模型与线表 Stellar Atmosphere Model & Line List**
 
@@ -144,7 +146,7 @@
 
 $\displaystyle X+Y+Z=1$
 
-[Asplund et al. (2009)](https://doi.org/10.1146/annurev.astro.46.060407.145222) 表 4 给出的现今太阳光球质量分数为 $X_\odot=0.7381,\ Y_\odot=0.2485,\ Z_\odot=0.0134$。
+[Asplund et al. (2009)](https://doi.org/10.1146/annurev.astro.46.060407.145222) 的表 4 给出的现今太阳光球质量分数为 $X_\odot=0.7381,\ Y_\odot=0.2485,\ Z_\odot=0.0134$。
 
 ~~金属丰度 [M/H] 通常定义为所有金属元素与氢的总数比相对于太阳的对数差：~~
 
@@ -168,13 +170,13 @@ $\displaystyle A(\mathrm{X})=\log_{10}\left(\frac{N_{\mathrm{X}}}{N_{\mathrm{H}}
 
 <!-- ## 元素丰度分析 Abundance Analysis -->
 
-## [相关文件 Related Documents](slides)
+## [相关文件 Related Documents](slides/README.md)
 
-- 会前准备 [[2024.7.18]](slides/ABDEC2024-preparation.pdf)[[金山文档 KDocs]](https://kdocs.cn/l/cqvAuLQPTNFz)
-- 小组综合信息 [[2024.7.18]](slides/ABDEC2024-stellar_spec_bulletin.pdf)[[金山文档 KDocs]](https://www.kdocs.cn/l/cjs58rcICzKN)
-- 光谱分析讲义 [[2024.7.18]](slides/ABDEC2024-stellar_spec_intro-Shi.pdf)
-- pySME 快速上手指南 / pySME Quick Guide [[2024.7.18]](slides/ABDEC2024-pySME_quick_guide-Jian.pdf)[[金山文档 KDocs]](https://kdocs.cn/l/cmhZefQSzzg1)
-- 恒星参数估计 / Stellar Parameters Estimation Slides [[2024.7.18]](slides/ABDEC2024-stellar_para_misc-Jian.pdf)[[金山文档 KDocs]](https://kdocs.cn/l/ceExgv48wkvg)
+- 会前准备：[讲义（2024.7.18）](slides/ABDEC2024-preparation.pdf) · [金山文档](https://kdocs.cn/l/cqvAuLQPTNFz)
+- 小组综合信息：[讲义（2024.7.18）](slides/ABDEC2024-stellar_spec_bulletin.pdf) · [金山文档](https://www.kdocs.cn/l/cjs58rcICzKN)
+- 光谱分析讲义：[PDF（2024.7.18）](slides/ABDEC2024-stellar_spec_intro-Shi.pdf)
+- pySME 快速上手指南：[PDF（2024.7.18）](slides/ABDEC2024-pySME_quick_guide-Jian.pdf) · [金山文档](https://kdocs.cn/l/cmhZefQSzzg1)
+- 恒星参数估计：[PDF（2024.7.18）](slides/ABDEC2024-stellar_para_misc-Jian.pdf) · [金山文档](https://kdocs.cn/l/ceExgv48wkvg)
 
 **延伸阅读 Further Reading**
 

@@ -15,12 +15,17 @@
 
 ## 从哪里开始？
 
-**从太阳光谱到元素丰度**
+第一次接触光谱，准备一张纸和一个电子表格就能开始。先读[一份只有五行的光谱](basics/first_steps.md)，再按下表走一遍。每一步都留下一个能让同学核对的结果。
 
-[画出钠双线](basics/README.md) → [辨认谱线](basics/identification.md) → [量一条铁线](tutorials/README.md) → [从线强推断丰度](analysis/abundance.md) → [用模拟谱判断哪颗星更富铁](tutorials/synthetic.md)
+| 问题 | 读什么、做什么 | 做完能交出什么？ |
+| --- | --- | --- |
+| 1. 两条暗线是钠吗？ | [画太阳光谱](basics/README.md#练习一辨认太阳钠双线)，用实验室波长[预言第二条线的位置](basics/identification.md) | 一张标出波长、流量和预测位置的图 |
+| 2. 为什么这里少了光？ | [看一层气体怎样吸收和发光](physics/transfer.md)，再看[哪些原子参与吸收](physics/populations.md) | 一幅光路图，说明同一种气体何时显亮、何时显暗 |
+| 3. 吸收有多强？ | [量一条太阳铁线](tutorials/README.md#练习二量一条吸收线)，再[改变分辨率和积分窗口](physics/broadening.md#窗口太窄会漏掉多少吸收) | 带单位、窗口和连续谱取法的测量记录 |
+| 4. 更深就意味着铁更多吗？ | [比较两条模拟铁线](tutorials/synthetic.md)，用[激发能和温度](parameters/temperature.md)解释排序 | 一项判断和一条能区分两种解释的证据 |
+| 5. 换一份数据还成立吗？ | [对照三份光谱](tutorials/observed_synthetic.md)，再[自己设计一次测量](tutorials/project.md) | 一张残差图和一份可复算的小报告 |
 
-- **第一次看光谱？** 用电子表格[画出太阳钠双线](basics/README.md)。纵轴上的[归一化流量](basics/spectrum.md)为 0.8，表示该处流量是局部连续谱流量的 80%。
-- **手里已有数据？** 先[检查波长和流量](analysis/README.md)，再[用五个采样点计算等效宽度](tutorials/README.md)。
+- **想测恒星运动？** 从第一步转到[用波长位移测速度](OUTLINE.md#测速度从一条线到一段光谱)。已有自己的数据，先做[质量检查](analysis/quality.md)再[选择软件](resources/software.md)。
 - **读论文时遇到陌生符号？** 可以查[恒星参数表](parameters/README.md)或[中英术语表](glossary.md)。若两篇论文采用了不同的太阳参考值，见[丰度换算](parameters/elemental_abundances.md)。
 
 ## 目录
@@ -32,7 +37,7 @@
 | [恒星参数](parameters/README.md)  | 温度、重力、金属丰度、元素丰度、湍流、视向速度、自转     |
 | [分析方法](analysis/README.md)    | 数据归算、归一化、波长参考系、等效宽度法、光谱合成、误差 |
 | [工具与数据](resources/README.md) | 分析软件、大气模型、线表、巡天数据、基准星               |
-| [动手练习](tutorials/README.md)   | 找钠双线、量铁线、比较模拟光谱                           |
+| [动手练习](tutorials/README.md)   | 找钠双线、量铁线、比较模拟光谱、[做对照实验](tutorials/README.md#对照实验) |
 
 [全部词条](OUTLINE.md) · [延伸阅读](references.md) · [参与编写](CONTRIBUTING.md)
 

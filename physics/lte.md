@@ -47,7 +47,7 @@ $$
 
 同一颗星的不同谱线可能有不同的修正量。若报告的是相对太阳的铁丰度 $[\mathrm{Fe/H}]$，还要核对太阳参考值。按[方括号的定义](../parameters/elemental_abundances.md)，当目标星和太阳都从 LTE 换到 NLTE 时，铁丰度的变化是目标星的修正量减去太阳的修正量。
 
-> **参考：** [Gerber et al. (2023)](https://doi.org/10.1051/0004-6361/202243673) 的 NLTE 光谱合成与偏离系数 · [Amarsi et al. (2018)](https://doi.org/10.1051/0004-6361/201732546) 的巴耳末线形成
+> **参考：** [Gerber et al. (2023)](https://doi.org/10.1051/0004-6361/202243673)，*Non-LTE radiative transfer with Turbospectrum* · [Amarsi et al. (2018)](https://doi.org/10.1051/0004-6361/201732546)，*Effective temperature determinations of late-type stars based on 3D non-LTE Balmer line formation*
 
 查修正表时常要输入恒星的[有效温度](../parameters/temperature.md)和[表面重力](../parameters/gravity.md)。这两个量怎样从观测中得到？
 

@@ -14,7 +14,33 @@
 
 把同一条谱线平移不同距离，再加权叠起来，叫**卷积**（convolution）。每个位移占多大权重，由**卷积核**（convolution kernel）给出。例如，用仪器轮廓作核，原本窄而深的孤立吸收线会变宽、变浅。若连续谱平坦，核的积分为 1，窗口也足够宽，等效宽度保持不变。[太阳铁线的两份观测产品](../basics/resolution.md)就接近这种情况。
 
+<p align="center">
+  <img src="../assets/figures/convolution_area.png" alt="高斯卷积核把较窄的吸收线展宽变浅；左右两图对比显示半高全宽增大但吸收面积不变" width="760"><br>
+  <sub>示意图：左为 σ = 7 km/s 的高斯卷积核，右为卷积前后的谱线；本仓库自绘</sub>
+</p>
+
 微观湍流作用在谱线形成过程中。对于线心已饱和的吸收线，增加局部多普勒宽度能让原本吸收较弱的两侧吸收更多光，等效宽度也可能增加。若看到面积改变，先检查积分窗口、连续谱和邻线，再考虑这类物理效应。
+
+### 窗口太窄会漏掉多少吸收？
+
+把 HARPS 的同一次太阳观测降到分辨本领 42 000，Fe I 615.162 nm 的线深从 0.309 降至 0.228，减少约 26%。用[练习二的梯形法](../tutorials/README.md)分别量两次，先只取线芯附近的 21 个点，再扩到 61 个点：
+
+| 积分窗口（nm，含两端） | 原分辨率的等效宽度（mÅ） | 降低分辨率后的等效宽度（mÅ） |
+| --- | ---: | ---: |
+| 615.152–615.172 | 43.41 | 37.09 |
+| 615.132–615.192 | 47.96 | 48.07 |
+
+窄窗口内，两次测量相差 6.32 mÅ。对照[两条轮廓的叠加图](../basics/resolution.md)，降低分辨率后，更多吸收落在窗口外。向两侧各扩展 0.020 nm，差值就缩小到约 0.11 mÅ。继续扩大窗口可能引入邻线，不能只凭窗口宽度判断积分是否可靠。
+
+> **数据来源：** Gaia FGK 基准星光谱库的 [HARPS 原分辨率太阳光谱](https://www.blancocuaresma.com/s/repository/gaia_benchmark_stars_library/2025/all/Sun_HARPS_1_RmaxNorm.txt.gz)与[降至 42 000 的版本](https://www.blancocuaresma.com/s/repository/gaia_benchmark_stars_library/2025/all/Sun_HARPS_1_R42KNorm.txt.gz)。两者均取库中已归一化的流量。
+
+### 强线的线翼也能这样处理吗？
+
+仪器展宽作用于已经形成的光谱，碰撞展宽则发生在恒星大气中。改变 Na I D 双线的碰撞阻尼参数会影响吸收系数，饱和线的等效宽度也可能改变。比较 Hα（约 656.28 nm）的宽翼时，还要核对氢原子自展宽和斯塔克展宽。先匹配仪器分辨率，再检查[线表中的展宽参数](../resources/line_lists.md)。
+
+> **参考：** [Barklem et al. (2000)](https://arxiv.org/abs/astro-ph/0010022)，*Self-broadening in Balmer line wing formation in stellar atmospheres*（作者公开稿），A&A, 363, 1091–1105。
+
+[继续对照实验：换一份线表](../tutorials/line_list_comparison.md)
 
 ## 哪些宽度可以相加？
 

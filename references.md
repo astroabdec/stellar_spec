@@ -1,9 +1,23 @@
 # 延伸阅读
 
+## 第一篇文献怎么读？
+
+从你刚画的图里选一个问题。先看文献的图注，找出横纵轴、样本和分辨率，再去方法部分查数据怎样处理。把文献给出的值、自己复算的值和教学模拟分三列记，避免把练习设定当成观测结果。
+
+| 想弄懂什么？ | 先读 | 回到光谱上做什么？ |
+| --- | --- | --- |
+| 同一元素为什么既有吸收线又有发射线？ | OpenStax，*Astronomy 2e*，[§5.3](https://openstax.org/books/astronomy-2e/pages/5-3-spectroscopy-in-astronomy) 和 [§5.5](https://openstax.org/books/astronomy-2e/pages/5-5-formation-of-spectral-lines) | 在 [NIST 表](https://physics.nist.gov/PhysRefData/Handbook/Tables/sodiumtable3.htm)里找 5889.950 和 5895.924 Å，核对[钠双线间距](basics/identification.md) |
+| 不同温度的恒星，为什么谱线不同？ | [§17.3 恒星光谱](https://openstax.org/books/astronomy-2e/pages/17-3-the-spectra-of-stars-and-brown-dwarfs)，再读[激发与电离](physics/populations.md) | 用[模拟铁线](tutorials/synthetic.md)检验升温和增加铁丰度能否区分 |
+| 仪器和处理流程会怎样改变结果？ | [基准星光谱库的两篇论文](#太阳练习的数据来源)，先找分辨率匹配和归一化步骤 | 对照[三份太阳光谱](tutorials/observed_synthetic.md)的文件名、最低点和等效宽度 |
+| 多普勒位移怎样变成速度？ | 先读 [§5.6 多普勒效应](https://openstax.org/books/astronomy-2e/pages/5-6-the-doppler-effect)，再读 [Zucker (2003)](https://doi.org/10.1046/j.1365-8711.2003.06633.x) 的第 2 节 | [手算互相关](analysis/ccf.md)，写明模板向哪边移时速度为正 |
+| 怎样判断一项丰度测量是否可信？ | 用 [Asplund et al. (2021)](https://doi.org/10.1051/0004-6361/202140445) 的表 2 查太阳丰度，再读 [Jofré et al. (2019)](https://doi.org/10.1146/annurev-astro-091918-104509) 关于系统误差的讨论 | [统一太阳零点](parameters/elemental_abundances.md)，再[检查积分窗口](tutorials/project.md) |
+
+**引用时记录什么？** 数据写明光谱库版本、文件名和筛选范围；理论公式写明适用假设和出处；软件写明版本、实际调用的合成程序和输入文件。原始文献中若采用日面中心光谱，先确认自己的全日面积分光谱能否直接与它比较。
+
 ## 谱线物理与辐射转移
 
-- David F. Gray，[*The Observation and Analysis of Stellar Photospheres*](https://www.cambridge.org/highereducation/books/the-observation-and-analysis-of-stellar-photospheres/67B340445C56F4421BCBA0AFFAAFDEE0)。谱线轮廓、展宽与生长曲线。
-- Robert J. Rutten，[*Radiative Transfer in Stellar Atmospheres*](https://robrutten.nl/Radiative_Transfer.html)。源函数、辐射场与能级布居。
+- David F. Gray. [*The Observation and Analysis of Stellar Photospheres*](https://www.cambridge.org/highereducation/books/the-observation-and-analysis-of-stellar-photospheres/67B340445C56F4421BCBA0AFFAAFDEE0). 谱线轮廓、展宽与生长曲线。
+- Robert J. Rutten. [*Radiative Transfer in Stellar Atmospheres*](https://robrutten.nl/Radiative_Transfer.html). 源函数、辐射场与能级布居。
 - Paletou (2018). [*On Milne–Barbier–Unsöld relationships*](https://doi.org/10.1515/astro-2018-0018). Open Astronomy, 27, 76–79. [出射强度与光学深度](physics/transfer.md)的关系。
 - Hansen et al. (2013). [*LTE or non-LTE, that is the question. The NLTE chemical evolution of strontium in extremely metal-poor stars*](https://doi.org/10.1051/0004-6361/201220584). A&A, 551, A57.
 - Lind et al. (2022). [*Non-LTE abundance corrections for late-type stars from 2000 Å to 3 µm. I. Na, Mg, and Al*](https://doi.org/10.1051/0004-6361/202142195). A&A, 665, A33. 钠、镁和铝的[非局部热动平衡丰度修正](physics/lte.md)。
@@ -13,9 +27,16 @@
 
 练习一和练习二使用 [Gaia FGK Benchmark Stars 光谱库](https://www.blancocuaresma.com/s/benchmarkstars)于 2025 年发布的太阳光谱。
 
-- Blanco-Cuaresma et al. (2014). [*The Gaia FGK benchmark stars: High resolution spectral library*](https://doi.org/10.1051/0004-6361/201323153). A&A, 566, A98. 光谱库的建立、分辨率匹配与重采样。
+[四份 HARPS 光谱](tutorials/project.md)的编号对应库中的文件名。表内的积分结果由本百科按指定窗口复算。
+
+- Blanco-Cuaresma et al. (2014b). [*The Gaia FGK benchmark stars: High resolution spectral library*](https://doi.org/10.1051/0004-6361/201323153). A&A, 566, A98. 光谱库的建立、分辨率匹配与重采样。
 - Casamiquela et al. (2026). [*Gaia FGK benchmark stars: Spectral library and abundances of α and Fe-peak elements of the third version*](https://doi.org/10.1051/0004-6361/202555211). A&A, 705, A167. 第三版光谱库和元素丰度。
 - Scott et al. (2015). [*The elemental composition of the Sun. II. The iron group elements Sc to Ni*](https://doi.org/10.1051/0004-6361/201424110). A&A, 573, A26. [练习二](tutorials/README.md)所用的 Fe I 615.1618 nm 跃迁。
+
+### 太阳光谱图集与波长校准
+
+- Reiners et al. (2016). [*The IAG solar flux atlas: Accurate wavelengths and absolute convective blueshift in standard solar spectra*](https://doi.org/10.1051/0004-6361/201527530). A&A, 587, A65. 太阳光谱的波长零点和对流蓝移。
+- Baker et al. (2020). [*The IAG Solar Flux Atlas: Telluric Correction with a Semiempirical Model*](https://doi.org/10.3847/1538-4365/ab6a1c). ApJS, 247, 24. 地球大气吸收的校正方法。
 
 ## 恒星温度与表面重力
 
@@ -37,6 +58,11 @@
 
 ## 连续谱、视向速度与展宽
 
+先区分[单个谱级与已拼接的光谱](analysis/normalization.md#如何选择归一化方法)。比较 AFS 和 RASSINE 时，先查论文中输入光谱的处理阶段。比较速度时，先确认两篇论文采用相同的参考系和速度零点。
+
+- Cretignier et al. (2020). [*RASSINE: Interactive tool for normalising stellar spectra. I. Description and performance of the code*](https://doi.org/10.1051/0004-6361/202037722). A&A, 640, A42. [作者公开稿](https://arxiv.org/abs/2006.13098)的第 2 节介绍平滑、局部极大值和连续谱点的筛选。
+- Barklem et al. (2000). [*Self-broadening in Balmer line wing formation in stellar atmospheres*](https://arxiv.org/abs/astro-ph/0010022). A&A, 363, 1091–1105. [氢线翼的碰撞展宽](physics/broadening.md)。
+
 - Xu et al. (2019). [*Modeling the Echelle Spectra Continuum with Alpha Shapes and Local Regression Fitting*](https://doi.org/10.3847/1538-3881/ab1b47). AJ, 157, 243. 算法 1 和图 2 展示了[两次局部拟合](analysis/afs.md)的选点过程。
 - Wright & Eastman (2014). [*Barycentric Corrections at 1 cm s⁻¹ for Precise Doppler Velocities*](https://doi.org/10.1086/678541). PASP, 126, 838–852. [质心速度修正](analysis/frames.md)中的交叉项。
 - Zucker (2003). [*Cross-correlation and maximum-likelihood analysis: a new approach to combining cross-correlation functions*](https://doi.org/10.1046/j.1365-8711.2003.06633.x). MNRAS, 342, 1291–1298. [互相关与最大似然估计](analysis/ccf.md)的联系及多谱级合并。
@@ -46,6 +72,8 @@
 
 ## 模型大气、光谱合成与拟合
 
+- Blanco-Cuaresma et al. (2014a). [*Determining stellar atmospheric parameters and chemical abundances of FGK stars with iSpec*](https://doi.org/10.1051/0004-6361/201423945). A&A, 569, A111. [作者公开稿](https://arxiv.org/abs/1407.2608)介绍 iSpec 的分析方法。安装步骤见 [iSpec 安装与入门](resources/ispec.md)。
+- Blanco-Cuaresma (2019). [*Modern stellar spectroscopy caveats*](https://doi.org/10.1093/mnras/stz549). MNRAS, 486, 2075–2101. [作者公开稿](https://arxiv.org/abs/1902.09558)比较合成程序、拟合方法和谱线选择的影响，可配合[更换合成程序的实验方案](tutorials/synthesis_codes.md)阅读。
 - Gustafsson et al. (2008). [*A grid of MARCS model atmospheres for late-type stars. I. Methods and general properties*](https://doi.org/10.1051/0004-6361:200809724). A&A, 486, 951–970. [模型大气](resources/atmospheres.md)的几何与物理假设。
 - Gerber et al. (2023). [*Non-LTE radiative transfer with Turbospectrum*](https://doi.org/10.1051/0004-6361/202243673). A&A, 669, A43.
 - Piskunov & Valenti (2017). [*Spectroscopy Made Easy: Evolution*](https://doi.org/10.1051/0004-6361/201629124). A&A, 597, A16.
@@ -54,4 +82,4 @@
 - Ting et al. (2019). [*The Payne: Self-consistent ab initio Fitting of Stellar Spectra*](https://doi.org/10.3847/1538-4357/ab2331). ApJ, 879, 69.
 - Aitken (1936). [*IV.—On Least Squares and Linear Combination of Observations*](https://doi.org/10.1017/S0370164600014346). Proceedings of the Royal Society of Edinburgh, 55, 42–48. 观测误差相关时的最小二乘估计与[参数协方差](analysis/responses.md)。
 
-[首页](README.md)
+[按测量目标选路线](OUTLINE.md#二从观测量到恒星参数) · [动手练习](tutorials/README.md) · [首页](README.md)

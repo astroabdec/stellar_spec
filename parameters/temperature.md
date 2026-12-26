@@ -51,10 +51,15 @@ $\displaystyle \log_{10}\epsilon_i-\log_{10}\epsilon_\star= \frac{E_i}{k\ln 10}\
 
 真实谱线来自不同深度，还受电离、混合线和非局部热动平衡影响，不能把上式的单层温度直接当成有效温度。
 
+<p align="center">
+  <img src="../assets/figures/excitation_balance.png" alt="Fe I 线丰度对下能级激发能作图的三种斜率示意：模型偏冷给正斜率，温度相当时近乎水平，模型偏热给负斜率" width="700"><br>
+  <sub>示意图，本仓库自绘</sub>
+</p>
+
 </details>
 
 回到归一化的 HARPS 太阳光谱。它保留了巴耳末线翼，却没有保留恒星的绝对总流量。若测温方法需要后者，还得找测光或流量定标数据。
 
-> **参考：** [Heiter et al. (2015)](https://doi.org/10.1051/0004-6361/201526319) 的基准星测温 · [Casagrande et al. (2010)](https://doi.org/10.1051/0004-6361/200913204) 的 IRFM · [Amarsi et al. (2018)](https://doi.org/10.1051/0004-6361/201732546) 的巴耳末线翼
+> **参考：** [Heiter et al. (2015)](https://doi.org/10.1051/0004-6361/201526319)，*Gaia FGK benchmark stars: Effective temperatures and surface gravities* · [Casagrande et al. (2010)](https://doi.org/10.1051/0004-6361/200913204)，*An absolutely calibrated T<sub>eff</sub> scale from the infrared flux method. Dwarfs and subgiants* · [Amarsi et al. (2018)](https://doi.org/10.1051/0004-6361/201732546)，*Effective temperature determinations of late-type stars based on 3D non-LTE Balmer line formation*
 
 [表面重力](gravity.md) · [激发与电离](../physics/populations.md) · [恒星参数](README.md) · [首页](../README.md)

@@ -1,12 +1,15 @@
 # 中英术语表
 
+第一次遇到 nm、Å、mÅ 和归一化流量？用[五行数据](basics/first_steps.md)做一次换算。看论文里的参数表时，先查[恒星参数的单位和物理意义](parameters/README.md)。
+
 按英文词或缩写查找。公式中 $\ln$ 表示自然对数， $\log_{10}$ 表示常用对数， $\exp(x)=e^x$。 $\Delta$ 常表示两个值之差， $\delta$ 常表示小改变量，帽号如 $\hat v$ 表示估计值。 $\propto$ 表示成正比， $\simeq$ 表示近似相等。上下文会决定同一个字母的含义，例如 $g$ 在恒星参数里是重力加速度，在原子能级表里是统计权重。
 
 | 英文与缩写                                | 中文           | 查阅                              |
 | ----------------------------------------- | -------------- | --------------------------------- |
 | Abundance                                 | 元素丰度       | [丰度标度](parameters/elemental_abundances.md) |
 | Air / vacuum wavelength | 空气波长与真空波长 | [统一波长标度](analysis/frames.md) |
-| Alpha-shape Fitting to Spectrum, AFS | α 形状光谱拟合 | [从上边界选背景点](analysis/afs.md) |
+| Alpha-shape and Lab Source Fitting to Spectrum, ALSFS | 用连续光源的参考光谱约束闪耀函数 | [逐谱级归一化](analysis/normalization.md#如何选择归一化方法) |
+| Alpha-shape Fitting to Spectrum, AFS | 基于 α 形状的连续谱拟合 | [从上边界筛选连续谱点](analysis/afs.md) |
 | Autocorrelation | 自相关 | [模板和自身比较](analysis/broadening_function.md) |
 | Barycentric correction | 太阳系质心修正 | [速度参考系](analysis/frames.md) |
 | Benchmark star | 基准星 | [对照光谱](resources/benchmarks.md) |
@@ -29,10 +32,11 @@
 | Effective temperature | 有效温度 | [测温方法](parameters/temperature.md) |
 | Equivalent width, EW                      | 等效宽度       | [定义与测量](analysis/equivalent_width.md) |
 | Excitation | 激发 | [能级布居](physics/populations.md) |
-| Fast Fourier transform, FFT | 快速傅里叶变换 | [加速互相关计算](resources/README.md) |
+| Fast Fourier transform, FFT | 快速傅里叶变换 | [加速互相关计算](analysis/ccf.md#怎样用快速傅里叶变换加速互相关计算) |
 | FITS | 灵活图像传输系统 | [文件头与坐标](basics/files.md) |
 | Full width at half maximum, FWHM | 半高全宽 | [线形测量](basics/identification.md) |
 | Ionization | 电离 | [电离平衡](physics/populations.md) |
+| iSpec | 恒星光谱分析软件 | [安装与太阳光谱测试](resources/ispec.md) |
 | Jacobian matrix | 雅可比矩阵 | [每个像素对各参数的响应](analysis/responses.md) |
 | Level population | 能级布居 | [处于某个能级的粒子数](physics/populations.md) |
 | Likelihood | 似然 | [固定观测后比较参数](analysis/fitting.md) |
@@ -65,7 +69,8 @@
 | Signal-to-noise ratio, S/N | 信噪比 | [识别噪声](basics/resolution.md) |
 | Solar reference abundances                | 太阳参考丰度   | [换算零点](parameters/elemental_abundances.md) |
 | Source function | 源函数 | [气层的发射](physics/transfer.md) |
-| Spectral synthesis | 光谱合成 | [模型与拟合](analysis/fitting.md) |
+| Spectral atlas | 光谱图集 | [参考光谱与太阳光谱图集](resources/spectral_atlases.md) |
+| Spectral synthesis | 光谱合成 | [模型与拟合](analysis/fitting.md) · [合成程序](resources/synthesis_codes.md) |
 | Statistical equilibrium | 统计平衡 | [能级的流入与流出](physics/lte.md) |
 | Stellar atmosphere | 恒星大气 | [光的来源](physics/atmosphere.md) |
 | Stellar spectrum                          | 恒星光谱       | [如何读谱](basics/spectrum.md)    |

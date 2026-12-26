@@ -1,0 +1,36 @@
+# Figure scripts
+
+Generate the custom figures used in `assets/figures/`:
+
+```sh
+cd scripts/figures
+for script in make_*.py; do
+    python "$script"
+done
+```
+
+Requirements: Python with `numpy`, `matplotlib`, `pandas` and `scipy`.
+`make_afs_classic.py` also needs pyAFS ≥ 1.0. The published figure uses pyAFS 1.0.0 (commit `1df1f9a`) with `mode="classic"`.
+
+The HARPS, NARVAL and synthetic solar spectra are downloaded on first use from the Gaia FGK
+Benchmark Stars library into `~/.cache/stellar_spec_figures` by default. Set
+`STELLAR_SPEC_FIGURE_CACHE` to use another cache directory. The spectra are
+not stored in this repository. The synthetic Fe I exercise reads
+`tutorials/iron_demo.csv` directly.
+
+| Script | Output | Notes |
+| --- | --- | --- |
+| `make_profile_comparison.py` | `profile_comparison.png` | Fe I profiles and residuals; prints minimum, FWHM and EW for three sources (NumPy ≥ 2.0) |
+| `make_afs_classic.py` | `afs_classic_profiles.png` | pyAFS classic continuum and Na I / Fe I line profiles |
+| `make_na_doublet.py` | `na_doublet.png` | sodium D doublet, 588.7–589.9 nm |
+| `make_line_profile.py` | `line_profile.png` | D2 core, wings, FWHM |
+| `make_resolution_fe_line.py` | `resolution_fe_line.png` | Rmax vs R = 42,000 Fe I 615.162 nm |
+| `make_two_window_normalization.py` | `two_window_normalization.png` | two-window continuum and EW |
+| `make_ew_windows.py` | `ew_windows.png` | EW vs integration window |
+| `make_synthetic_fe_lines.py` | `synthetic_fe_lines.png` | A/B/C synthetic Fe I lines |
+| `make_residual_patterns.py` | `residual_patterns.png` | synthetic residual schematic |
+| `make_excitation_balance.py` | `excitation_balance.png` | synthetic excitation-balance schematic |
+| `make_convolution_area.py` | `convolution_area.png` | synthetic broadening schematic |
+| `make_growth_curve.py` | `growth_curve.png` | illustrative Voigt curve of growth |
+
+`style.py` holds the shared palette and Matplotlib settings.

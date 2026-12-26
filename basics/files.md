@@ -38,6 +38,6 @@ $$
 
 归一化便于比较局部线深，却会抹去大部分连续谱形状。要比较两颗星的颜色，得用经过流量定标、保留了连续谱形状的光谱。
 
-> **参考：** [NASA, *A Primer on the FITS Data Format*](https://fits.gsfc.nasa.gov/fits_primer.html) · [Blanco-Cuaresma et al. (2014)](https://doi.org/10.1051/0004-6361/201323153)
+> **参考：** [NASA, *A Primer on the FITS Data Format*](https://fits.gsfc.nasa.gov/fits_primer.html) · [Blanco-Cuaresma et al. (2014b)](https://doi.org/10.1051/0004-6361/201323153)，*The Gaia FGK benchmark stars: High resolution spectral library*
 
 [连续谱与归一化](continuum.md) · [分辨本领与采样](resolution.md) · [光谱基础](README.md) · [首页](../README.md)

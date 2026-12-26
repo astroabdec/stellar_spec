@@ -33,6 +33,6 @@ $$
 
 取太阳 $\log g_\odot\approx4.44$，一颗质量与太阳相同、半径为太阳十倍的星应在 2.44 左右。若拟合结果接近 4.4，先核对单位、目标编号和半径来源。若质量来自演化模型，比较时也要带上模型的不确定度。
 
-> **参考：** [Heiter et al. (2015)](https://doi.org/10.1051/0004-6361/201526319)，文中给出基准星的质量、半径与重力。
+> **参考：** [Heiter et al. (2015)](https://doi.org/10.1051/0004-6361/201526319)，*Gaia FGK benchmark stars: Effective temperatures and surface gravities*
 
 [金属丰度](metallicity.md) · [谱线展宽](../physics/broadening.md) · [恒星参数](README.md) · [首页](../README.md)

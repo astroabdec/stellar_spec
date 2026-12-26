@@ -51,6 +51,6 @@ $\displaystyle \operatorname{Cov}(\delta\hat\theta)=ACA^{\mathsf T}=H^{-1}.$
 
 </details>
 
-> **参考：** [Aitken (1936)](https://doi.org/10.1017/S0370164600014346)，带协方差的线性拟合
+> **参考：** [Aitken (1936)](https://doi.org/10.1017/S0370164600014346)，*IV.—On Least Squares and Linear Combination of Observations*
 
 [比较两条模拟铁线](../tutorials/synthetic.md) · [光谱拟合](fitting.md) · [分析方法](README.md) · [首页](../README.md)

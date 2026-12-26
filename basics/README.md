@@ -1,5 +1,7 @@
 # 光谱基础
 
+第一次画图，先用[五个点读懂坐标和单位](first_steps.md)。准备好电子表格后，直接做[练习一](#练习一辨认太阳钠双线)。如果已有自己的数据，先[认文件格式](files.md)。
+
 ## 从一束阳光说起
 
 把光按波长分开，记录各个波长处的光强，就得到一条**光谱**（spectrum，复数为 spectra）。研究光谱如何产生、又能告诉我们什么，是**光谱学**（spectroscopy）的课题。
@@ -19,6 +21,8 @@
 
 对着暗背景看火焰，钠发出的黄光格外显眼。让明亮的连续光穿过较冷的钠蒸气，情况就不同了：沿着视线，钠吸收的光比补回来的多，于是同样的位置出现了暗线。
 
+> **参考：** OpenStax，*Astronomy 2e*，[§5.3 光谱学](https://openstax.org/books/astronomy-2e/pages/5-3-spectroscopy-in-astronomy)和 [§5.5 谱线的形成](https://openstax.org/books/astronomy-2e/pages/5-5-formation-of-spectral-lines)。可以对照图中的光源、气体和观测者，判断哪条光路产生吸收线。
+
 ## 练习一：辨认太阳钠双线
 
 下载高分辨率光谱仪 HARPS 观测的[太阳光谱](https://www.blancocuaresma.com/s/repository/gaia_benchmark_stars_library/2025/all/Sun_HARPS_1_R42KNorm.txt.gz)。文件名中的 `R42K` 表示光谱库已把[分辨本领](resolution.md)调到 42 000，`Norm` 表示已用估计的背景做过归一化。
@@ -30,12 +34,12 @@
 <details>
 <summary>核对两个凹口的位置和深浅</summary>
 
-```text
-588.7 nm        589.0          589.3          589.6       589.9
-████████▇▇▇▆▅▄▂▂▄▆▇▇▇▇█▇▇██▇▆▅▇█████████▇▇▆▄▂▂▅▇▇▇▇▇███▇▇███
-```
+<p align="center">
+  <img src="../assets/figures/na_doublet.png" alt="太阳 Na I D 双线归一化光谱：588.996 nm 和 589.594 nm 处各有一个吸收谷，最低流量分别为 0.108 和 0.131" width="760"><br>
+  <sub>数据来源：<a href="../references.md#太阳练习的数据来源">Gaia FGK 基准星光谱库</a>；本仓库自绘</sub>
+</p>
 
-这是从上面那份观测压缩出的轮廓。每格宽 0.020 nm，取格内最低的归一化流量，用八档高度表示。左边的谷底约为 0.108，右边约为 0.131。两者之间还可见较浅的吸收特征。测量线心位置和深度时使用原始采样点。
+图上的橙色圆点和虚线标出两个凹口的最低采样点：左边 Na I D₂ 在 588.996 nm，归一化流量 0.108；右边 Na I D₁ 在 589.594 nm，流量 0.131。两者之间较浅的吸收特征也保留在图中。测量线心位置和深度时使用原始采样点。
 
 如果表格筛选很慢，保留文件原来的行序，第 1 行为列名，直接复制 `A108702:B109902` 到空表即可。这个范围只对应上面链接的文件，共 1 201 个点。
 
@@ -85,6 +89,8 @@
 > [!NOTE]
 > 第一次下载，优先找已归算的一维光谱（reduced 1D spectrum）。原始二维曝光（raw exposure）还需要[提取光谱并做波长定标](../analysis/README.md)。
 
+完成钠双线练习后，先[用两条线的间距核对元素](identification.md)，再去[解释亮线和暗线](../physics/transfer.md)。下面的仪器表供查找其他波段的数据时使用。
+
 ## 选哪个波段？
 
 想看钠 D 双线，先确认仪器的波长范围覆盖 589 nm。想测其他恒星的[日冕](../physics/atmosphere.md)温度，可以去 X 射线波段找高电离态的谱线。下表中斜线左边是望远镜，右边是所用仪器。缩写见[仪器、巡天和档案](../glossary.md#在数据页面遇到缩写)。
@@ -98,8 +104,8 @@
 | 可见光 Visible          | 用巴耳末线翼约束温度或表面重力，用铁线测丰度，用谱线位移测视向速度 | HARPS、VLT/UVES；LAMOST       | [ESO](https://archive.eso.org/scienceportal/home) · [LAMOST DR10](https://www.lamost.org/dr10/)                  |
 | 近红外 NIR              | 研究冷星和受尘埃遮挡的恒星，测 H 波段金属线或 K 波段 CO 分子带     | APOGEE（H 波段）、VLT/CRIRES+ | [SDSS DR17](https://www.sdss4.org/dr17/irspec/spectro_data/) · [ESO](https://archive.eso.org/scienceportal/home) |
 | 中红外 MIR              | 从约 10 μm 处的硅酸盐特征研究星周尘埃                              | JWST/MIRI（MRS 模式）         | [MAST](https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html)                                            |
-| 毫米及亚毫米波 mm/submm | 从 CO 转动谱线的轮廓估计星周包层的膨胀速度                         | ALMA                          | [ALMA Science Archive](https://almascience.nrao.edu/aq/)                                                         |
-| 厘米波 cm               | 用水脉泽（water maser）谱线追踪星周气体的运动                      | VLA                           | [NRAO](https://data.nrao.edu/portal/)                                                                            |
+| 毫米及亚毫米波 mm/submm | 从 CO 转动谱线的轮廓估计星周包层的膨胀速度 | 阿塔卡马大型毫米波/亚毫米波阵（ALMA） | [ALMA Science Archive](https://almascience.eso.org/aq/) |
+| 厘米波 cm | 用水脉泽（water maser）谱线追踪星周气体的运动 | 欧洲甚长基线干涉测量网（EVN） | [EVN Data Archive](https://archive.jive.eu/scripts/portal.php)，提供干涉测量数据，需进一步处理 |
 
 <details>
 <summary>搜到目标后，优先下载哪种产品？</summary>

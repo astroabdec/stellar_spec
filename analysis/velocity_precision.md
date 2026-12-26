@@ -26,6 +26,6 @@ $$
 
 这里用正的预期计数。归一化流量为 1 的点可能来自一百个或一百万个光电子，不能直接拿 1 代替计数。曝光时间增至原来的四倍，计数和斜率也增至四倍，理想速度误差便减半。若同时拟合线宽、连续谱和速度，还要考虑[参数之间的相关性](responses.md)。
 
-> **参考：** [Beatty 和 Gaudi (2015)](https://doi.org/10.1086/684264)，线形与测速精度
+> **参考：** [Beatty & Gaudi (2015)](https://doi.org/10.1086/684264)，*Astrophysical Sources of Statistical Uncertainty in Precision Radial Velocities and Their Approximations*
 
 [互相关峰的曲率](ccf.md) · [分辨本领](../basics/resolution.md) · [分析方法](README.md) · [首页](../README.md)

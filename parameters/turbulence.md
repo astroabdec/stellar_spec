@@ -34,7 +34,7 @@ $\displaystyle b^2=2kTm^{-1}+\xi^2 .$
 
 </details>
 
-> **参考：** [Mucciarelli (2011)](https://doi.org/10.1051/0004-6361/201015814)，文中讨论微观湍流的估计与测量偏差。
+> **参考：** [Mucciarelli (2011)](https://doi.org/10.1051/0004-6361/201015814)，*Microturbulent velocity from stellar spectra: a comparison between different approaches*
 
 如果许多条谱线一起偏向红端，要看[视向速度](radial_velocity.md)；如果线心位置对得上，轮廓却偏宽，再看[投影自转速度](rotation.md)。
 

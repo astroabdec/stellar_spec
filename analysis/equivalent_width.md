@@ -48,6 +48,6 @@ $$
 2. **积分边界。** 窗口太窄会漏掉线翼，太宽又可能把邻近谱线算进来。
 3. **谱线饱和。** 固定大气模型和跃迁参数时，弱线的等效宽度与元素丰度近似成正比。线芯饱和后，丰度翻倍，等效宽度通常达不到原来的两倍。
 
-> **参考：** Gray 的 [*The Observation and Analysis of Stellar Photospheres*](https://www.cambridge.org/highereducation/books/the-observation-and-analysis-of-stellar-photospheres/67B340445C56F4421BCBA0AFFAAFDEE0)，可查阅谱线轮廓与生长曲线（curve of growth）；Jofré、Heiter 和 Soubiran (2019) 的 [*Accuracy and Precision of Industrial Stellar Abundances*](https://doi.org/10.1146/annurev-astro-091918-104509)，则可用于了解等效宽度法与光谱拟合在丰度测量中的应用。
+> **参考：** 谱线轮廓与生长曲线（curve of growth）见 Gray 的 [*The Observation and Analysis of Stellar Photospheres*](https://www.cambridge.org/highereducation/books/the-observation-and-analysis-of-stellar-photospheres/67B340445C56F4421BCBA0AFFAAFDEE0)。等效宽度法与光谱拟合在丰度测量中的应用见 [Jofré et al. (2019)](https://doi.org/10.1146/annurev-astro-091918-104509)，*Accuracy and Precision of Industrial Stellar Abundances*。
 
 [从面积推断丰度](abundance.md) · [拟合整条轮廓](fitting.md) · [分析方法](README.md) · [首页](../README.md)

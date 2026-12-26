@@ -54,7 +54,7 @@ $\displaystyle I(0,\mu)=\int_0^\infty S(\tau)\exp\left(-\frac{\tau}{\mu}\right)\
 
 若源函数随深度线性变化，写成 $S(\tau)=a+b\tau$，其中 $a$ 是表面值， $b$ 是斜率。令 $u=\tau\mu^{-1}$。代换后，积分拆成 $a\int_0^\infty e^{-u}\ \mathrm du+b\mu\int_0^\infty u e^{-u}\ \mathrm du$。这两个积分都等于 1，所以结果是 $a+b\mu=S(\mu)$。这就是 **Eddington–Barbier 关系**。日面中心对应垂直深度 1，斜看时对应更浅的层。源函数有明显曲率时，这种对应只是近似；即使线性，光也来自一段深度范围。
 
-> **参考：** [Paletou (2018)](https://doi.org/10.1515/astro-2018-0018)，出射强度与形成深度的关系。
+> **参考：** [Paletou (2018)](https://doi.org/10.1515/astro-2018-0018)，*On Milne–Barbier–Unsöld relationships*
 
 </details>
 

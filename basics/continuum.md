@@ -35,6 +35,6 @@ $$
 
 归一化也有代价：原来连续谱随波长的起伏被除掉了。要研究恒星整体的颜色，就要保留经过流量定标的原始光谱副本。
 
-> **参考：** [Rutten, *Radiative Transfer in Stellar Atmospheres*](https://robrutten.nl/Radiative_Transfer.html) · [Blanco-Cuaresma et al. (2014)](https://doi.org/10.1051/0004-6361/201323153)，基准星光谱的处理
+> **参考：** [Rutten, *Radiative Transfer in Stellar Atmospheres*](https://robrutten.nl/Radiative_Transfer.html) · [Blanco-Cuaresma et al. (2014b)](https://doi.org/10.1051/0004-6361/201323153)，*The Gaia FGK benchmark stars: High resolution spectral library*
 
 [辨认谱线](identification.md) · [双窗口归一化](../analysis/normalization.md) · [光谱基础](README.md) · [首页](../README.md)

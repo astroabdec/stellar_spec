@@ -25,7 +25,7 @@
 
 $\displaystyle 1+z=\sqrt{\frac{1+\beta}{1-\beta}},\qquad \beta=\frac{(1+z)^2-1}{(1+z)^2+1}.$
 
-第二式由第一式平方后解出。低速时只保留一次项就有 $z\simeq\beta$。若质心修正定义为再将波长乘以 $1+z_B$，两次缩放相乘，得到 $z_{\mathrm{corr}}=z+z_B+zz_B$。把上例两数分别看作 $cz$ 和 $cz_B$，交叉项 $czz_B$ 约为 $0.72\ \mathrm{m\ s^{-1}}$。精密质心修正还涉及观测时间、方向和引力效应，详见 [Wright 和 Eastman (2014)](https://doi.org/10.1086/678541) 式 10。
+第二式由第一式平方后解出。低速时只保留一次项就有 $z\simeq\beta$。若质心修正定义为再将波长乘以 $1+z_B$，两次缩放相乘，得到 $z_{\mathrm{corr}}=z+z_B+zz_B$。把上例两数分别看作 $cz$ 和 $cz_B$，交叉项 $czz_B$ 约为 $0.72\ \mathrm{m\ s^{-1}}$。精密质心修正还涉及观测时间、方向和引力效应，详见 [Wright & Eastman (2014)](https://doi.org/10.1086/678541) 的式（10）。
 
 </details>
 
@@ -33,6 +33,6 @@ $\displaystyle 1+z=\sqrt{\frac{1+\beta}{1-\beta}},\qquad \beta=\frac{(1+z)^2-1}{
 
 挑选分布在不同波段的几条孤立线，分别算[视向速度](../parameters/radial_velocity.md)。若结果随波长系统漂移，先查波长标度和定标。如果所有线一齐偏移，再查参考系、速度符号和修正是否重复。每次转换都保留原始波长列。
 
-> **参考：** [Blanco-Cuaresma et al. (2014)](https://doi.org/10.1051/0004-6361/201323153)，基准星光谱库的速度校正 · [NIST 原子光谱数据库](https://www.nist.gov/pml/atomic-spectra-database)
+> **参考：** [Blanco-Cuaresma et al. (2014b)](https://doi.org/10.1051/0004-6361/201323153)，*The Gaia FGK benchmark stars: High resolution spectral library* · [NIST Atomic Spectra Database](https://www.nist.gov/pml/atomic-spectra-database)
 
 [估计连续谱](normalization.md) · [分析方法](README.md) · [首页](../README.md)

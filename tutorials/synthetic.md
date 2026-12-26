@@ -12,7 +12,7 @@
 2. 只看 600 nm 处的线。哪条最深？
 3. 用第 11–19 行单独画 601 nm 附近的图，保持相同的纵轴范围。两段之间没有采样点，分开作图可以避免跨波段的连线。
 
-这两条教学用的模拟 Fe I 线，下能级激发能分别取 1 和 3 eV。A 中两条线一样深。若把可参与吸收的铁原子都加倍，两条线应一起增强。若只改变[激发温度](../physics/populations.md)，哪条线受影响更大？
+这两条模拟 Fe I 线的下能级激发能分别为 1 和 3 eV。A 中两条线一样深。若两个下能级上的铁原子数都增加一倍，两条线应一起增强。若只改变[激发温度](../physics/populations.md)，哪条线受影响更大？
 
 <details>
 <summary>两条线的深浅排序为什么不同？</summary>
@@ -24,6 +24,11 @@
 | A | 3.92% | 3.92% | 基准，激发温度 5000 K |
 | B | 7.69% | 7.69% | 只把铁氢比加倍，约增加 0.30 dex |
 | C | 5.72% | 11.98% | 只把激发温度升到 6000 K |
+
+<p align="center">
+  <img src="../assets/figures/synthetic_fe_lines.png" alt="三条模拟光谱在 600 nm 和 601 nm 附近的对比：600 nm 处 B 最深，601 nm 处 C 最深，排序发生交换" width="760"><br>
+  <sub>数据来源：<a href="iron_demo.csv">iron_demo.csv</a>；本仓库自绘</sub>
+</p>
 
 第一张图里 B 最深，第二张却是 C。两条线一起看，B 的增强幅度一致，C 的高激发能线增强得更多。**B 的铁氢比最高，A 和 C 的铁氢比相同。**
 
@@ -46,7 +51,7 @@ B 的铁氢比是 A 的 2 倍，为什么面积只有约 1.97 倍？[弱线近�
 
 $\displaystyle \tau_0=0.04\ q\exp\left[\frac{E}{k} \left(\frac{1}{5000\ \mathrm{K}}-\frac{1}{T}\right)\right].$
 
-括号里的两项都是温度的倒数。原子在 5000 K 时，指数因子是 1；升温后， $E$ 越大的线，指数的变化越明显。
+当激发温度为 5000 K 时，括号里的两项相消，指数因子等于 1。若只升高激发温度，下能级激发能 $E$ 越高，线心光学深度增加的比例就越大。
 
 取玻尔兹曼常数 $k=8.617333262\times10^{-5}\ \mathrm{eV\ K^{-1}}$，其中 eV 是能量单位电子伏特，K 是温度单位开尔文。令高斯轮廓的标准差 $\sigma=0.005\ \mathrm{nm}$，线心波长为 $\lambda_0$。各窗口只计算本条线，用[辐射转移方程](../physics/transfer.md)中透过气层的背景项得到流量：
 
@@ -64,4 +69,6 @@ $\displaystyle \tau_\lambda=\tau_0\exp\left[-\frac{(\lambda-\lambda_0)^2}{2\sigm
 
 把[太阳观测谱和 Turbospectrum 合成谱](../resources/benchmarks.md)叠在一起，差异可能集中在线心，也可能只出现在一侧的线翼。[残差图](../analysis/fitting.md)可以帮助区分波长偏移、展宽和邻线的影响。
 
-[金属丰度](../parameters/metallicity.md) · [动手练习](README.md) · [首页](../README.md)
+> **模型依据：** [玻尔兹曼分布](../physics/populations.md)与[单层气体的透射项](../physics/transfer.md)，参见 Rutten 的 [*Radiative Transfer in Stellar Atmospheres*](https://robrutten.nl/Radiative_Transfer.html)。本页波长、光学深度和温度均为教学设定。真实太阳铁线的选择见 [Scott et al. (2015)](https://doi.org/10.1051/0004-6361/201424110)。
+
+[下一步：比较三份太阳光谱](observed_synthetic.md) · [铁丰度与金属丰度](../parameters/metallicity.md#怎样读懂铁丰度) · [动手练习](README.md#入门练习) · [首页](../README.md)

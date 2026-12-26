@@ -38,6 +38,6 @@ $$
 
 可以用同一份窄线合成谱做检验：给它加上已知的自转展宽和观测的仪器轮廓，再用原模板求 BF。比较几组已知转速下的结果，看看同一套拟合和平滑步骤能否分辨这些转速。
 
-> **参考：** [Rucinski (1999)](https://doi.org/10.1017/S0252921100048405)，展宽函数的提取
+> **参考：** [Rucinski (1999)](https://doi.org/10.1017/S0252921100048405)，*Determination of Broadening Functions using the Singular Value Decomposition (SVD) Technique*
 
 [互相关峰的曲率](ccf.md) · [视向速度](../parameters/radial_velocity.md) · [分析方法](README.md) · [首页](../README.md)

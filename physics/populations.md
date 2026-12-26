@@ -57,6 +57,6 @@ $\displaystyle n_{\mathrm I,l}=\frac{n_{\mathrm{Fe}}}{1+R} \frac{g_l}{U_{\mathrm
 
 在[两条模拟铁线的练习](../tutorials/synthetic.md)中，电离比例保持不变，可以单独考察激发温度的影响。
 
-> **参考：** Rutten 的 [*Radiative Transfer in Stellar Atmospheres*](https://robrutten.nl/Radiative_Transfer.html)（能级布居与电离平衡） · [Scott et al. (2015)](https://doi.org/10.1051/0004-6361/201424110) 的太阳铁线
+> **参考：** Rutten 的 [*Radiative Transfer in Stellar Atmospheres*](https://robrutten.nl/Radiative_Transfer.html)（能级布居与电离平衡） · [Scott et al. (2015)](https://doi.org/10.1051/0004-6361/201424110)，*The elemental composition of the Sun. II. The iron group elements Sc to Ni*
 
 [谱线展宽](broadening.md) · [表面重力](../parameters/gravity.md) · [谱线物理](README.md) · [首页](../README.md)

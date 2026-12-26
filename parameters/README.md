@@ -1,5 +1,16 @@
 # 恒星参数
 
+## 从测到的现象出发
+
+| 图上发生了什么？ | 可能的解释 | 怎么区分？ |
+| --- | --- | --- |
+| 多条线一起向红端移动 | 恒星与观测者的相对运动 | 算每条线的相对位移，再核对[观测参考系](../analysis/frames.md) |
+| 线变宽了，面积几乎不变 | 仪器展宽、自转或宏观湍流 | 先[匹配分辨率](../basics/resolution.md)，再比较不同线的轮廓 |
+| 两条铁线的吸收面积增幅不同 | 温度、丰度或饱和程度改变 | [比较激发能不同的线](../tutorials/synthetic.md)，再按强弱分组 |
+| Fe I 与 Fe II 给出的铁丰度不一致 | 温度、电子压强或能级布居假设有偏差 | 先用[独立的温度和重力约束](../resources/benchmarks.md)，再检查 [NLTE 修正](../physics/lte.md) |
+
+## 怎样读参数表？
+
 - 大气与组成：[有效温度](temperature.md) · [表面重力](gravity.md) · [金属丰度](metallicity.md) · [元素丰度](elemental_abundances.md)
 - 速度与轮廓：[微观与宏观湍流](turbulence.md) · [视向速度](radial_velocity.md) · [投影自转速度](rotation.md)
 
@@ -16,5 +27,7 @@
 ## 读一个数
 
 若一颗星的 $[\mathrm{Fe/H}]=-1$，它的铁与氢的原子数之比是所采用太阳参考值的十分之一。氧氢比也一样吗？见[金属丰度](metallicity.md)中的算例。
+
+> **参考：** [基准星的温度与重力](../references.md#恒星温度与表面重力) · [太阳丰度、线表与误差来源](../references.md#化学组成与丰度标度)。
 
 [中英术语表](../glossary.md) · [谱线物理](../physics/README.md) · [首页](../README.md)

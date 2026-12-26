@@ -26,6 +26,11 @@ $$
 | 某条线一侧出现窄的负残差 | 漏掉的邻线、地球大气吸收或坏点 |
 | 整个窗口都偏高或偏低 | 连续谱或背景扣除 |
 
+<p align="center">
+  <img src="../assets/figures/residual_patterns.png" alt="四种典型残差形状：速度偏移、线翼与分辨率不匹配、漏掉的窄邻线、连续谱整体偏移。每行左侧为观测与模型，右侧为观测减模型" width="720"><br>
+  <sub>示意图，本仓库自绘</sub>
+</p>
+
 多条线一起拟合时，让它们共用恒星参数和相应元素的丰度。若换一组温度、重力和丰度也能给出几乎相同的轮廓，就遇到了**参数简并**。加入对温度响应不同的谱线，或引入独立的测温结果，再比较残差。
 
 ## 为什么要除以误差再平方？
@@ -53,6 +58,6 @@ $\displaystyle -2\ln\mathcal L=\chi^2+\sum_i\ln(2\pi\sigma_i^2).$
 
 比较模板时还有个区别：[归一化互相关](ccf.md)允许整体调节线深。拟合丰度时，线深本身正是要解释的信号。若让每条线都自由缩放，丰度约束就可能随之消失。
 
-> **参考：** [García Pérez et al. (2016)](https://doi.org/10.3847/0004-6256/151/6/144)，ASPCAP 的合成光谱网格与拟合方法 · [Aitken (1936)](https://doi.org/10.1017/S0370164600014346)，观测误差相关时的最小二乘法
+> **参考：** [García Pérez et al. (2016)](https://doi.org/10.3847/0004-6256/151/6/144)，*ASPCAP: The APOGEE Stellar Parameter and Chemical Abundances Pipeline* · [Aitken (1936)](https://doi.org/10.1017/S0370164600014346)，*IV.—On Least Squares and Linear Combination of Observations*
 
 [从谱线响应看参数简并](responses.md) · [比较两条模拟铁线](../tutorials/synthetic.md) · [误差与验证](uncertainties.md) · [分析方法](README.md) · [首页](../README.md)

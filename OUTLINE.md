@@ -9,17 +9,39 @@
 | 观测文件里的波长和流量能直接用吗？ | [文件格式](basics/files.md) · [分析前的检查](analysis/README.md) |
 | 论文里的符号和缩写是什么意思？ | [中英术语表](glossary.md) · [恒星参数表](parameters/README.md) |
 
-## 二、从阳光到丰度
+## 二、从观测量到恒星参数
+
+先从[五个点](basics/first_steps.md)读出位置、深度和宽度。下面三条路线共用这一步。第一次可以跳过折叠的公式推导，等需要解释测量结果时再回来。
+
+### 测丰度：从阳光到铁原子
 
 太阳光谱里，两条钠线相隔约 0.6 nm。知道其中一条的位置，就能用实验室测得的间距[预测另一条的位置](basics/identification.md)。这对暗线很醒目，线翼却延伸得很远，量面积时很难判断该在哪里停。
 
 [第二个练习](tutorials/README.md)换用一条边界较清楚的铁线。从线深换成面积，能减小仪器展宽的影响。可即使两颗星的铁氢比相同，温度也能改变吸收面积。[两条模拟铁线](tutorials/synthetic.md)展示了怎样利用不同的激发能区分温度和丰度的影响。
 
+先用[激发与电离](physics/populations.md)解释哪些铁原子能吸收，再看[生长曲线](analysis/abundance.md)在哪一段接近正比。报告结果前，要核对[太阳丰度零点](parameters/elemental_abundances.md)和[不确定度](analysis/uncertainties.md)。
+
+### 测速度：从一条线到一段光谱
+
+从两条线各偏红 0.05 nm 的[视向速度算例](parameters/radial_velocity.md)出发，先算速度，再核对[波长标度和参考系](analysis/frames.md)。接着[把模板平移一格](analysis/ccf.md#五个采样点的互相关)，检查相关峰的位置和速度正负号。最后解释为什么[线翼上的像素](analysis/velocity_precision.md)有时比最暗的一点更有用。
+
+### 测自转：先查仪器，再看恒星
+
+用[原分辨率和低分辨率的太阳谱](basics/resolution.md)解释仪器怎样改变线宽，再看[热运动、碰撞和湍流](physics/broadening.md)。如果两颗星的线宽相同，能断定它们自转一样快吗？用[投影速度的两个例子](parameters/rotation.md)回答。进阶时再比较[互相关和展宽函数](analysis/broadening_function.md)。
+
+### 自己提出问题
+
+选定一个可测量的量，提前写下判断标准。[四份太阳光谱的小课题](tutorials/project.md)给出从选样到报告的完整示例。想检验模型时，再做[更换线表](tutorials/line_list_comparison.md)和[合成程序](tutorials/synthesis_codes.md)的实验。
+
 ## 三、完整目录
 
-全书有 **28 个基础查阅主题、3 个练习和 5 个进阶专题**。可以从问题入手，也可以按[英文术语和缩写](glossary.md)查找。
+[光谱基础](basics/README.md) · [谱线物理](physics/README.md) · [恒星参数](parameters/README.md) · [分析方法](analysis/README.md) · [工具与数据](resources/README.md) · [动手练习](tutorials/README.md)
+
+可以从下面的问题入手，也可以按[英文术语和缩写](glossary.md)查找。想动手比较不同来源的光谱，直接看[对照实验](tutorials/README.md#对照实验)。
 
 ### 光谱基础
+
+起步：[看懂纵轴与波长单位](basics/first_steps.md) · [第一次画图](basics/README.md#练习一辨认太阳钠双线)
 
 1. [恒星光谱](basics/spectrum.md) · 彩色光带、暗线和流量曲线怎样对应？
 2. [光谱文件与坐标](basics/files.md) · 拿到的是星表、二维曝光还是一维光谱？
@@ -60,9 +82,13 @@
 2. [基准星与光谱库](resources/benchmarks.md) · 怎样找到同一目标的观测光谱、合成光谱和参考参数？
 3. [原子与分子线表](resources/line_lists.md) · 查到多个候选跃迁怎么办？
 4. [模型大气](resources/atmospheres.md) · 目标星落在网格外怎么办？
-5. [分析软件](resources/README.md#选软件之前) · 复现实验要记录哪些版本、输入文件和设置？
+5. [参考光谱与太阳光谱图集](resources/spectral_atlases.md) · 观测谱、光谱图集和模型网格各适合回答什么问题？
+6. [选择分析软件](resources/software.md) · [安装 iSpec](resources/ispec.md) · 怎样用太阳光谱检查安装？
+7. [合成程序对照](resources/synthesis_codes.md) · 换程序时要核对哪些物理输入？
 
 ### 动手练习
+
+#### 入门练习
 
 | 练习 | 怎么做？ | 怎么核对？ |
 | --- | --- | --- |
@@ -72,12 +98,17 @@
 
 前两项练习共用一份太阳光谱：先认钠双线，再量 Fe I 615.1618 nm 附近的吸收面积。做第三项练习前，可以先用[弱线近似](analysis/abundance.md)预测铁丰度翻倍时等效宽度会怎样变化。
 
+#### 对照实验
+
+1. [三份太阳光谱](tutorials/observed_synthetic.md) → [改变归一化方法](tutorials/normalization.md) → [检查展宽和积分窗口](physics/broadening.md#窗口太窄会漏掉多少吸收)。用文中的图表核对测量值。
+2. [更换线表](tutorials/line_list_comparison.md) → [更换合成程序](tutorials/synthesis_codes.md)。按实验方案自行合成并记录结果。
+
 ## 四、进阶专题
 
 | 手头的问题 | 从哪里读起？ | 推导与应用 |
 | --- | --- | --- |
 | 一整个谱级的背景弯曲，哪里还能找到连续谱？ | [双窗口归一化](analysis/normalization.md) | [α 形状与两次局部拟合](analysis/afs.md) |
-| 一组浅线怎样给出一个速度？ | [视向速度](parameters/radial_velocity.md) | [互相关、最大似然与多谱级合并](analysis/ccf.md) |
+| 一组浅线怎样给出一个速度？ | [视向速度](parameters/radial_velocity.md) | [互相关、最大似然与多谱级合并](analysis/ccf.md) · [用 FFT 加速计算](analysis/ccf.md#怎样用快速傅里叶变换加速互相关计算) |
 | 互相关峰的宽度能直接当作自转速度吗？ | [谱线展宽](physics/broadening.md) | [互相关与展宽函数](analysis/broadening_function.md) |
 | 为什么线翼有时比谷底更有助于测速？ | [分辨本领](basics/resolution.md) | [光子计数与速度精度](analysis/velocity_precision.md) |
 | 温度和丰度都能改变线深，怎样区分？ | [光谱拟合](analysis/fitting.md) | [谱线响应、参数简并与协方差](analysis/responses.md) |

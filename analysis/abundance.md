@@ -29,11 +29,11 @@ Fe I 表示中性铁。已经失去一个电子的 Fe II 离子不会参与这�
 当线心已吸收了大部分背景光，继续增加铁丰度，线心就很难再按原来的比例变深。把一系列丰度和相应的等效宽度画成图，就得到这条线在给定模型下的**生长曲线**（curve of growth）。
 
 <p align="center">
-  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Curve_of_growth.svg/500px-Curve_of_growth.svg.png" alt="双对数坐标上的生长曲线，弱线段较陡，线芯饱和后趋平，阻尼翼增强后再次变陡" width="430"><br>
-  <sub>图源：<a href="https://commons.wikimedia.org/wiki/File:Curve_of_growth.svg">Vallastro，生长曲线</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></sub>
+  <img src="../assets/figures/growth_curve.png" alt="双对数坐标上的生长曲线：初始弱线段斜率约 1，线芯饱和后曲线变平，阻尼翼主导后斜率趋近 1/2" width="700"><br>
+  <sub>示意曲线：归一化 Voigt 轮廓（σ = 1，γ = 0.35），纵横坐标按模型缩放；本仓库自绘</sub>
 </p>
 
-横轴表示吸收粒子数的对数，纵轴表示等效宽度的对数。从左向右看，弱线段的斜率接近 1，线芯饱和后曲线变平，阻尼翼占主导时斜率趋近 0.5。图中没有刻度，不能直接在上面定位太阳铁线。
+横轴表示吸收粒子数的对数，纵轴表示等效宽度的对数。从左向右看，弱线段的斜率接近 1，线芯饱和后曲线变平，阻尼翼占主导时斜率趋近 0.5。图中的标度来自简化的 Voigt 模型，数值是任意的，不能直接用来定位太阳铁线。
 
 为什么曲线又变陡了？能级寿命有限和粒子碰撞使吸收轮廓带上延伸很远的翼。远离线心时，这部分吸收近似按离线心距离的平方反比衰减，称为[洛伦兹远翼](../physics/broadening.md)（Lorentzian wings）。即使线芯已饱和，增加吸收粒子仍能让远翼明显变强。**阻尼参数**（damping parameter）在这里指洛伦兹半高半宽与多普勒宽度之比；多普勒宽度相同时，阻尼参数越大，远翼越早对面积产生明显影响。
 

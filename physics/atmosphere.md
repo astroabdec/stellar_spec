@@ -42,6 +42,6 @@ $\displaystyle \frac{\mathrm dP}{\mathrm dz}=-\rho g,\qquad \frac{\mathrm dP}{\m
 
 </details>
 
-> **参考：** [Rutten, *Radiative Transfer in Stellar Atmospheres*](https://robrutten.nl/Radiative_Transfer.html) · [恒星大气讲义：静力平衡](https://homepages.usm.uni-muenchen.de/puls/stellar_at/stellaratm_imprs19_lecture.pdf)
+> **参考：** [Rutten, *Radiative Transfer in Stellar Atmospheres*](https://robrutten.nl/Radiative_Transfer.html) · [Puls, *Radiative Transfer, Stellar Atmospheres and Winds*](https://homepages.usm.uni-muenchen.de/puls/stellar_at/stellaratm_imprs19_lecture.pdf)
 
 [辐射转移](transfer.md) · [有效温度](../parameters/temperature.md) · [谱线物理](README.md) · [首页](../README.md)

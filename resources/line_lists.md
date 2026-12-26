@@ -14,7 +14,16 @@
 
 ## 如何比较不同数据库中的跃迁数据？
 
-用 [NIST ASD](https://www.nist.gov/pml/atomic-spectra-database) 核对原子能级、波长和跃迁几率的来源及精度等级。用 [VALD](https://www.astro.uu.se/valdwiki/) 按波段和恒星条件提取候选线，包括邻近的原子线和分子线。两边有时引用同一份实验数据。
+| 想查什么？ | 数据来源 | 要留意的区别 |
+| --- | --- | --- |
+| 原子能级、波长和跃迁几率 | [NIST ASD](https://www.nist.gov/pml/atomic-spectra-database) | 区分观测波长与 Ritz 波长，查看跃迁几率的精度等级 |
+| 一段恒星光谱中可能出现的跃迁 | [VALD](https://www.astro.uu.se/valdwiki/) | 记录提取条件和每条线的原始文献 |
+| 理论计算补充了哪些候选线 | [VALD 收录的 Kurucz 数据](https://www.astro.uu.se/valdwiki/VALD3linelists#R._Kurucz_calculations) | 分清实验已知能级与理论预言能级，辨认单线时核对波长精度 |
+| 哪些线适合测丰度 | [Gaia-ESO 线表](https://doi.org/10.1051/0004-6361/201936291) | 分别看振子强度的可靠性与谱线混合程度 |
+| 冷星中的分子吸收 | [ExoMol](https://www.exomol.com/) | 查分子种类、同位素组成、适用温度和配分函数 |
+| 地球大气中的分子吸收 | [HITRAN](https://hitran.org/) | 查参考温度、线强单位和压强展宽参数，勿将线强直接当作原子线的振子强度 |
+
+例如，在 VALD 找到候选铁线，再到 NIST ASD 核对能级。如果两边引用同一份实验数据，数值一致只能算一次测量。
 
 若数值不同，先核对上下能级，确认比较的是同一跃迁、同一物理量。再查原始文献、精度和是否经过恒星光谱校准。用太阳反推的 $\log gf$ 可能混入了所用太阳丰度和模型的偏差，与实验值取平均仍会保留部分系统偏差。
 
@@ -24,6 +33,6 @@
 
 一条线有时会在表中占好几行。原子核与电子的角动量耦合能让能级进一步分裂，形成**超精细结构**；同一元素的不同同位素也可能有略微不同的跃迁波长。若已逐个计算这些分量，就要避免把代表整条线的总强度又算一次。
 
-> **参考：** [Heiter et al. (2021)](https://doi.org/10.1051/0004-6361/201936291)，文中分别评价跃迁数据的可靠性和邻线混合程度。
+> **参考：** [Heiter et al. (2021)](https://doi.org/10.1051/0004-6361/201936291)，*Atomic data for the Gaia-ESO Survey*
 
 [选模型大气](atmospheres.md) · [辨认谱线](../basics/identification.md) · [工具与数据](README.md) · [首页](../README.md)

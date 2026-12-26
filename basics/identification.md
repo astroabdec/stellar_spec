@@ -41,7 +41,12 @@
 
 沿波长画出的流量曲线给出**谱线轮廓**（line profile）。在归一化光谱里，最低点可以粗略标出线心（line centre）。线心附近的一段叫**线芯**（line core），两侧逐渐回到连续谱的部分叫**线翼**（line wings）。强吸收线的线芯不透明度通常更大，较高的气层就能挡住深处的光；在线翼上，我们往往能[看到更深的气层](../physics/transfer.md)。
 
-以甲为例，最低点归一化流量约为 0.108，线深（吸收深度）就是 $1-0.108\approx0.892$。半深处的流量便是 $1-\tfrac12\times0.892=0.554$。找出两翼穿过这条水平线的波长，相减就得到半高全宽（full width at half maximum，FWHM）。
+以甲为例，最低点归一化流量约为 0.108，线深（吸收深度）就是 $1-0.108\approx0.892$。半深处的流量便是 $1-\tfrac12\times0.892=0.554$。找出两翼穿过这条水平线的波长，相减就得到半高全宽（full width at half maximum，FWHM）。对这份太阳谱，在相邻采样点之间线性插值，得到 FWHM 约为 0.060 nm。
+
+<p align="center">
+  <img src="../assets/figures/line_profile.png" alt="太阳 Na I D2 吸收线轮廓：标出连续谱、线芯、两侧线翼，以及在半高流量 0.554 处量得的 FWHM" width="760"><br>
+  <sub>数据来源：<a href="../references.md#太阳练习的数据来源">Gaia FGK 基准星光谱库</a>；本仓库自绘</sub>
+</p>
 
 若一侧线翼出现肩部，可能有邻线混入。这样的**混合线**（blend）会改变最低点的位置，也会影响半高全宽。先对照[线表](../resources/line_lists.md)，再决定能否把整个凹口归给一种元素。
 
@@ -50,5 +55,7 @@
 两条钠线很醒目，线心却已经很暗。继续增加钠原子，线心能再暗下去的余地有限，线翼仍可能变宽。这样的强线用来练习认线很方便，初次量面积时，边界却不容易选。
 
 [练习二](../tutorials/README.md)选用同一份太阳光谱中波长约为 615.162 nm 的中性铁线。这条线的两翼较容易辨认。对比[同一次观测的两种分辨率](resolution.md)，可以看到仪器展宽对线深和线宽的影响。
+
+> **参考：** 实验室波长取自 [NIST 的 Na I 数据表](https://physics.nist.gov/PhysRefData/Handbook/Tables/sodiumtable3.htm)，观测最低点来自[基准星光谱库的太阳样本](../references.md#太阳练习的数据来源)。两者之差还包含采样和线形的影响。
 
 [测量等效宽度](../tutorials/README.md) · [连续谱](continuum.md) · [光谱基础](README.md) · [首页](../README.md)

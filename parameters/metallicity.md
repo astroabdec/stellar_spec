@@ -22,7 +22,7 @@
 
 ## 模型里的金属丰度怎么读？
 
-以 [Bressan et al. (2012)](https://doi.org/10.1111/j.1365-2966.2012.21948.x) 的 PARSEC 恒星演化模型为例。表 4 列出初始质量分数 $Z$ 和 $Y$，脚注 a 说明怎样由金属与氢的质量比估算该表的 $[\mathrm{M/H}]$：
+以 [Bressan et al. (2012)](https://doi.org/10.1111/j.1365-2966.2012.21948.x) 的 PARSEC 恒星演化模型为例。该文表 4 列出初始质量分数 $Z$ 和 $Y$，脚注 a 说明怎样由金属与氢的质量比估算该表的 $[\mathrm{M/H}]$：
 
 $$
 [\mathrm{M/H}] = \log_{10}\left(\frac{(ZX^{-1})_\star}{(ZX^{-1})_\odot}\right).
@@ -70,6 +70,6 @@ $$
 
 只看线深，分辨率较低的光谱可能让甲星的铁线显得更浅。把两份光谱调到[相同分辨率](../basics/resolution.md)后，还得考虑[温度对激发和电离的影响](../physics/populations.md)，才能比较铁丰度。
 
-> **参考：** [Asplund et al. (2009)](https://doi.org/10.1146/annurev.astro.46.060407.145222)，*The Chemical Composition of the Sun*，可了解太阳参考丰度的测定方法；[Jofré、Heiter 和 Soubiran (2019)](https://doi.org/10.1146/annurev-astro-091918-104509)，*Accuracy and Precision of Industrial Stellar Abundances*，则比较了不同分析方法带来的系统差异。
+> **参考：** [Asplund et al. (2009)](https://doi.org/10.1146/annurev.astro.46.060407.145222) 介绍了太阳参考丰度的测定方法。[Jofré et al. (2019)](https://doi.org/10.1146/annurev-astro-091918-104509) 比较了不同分析方法带来的系统差异。
 
 [元素丰度与丰度标度](elemental_abundances.md) · [恒星参数](README.md) · [首页](../README.md)
