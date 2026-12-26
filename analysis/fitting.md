@@ -42,11 +42,19 @@ $$
 
 用 $\theta$ 代表一组待求参数，例如温度和铁丰度。设有 $N$ 个数据点，各点围绕模型值独立地按高斯分布起伏。给定参数时，可以求出这组观测值的联合概率密度。固定观测值，把这个密度看成参数的函数，就得到**似然**（likelihood）。各点的密度相乘，得到
 
-$$\mathcal L(\theta)=\prod_{i=1}^N \frac{1}{\sqrt{2\pi}\sigma_i} \exp\left[-\frac{(f_i-m_i(\theta))^2}{2\sigma_i^2}\right].$$
+<div align="center">
+
+$\displaystyle \mathcal L(\theta)=\prod_{i=1}^N \frac{1}{\sqrt{2\pi}\sigma_i} \exp\left[-\frac{(f_i-m_i(\theta))^2}{2\sigma_i^2}\right].$
+
+</div>
 
 取自然对数把乘积变成和，再乘以 $-2$，把残差平方项合并为 $\chi^2$：
 
-$$-2\ln\mathcal L=\chi^2+\sum_i\ln(2\pi\sigma_i^2).$$
+<div align="center">
+
+$\displaystyle -2\ln\mathcal L=\chi^2+\sum_i\ln(2\pi\sigma_i^2).$
+
+</div>
 
 若用同一批点、各点误差已知且不随参数变化，第二项固定，最大化似然就等价于最小化卡方。若连噪声大小也一起拟合，丢掉第二项会让模型靠放大误差降低卡方。
 
@@ -54,7 +62,11 @@ $$-2\ln\mathcal L=\chi^2+\sum_i\ln(2\pi\sigma_i^2).$$
 
 用最小卡方除以自由度，得到**约化卡方**（reduced chi-square）。在上述条件下，最小卡方的方差是 $2\nu$，因此
 
-$$\chi_\nu^2=\frac{\chi_{\min}^2}{\nu},\qquad \mathrm E[\chi_\nu^2]=1,\qquad \mathrm{SD}(\chi_\nu^2)=\sqrt{\frac{2}{\nu}}.$$
+<div align="center">
+
+$\displaystyle \chi_\nu^2=\frac{\chi_{\min}^2}{\nu},\qquad \mathrm E[\chi_\nu^2]=1,\qquad \mathrm{SD}(\chi_\nu^2)=\sqrt{\frac{2}{\nu}}.$
+
+</div>
 
 这里 $\mathrm E$ 表示期望， $\mathrm{SD}$ 表示标准差。例如 61 点拟合 3 个独立参数，最小卡方 69.6，约化卡方为 1.20，预期起伏约 0.19。若 61 点经过平滑、参数贴着网格边界或模型强烈非线性，这套简单计数就需要重新评估。
 
