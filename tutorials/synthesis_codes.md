@@ -49,10 +49,14 @@
 
 ## 实验记录
 
+<div align="center">
+
 | 程序及版本 | 模型、线表版本及未统一的设置 | 固定丰度时的等值宽度（mÅ） | 拟合所得铁丰度 $A(\mathrm{Fe})$ |
 | --- | --- | ---: | ---: |
 | MOOG | 待记录 | 待测 | 待拟合 |
 | Turbospectrum | 待记录 | 待测 | 待拟合 |
+
+</div>
 
 > **参考：** 程序间的文献比较见 [Blanco-Cuaresma (2019)](https://doi.org/10.1093/mnras/stz549)。
 > 菜单和输入参数见 [iSpec 合成说明](https://www.blancocuaresma.com/s/iSpec/manual/usage/synthesis)。

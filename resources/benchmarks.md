@@ -11,10 +11,14 @@
 在 [Gaia FGK Benchmark Stars](https://www.blancocuaresma.com/s/benchmarkstars) 页面找 `Sun`。
 下面两份光谱都已归一化，波长单位为 nm，分辨本领均为 42 000：
 
+<div align="center">
+
 | 文件 | 下载 | 615.162 nm 处的归一化流量 |
 | --- | --- | ---: |
 | `Sun_HARPS_1_R42KNorm.txt.gz` | [HARPS 观测谱](https://www.blancocuaresma.com/s/repository/gaia_benchmark_stars_library/2025/all/Sun_HARPS_1_R42KNorm.txt.gz) | 0.772 |
 | `Sun_synthetic_turbospectrum_R42KNorm.txt.gz` | [Turbospectrum 合成光谱](https://www.blancocuaresma.com/s/repository/gaia_benchmark_stars_library/2025/all/Sun_synthetic_turbospectrum_R42KNorm.txt.gz) | 0.755 |
+
+</div>
 
 解压后检查文件名里的 `R42K`，再把两份光谱的 `flux` 对 `waveobs` 画在同一张图上。
 若下载到 `RmaxNorm`，要先[匹配分辨率](../basics/resolution.md)。

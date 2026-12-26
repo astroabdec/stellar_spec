@@ -2,12 +2,16 @@
 
 ## 从哪里开始？
 
+<div align="center">
+
 | 手头的问题 | 相关词条和练习 |
 | --- | --- |
 | 怎样从一份太阳光谱画出两条钠线？ | [用五个点读懂坐标](basics/first_steps.md) · [下载数据并画图](basics/README.md#练习一辨认太阳钠双线) · [读懂纵轴](basics/spectrum.md) |
 | 一条吸收线有多强？ | [用五个点算面积](tutorials/README.md#先用五个点算面积) · [比较两种分辨率](basics/resolution.md) |
 | 观测文件里的波长和流量能直接用吗？ | [文件格式](basics/files.md) · [分析前的检查](analysis/README.md) |
 | 论文里的符号和缩写是什么意思？ | [中英术语表](glossary.md) · [恒星参数表](parameters/README.md) |
+
+</div>
 
 ## 从观测量到恒星参数
 
@@ -124,6 +128,8 @@
 
 ## 进阶专题
 
+<div align="center">
+
 | 手头的问题 | 从哪里读起？ | 推导与应用 |
 | --- | --- | --- |
 | 一整个谱级的背景弯曲，哪里还能找到连续谱？ | [双窗口归一化](analysis/normalization.md) | [α 形状与两次局部拟合](analysis/afs.md) |
@@ -131,6 +137,8 @@
 | 互相关峰的宽度能直接当作自转速度吗？ | [谱线展宽](physics/broadening.md) | [互相关与展宽函数](analysis/broadening_function.md) |
 | 为什么线翼有时比谷底更有助于测速？ | [分辨本领](basics/resolution.md) | [光子计数与速度精度](analysis/velocity_precision.md) |
 | 温度和丰度都能改变线深，怎样区分？ | [光谱拟合](analysis/fitting.md) | [谱线响应、参数简并与协方差](analysis/responses.md) |
+
+</div>
 
 想从物理上推一遍线强，可以依次展开[静力平衡](physics/atmosphere.md)、[辐射转移的形式解](physics/transfer.md)、[萨哈与玻尔兹曼分布](physics/populations.md)和[生长曲线](analysis/abundance.md)。
 若文献用了丰度修正，再看[能级布居偏离热平衡的影响](physics/lte.md)。

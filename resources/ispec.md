@@ -81,11 +81,15 @@ bash iSpec.command
 要用某个辐射转移程序计算光谱，还要单独检查它能否运行。
 例如，在上述 Linux 环境中，回到 `iSpec` 目录，保持虚拟环境激活，按需选择一条编译命令：
 
+<div align="center">
+
 | 程序 | 编译命令 |
 | --- | --- |
 | SPECTRUM | `make spectrum` |
 | Turbospectrum | `make turbospectrum` |
 | MOOG | `make moog` |
+
+</div>
 
 编译后先选一个小波段，配好[模型大气](atmospheres.md)和[线表](line_lists.md)，试着合成一条铁线。
 记下程序版本和输入文件，方便复算。

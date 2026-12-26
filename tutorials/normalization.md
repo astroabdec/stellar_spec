@@ -3,11 +3,15 @@
 这次只用 HARPS 的同一次太阳观测，固定分辨本领 42 000 和积分窗口 615.132–615.192 nm。
 把光谱库提供的归一化结果与两种自行拟合的结果放在一起：
 
+<div align="center">
+
 | 连续谱怎样确定？ | 最低归一化流量 | 等值宽度（mÅ） |
 | --- | ---: | ---: |
 | 直接读光谱库的 `R42KNorm` | 0.772 | 48.1 |
 | 在铁线两侧各选一个窗口，用直线连接两个窗口的平均流量 | 0.769 | 50.2 |
 | 在 610–620 nm 内用 AFS 选点，做两次局部回归 | 0.768 | 50.8 |
+
+</div>
 
 > **数据来源：** [归一化前的太阳光谱](https://www.blancocuaresma.com/s/repository/gaia_benchmark_stars_library/2025/all/Sun_HARPS_1_R42K.txt.gz)和[光谱库归一化版本](https://www.blancocuaresma.com/s/repository/gaia_benchmark_stars_library/2025/all/Sun_HARPS_1_R42KNorm.txt.gz)。
 > 窗口和逐步计算见[双窗口法](../analysis/normalization.md)与 [pyAFS 1.0 的算例](../analysis/afs.md)。

@@ -4,11 +4,15 @@
 等你能在图上指出线心、线翼和连续谱，再决定是否需要下载线表和模型。
 想自己选样，先看[四份太阳光谱怎样组成一项对照实验](../tutorials/project.md)。
 
+<div align="center">
+
 | 你手里有什么？ | 从这里开始 |
 | --- | --- |
 | 一个目标或一条谱线 | [找参考光谱](spectral_atlases.md) → [下载基准星数据](benchmarks.md) → [叠加三份太阳光谱](../tutorials/observed_synthetic.md) |
 | 一份观测谱 | [选归一化方法](../analysis/normalization.md#如何选择归一化方法) → [选分析软件](software.md) → [安装 iSpec](ispec.md) |
 | 一组恒星参数 | [选模型大气](atmospheres.md) → [查线表](line_lists.md) → [选合成程序](synthesis_codes.md) |
+
+</div>
 
 ## 从哪里找光谱？
 
@@ -24,11 +28,15 @@
 
 ## 从观测光谱到合成光谱
 
+<div align="center">
+
 | 需要什么？ | 它提供什么？ | 入口 |
 | --- | --- | --- |
 | 恒星大气模型 Model atmospheres | 不同深度的温度、压强等物理量 | [MARCS](https://marcs.astro.uu.se/) |
 | 线表 Line lists | 跃迁波长、激发能、振子强度等 | [VALD](https://www.astro.uu.se/valdwiki/)、[NIST ASD](https://www.nist.gov/pml/atomic-spectra-database) |
 | 分析软件 Software | 处理观测数据、计算合成光谱或拟合参数 | [iSpec](ispec.md)、[PySME](https://pysme-astro.readthedocs.io/en/latest/)、[Korg](https://ajwheeler.github.io/Korg.jl/stable/) |
+
+</div>
 
 ## 一个谱级内的连续谱为什么两端低、中间高？
 

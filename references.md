@@ -71,7 +71,8 @@
 - Cretignier et al. (2020). [*RASSINE: Interactive tool for normalising stellar spectra. I. Description and performance of the code*](https://doi.org/10.1051/0004-6361/202037722). A&A, 640, A42. [作者公开稿](https://arxiv.org/abs/2006.13098)的第 2 节介绍平滑、局部极大值和连续谱点的筛选。
 - Barklem et al. (2000). [*Self-broadening in Balmer line wing formation in stellar atmospheres*](https://articles.adsabs.harvard.edu/pdf/2000A%26A...363.1091B). A&A, 363, 1091–1105. [氢线翼的碰撞致宽](physics/broadening.md)。
 
-- Xu et al. (2019). [*Modeling the Echelle Spectra Continuum with Alpha Shapes and Local Regression Fitting*](https://doi.org/10.3847/1538-3881/ab1b47). AJ, 157, 243. 算法 1 和图 2 展示了[两次局部拟合](analysis/afs.md)的选点过程。
+- Xu et al. (2019). [*Modeling the Echelle Spectra Continuum with Alpha Shapes and Local Regression Fitting*](https://doi.org/10.3847/1538-3881/ab1b47). AJ, 157, 243.
+  [AFS 连续谱拟合算法](analysis/afs.md)（原文算法 1）分两次做局部拟合，图 2 展示了选点过程。
 - Wright & Eastman (2014). [*Barycentric Corrections at 1 cm s⁻¹ for Precise Doppler Velocities*](https://doi.org/10.1086/678541). PASP, 126, 838–852. [质心速度修正](analysis/frames.md)中的交叉项。
 - Zucker (2003). [*Cross-correlation and maximum-likelihood analysis: a new approach to combining cross-correlation functions*](https://doi.org/10.1046/j.1365-8711.2003.06633.x). MNRAS, 342, 1291–1298. [互相关与极大似然估计](analysis/ccf.md)的联系及多谱级合并。
 - Rucinski (1999). [*Determination of Broadening Functions using the Singular Value Decomposition (SVD) Technique*](https://doi.org/10.1017/S0252921100048405). IAU Colloquium 170, 82–90. 从观测谱和模板中提取[展宽函数](analysis/broadening_function.md)。

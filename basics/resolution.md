@@ -3,10 +3,14 @@
 同一台仪器、同一次太阳观测，怎么会有两种线深？
 从基准星光谱库下载下面两个版本，在 615.132–615.192 nm 画出同一条铁线。
 
+<div align="center">
+
 | HARPS 太阳光谱 | 最低采样点的归一化流量 | 等值宽度 |
 | --- | ---: | ---: |
 | [原分辨率 RmaxNorm](https://www.blancocuaresma.com/s/repository/gaia_benchmark_stars_library/2025/all/Sun_HARPS_1_RmaxNorm.txt.gz) | 0.691 | 48.0 mÅ |
 | [降至 R42KNorm](https://www.blancocuaresma.com/s/repository/gaia_benchmark_stars_library/2025/all/Sun_HARPS_1_R42KNorm.txt.gz) | 0.772 | 48.1 mÅ |
+
+</div>
 
 两份文件都按[同一窗口、同一算法](../tutorials/README.md#换成太阳光谱)积分。
 第二条线变浅了，面积却几乎没变。

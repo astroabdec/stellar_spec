@@ -120,6 +120,8 @@ $\Delta$ 常表示两个值之差， $\delta$ 常表示小改变量，帽号如 
 $\propto$ 表示成正比， $\simeq$ 表示近似相等。
 上下文会决定同一个字母的含义，例如 $g$ 在恒星参数里是重力加速度，在原子能级表里是统计权重。
 
+<div align="center">
+
 | 符号 | 可能含义 |
 | --- | --- |
 | $\epsilon$ | 铁氢数比（[激发温度诊断](parameters/temperature.md)）、临边昏暗系数（[自转](parameters/rotation.md)）、连续谱相对偏差（[误差](analysis/uncertainties.md)）或噪声 |
@@ -129,7 +131,11 @@ $\propto$ 表示成正比， $\simeq$ 表示近似相等。
 | $C$ | 归一化互相关（[CCF](analysis/ccf.md)）或协方差（[误差](analysis/uncertainties.md)） |
 | $h$ | 普朗克常数（[激发与电离](physics/populations.md)）或对数波长步长（[CCF](analysis/ccf.md)） |
 
+</div>
+
 下面列出常用谱线宽度； $\sigma$ 是高斯轮廓在相应横轴（速度或波长）上的标准差。
+
+<div align="center">
 
 | 名称 | 常见符号 | 换算 |
 | --- | --- | --- |
@@ -137,6 +143,8 @@ $\propto$ 表示成正比， $\simeq$ 表示近似相等。
 | 半峰全宽 | FWHM | $2\sqrt{2\ln2}\ \sigma\approx2.355\sigma$ |
 | $e^{-1}$ 时的半宽 | $b$（速度）或 $\Delta\lambda_D$（波长） | $\sqrt2\ \sigma$ |
 | 洛伦兹轮廓的半高半宽 | $\gamma$ | 不属于高斯换算；见[谱线展宽](physics/broadening.md) |
+
+</div>
 
 同一条轮廓用速度或波长作横轴时，数值会随之改变；表里的每一行都要在同一横轴下使用。
 
@@ -147,6 +155,8 @@ $\propto$ 表示成正比， $\simeq$ 表示近似相等。
 点击表中的缩写可查看官方介绍或数据说明，也可按[观测波段](basics/README.md#选哪个波段)查找数据入口。
 
 ### 望远镜与观测阵列
+
+<div align="center">
 
 | 标记 | 怎样读？ |
 | --- | --- |
@@ -159,6 +169,8 @@ $\propto$ 表示成正比， $\simeq$ 表示近似相等。
 | [ALMA](https://www.almaobservatory.org/en/home/) | 阿塔卡马大型毫米波/亚毫米波阵列，由多台天线联合观测 |
 | [VLA](https://aui.edu/vla/) | 甚大阵列，由多台射电天线联合观测 |
 | [EVN](https://www.evlbi.org/) | 欧洲甚长基线干涉测量网 |
+
+</div>
 
 ### 仪器与观测模式
 
@@ -176,6 +188,8 @@ $\propto$ 表示成正比， $\simeq$ 表示近似相等。
 
 ### 巡天项目
 
+<div align="center">
+
 | 标记 | 怎样读？ |
 | --- | --- |
 | [LAMOST](https://www.lamost.org/dr10/) | 用郭守敬望远镜开展的光谱巡天 |
@@ -184,14 +198,22 @@ $\propto$ 表示成正比， $\simeq$ 表示近似相等。
 | [SDSS](https://www.sdss.org/) | 斯隆数字巡天 |
 | [APOGEE](https://www.sdss4.org/surveys/apogee-2/) | 在近红外 H 波段观测恒星的光谱巡天 |
 
+</div>
+
 ### 天文机构
+
+<div align="center">
 
 | 标记 | 怎样读？ |
 | --- | --- |
 | [ESO](https://www.eso.org/) | 欧洲南方天文台 |
 | [NRAO](https://aui.edu/nrao/) | 美国国家射电天文台 |
 
+</div>
+
 ### 观测档案与光谱数据库
+
+<div align="center">
 
 | 标记 | 怎样读？ |
 | --- | --- |
@@ -199,14 +221,20 @@ $\propto$ 表示成正比， $\simeq$ 表示近似相等。
 | [NIST ASD](https://www.nist.gov/pml/atomic-spectra-database) | 美国国家标准与技术研究院的原子光谱数据库 |
 | [VALD](https://www.astro.uu.se/valdwiki/) | 维也纳原子线数据库 |
 
+</div>
+
 选择跃迁数据时，先看[怎样读线表](resources/line_lists.md)。
 
 ### 数据产品中的标记
+
+<div align="center">
 
 | 标记 | 怎样读？ |
 | --- | --- |
 | DR | 数据发布版本，例如 [SDSS DR17](https://www.sdss4.org/dr17/) 表示斯隆数字巡天第 17 次数据发布 |
 | [ASPCAP](https://www.sdss4.org/dr17/irspec/aspcap/) | 从 APOGEE 光谱推算恒星参数和元素丰度的分析管线 |
 | FGK | F、G、K 三类恒星光谱型，典型有效温度依次降低，太阳属于 G 型 |
+
+</div>
 
 总目：[全部词条与学习路线](OUTLINE.md) · [首页](README.md)

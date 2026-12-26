@@ -23,12 +23,16 @@
 打开[练习用太阳光谱的 FITS 版](https://www.blancocuaresma.com/s/repository/gaia_benchmark_stars_library/2025/all/Sun_HARPS_1_R42KNorm.fits.gz)，主数组里只有一排流量。
 横轴藏在文件头里。
 
+<div align="center">
+
 | 关键词 | 本例的值 | 读法 |
 | --- | --- | --- |
 | `CTYPE1`、`CUNIT1` | `AWAV`、`NM` | 空气波长，单位 nm |
 | `CRPIX1`、`CRVAL1` | 1、480 | 第 1 个采样点对应 480 nm |
 | `CDELT1` | 约 0.001 | 每前进一个采样点，波长增加约 0.001 nm |
 | `NAXIS1` | 200000 | 一共有 20 万个采样点 |
+
+</div>
 
 原文件把单位写成了 `NM`。
 若读取器不识别这个写法，先用文本版核对单位，再在文件头副本中改为 `nm`，保留原文件。
