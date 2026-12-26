@@ -19,11 +19,11 @@
 
 | 问题 | 读什么、做什么 | 做完能交出什么？ |
 | --- | --- | --- |
-| 1. 两条暗线是钠吗？ | [画太阳光谱](basics/README.md#练习一辨认太阳钠双线)，用实验室波长[预言第二条线的位置](basics/identification.md) | 一张标出波长、流量和预测位置的图 |
-| 2. 为什么这里少了光？ | [看一层气体怎样吸收和发光](physics/transfer.md)，再看[哪些原子参与吸收](physics/populations.md) | 一幅光路图，说明同一种气体何时显亮、何时显暗 |
-| 3. 吸收有多强？ | [量一条太阳铁线](tutorials/README.md#练习二量一条吸收线)，再[改变分辨率和积分窗口](physics/broadening.md#窗口太窄会漏掉多少吸收) | 带单位、窗口和连续谱取法的测量记录 |
-| 4. 更深就意味着铁更多吗？ | [比较两条模拟铁线](tutorials/synthetic.md)，用[激发温度与能级布居](physics/populations.md)解释排序 | 一项判断和一条能区分两种解释的证据 |
-| 5. 换一份数据还成立吗？ | [对照三份光谱](tutorials/observed_synthetic.md)，再[自己设计一次测量](tutorials/project.md) | 一张残差图和一份可复算的小报告 |
+| 两条暗线是钠吗？ | [画太阳光谱](basics/README.md#练习一辨认太阳钠双线)，用实验室波长[预言第二条线的位置](basics/identification.md) | 一张标出波长、流量和预测位置的图 |
+| 为什么这里少了光？ | [看一层气体怎样吸收和发光](physics/transfer.md)，再看[哪些原子参与吸收](physics/populations.md) | 一幅光路图，说明同一种气体何时显亮、何时显暗 |
+| 吸收有多强？ | [量一条太阳铁线](tutorials/README.md#练习二量一条吸收线)，再[改变分辨率和积分窗口](physics/broadening.md#窗口太窄会漏掉多少吸收) | 带单位、窗口和连续谱取法的测量记录 |
+| 更深就意味着铁更多吗？ | [比较两条模拟铁线](tutorials/synthetic.md)，用[激发温度与能级布居](physics/populations.md)解释排序 | 一项判断和一条能区分两种解释的证据 |
+| 换一份数据还成立吗？ | [对照三份光谱](tutorials/observed_synthetic.md)，再[自己设计一次测量](tutorials/project.md) | 一张残差图和一份可复算的小报告 |
 
 - **想测恒星运动？** 从第一步转到[用波长位移测速度](OUTLINE.md#测速度从一条线到一段光谱)。
 - **想判断线宽来自仪器还是自转？** 从[分辨本领](basics/resolution.md)进入[测自转](OUTLINE.md#测自转先查仪器再看恒星)。
