@@ -76,7 +76,7 @@ $$
 
 ## 用 pyAFS 的 classic 模式走一遍
 
-从 [Gaia FGK 基准星光谱库](../references.md#太阳练习的数据来源)的 `Sun_HARPS_1_R42K.txt.gz` 中取出 585–593 nm 和 610–620 nm 两段太阳光谱，用 [pyAFS](https://github.com/fengshun124/pyAFS) 1.0 的 `classic` 模式分别拟合，看看连续谱的选法怎样影响[谱线轮廓](../basics/identification.md)。
+从 [Gaia FGK 基准星光谱库](../references.md#太阳练习的数据来源)的 `Sun_HARPS_1_R42K.txt.gz` 中取出 585–593 nm 和 610–620 nm 两段太阳光谱，用 [pyAFS](https://fengshun124.github.io/pyAFS/zh-cn/) 1.0 的 `classic` 模式分别拟合，看看连续谱的选法怎样影响[谱线轮廓](../basics/identification.md)。
 
 光谱库已把各谱级拼接起来，文件里没有保留原始谱级的边界。如果手里有尚未拼接的阶梯光栅光谱，可以逐个谱级拟合，再检查相邻谱级重叠处的归一化流量是否一致。
 
@@ -133,10 +133,10 @@ pyAFS 1.0.0（提交 `1df1f9a`）的 `classic` 模式默认取谱段波长跨度
 </details>
 
 > [!NOTE]
-> pyAFS 默认使用 `classic` 模式。实验性的 [`enhanced` 模式](https://github.com/fengshun124/pyAFS/tree/main/docs/en/afs)会改变选点、平滑和边界处理。比较两种模式时，固定输入的波长网格和掩膜，再看线翼和等效宽度怎样变化。
+> pyAFS 默认使用[经典模式（`classic`）](https://fengshun124.github.io/pyAFS/zh-cn/afs/classic.html)。实验性的[增强模式（`enhanced`）](https://fengshun124.github.io/pyAFS/zh-cn/afs/enhanced.html)会根据噪声调整选点阈值，并采用不同的平滑方法。比较两种模式时，固定输入的波长网格和掩膜，再看线翼和等效宽度怎样变化。
 
 ## 在哪里看实现？
 
-对照论文图 2 和[原论文配套的 R 实现](https://github.com/xinxuyale/AFS)，可以逐步查看哪些点入选。pyAFS 的[用户指南](https://github.com/fengshun124/pyAFS/blob/main/docs/en/user-guide.md)介绍了怎样读取拟合结果。[分窗选点](https://github.com/fengshun124/pyAFS/blob/1df1f9ab8e03330744171552af18d82e63bfe13c/pyafs/fitting.py#L171-L189)时，比较 `fit.vertex_mask` 和 `fit.continuum_mask`，就能看出哪些点划分了窗口，哪些点参与了第二次拟合。
+对照论文图 2 和[原论文配套的 R 实现](https://github.com/xinxuyale/AFS)，可以逐步查看哪些点入选。pyAFS 的[用户指南](https://fengshun124.github.io/pyAFS/zh-cn/user-guide.html)介绍了怎样读取拟合结果。[分窗选点](https://fengshun124.github.io/pyAFS/zh-cn/afs/classic.html#id3)时，比较 `fit.vertex_mask` 和 `fit.continuum_mask`，就能看出哪些点划分了窗口，哪些点参与了第二次拟合。
 
 栏目：[分析方法](README.md) · [首页](../README.md)

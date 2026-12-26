@@ -16,7 +16,7 @@
 
 ## 谱线物理与辐射转移
 
-- David F. Gray. [*The Observation and Analysis of Stellar Photospheres*](https://www.cambridge.org/highereducation/books/the-observation-and-analysis-of-stellar-photospheres/67B340445C56F4421BCBA0AFFAAFDEE0). 谱线轮廓、展宽与生长曲线。
+- David F. Gray. [*The Observation and Analysis of Stellar Photospheres*](https://doi.org/10.1017/9781009082136). 谱线轮廓、展宽与生长曲线。
 - Robert J. Rutten. [*Radiative Transfer in Stellar Atmospheres*](https://robrutten.nl/Radiative_Transfer.html). 源函数、辐射场与能级布居。
 - Paletou (2018). [*On Milne–Barbier–Unsöld relationships*](https://doi.org/10.1515/astro-2018-0018). Open Astronomy, 27, 76–79. [出射强度与光学深度](physics/transfer.md)的关系。
 - Hansen et al. (2013). [*LTE or non-LTE, that is the question. The NLTE chemical evolution of strontium in extremely metal-poor stars*](https://doi.org/10.1051/0004-6361/201220584). A&A, 551, A57.
@@ -61,7 +61,7 @@
 先区分[单个谱级与已拼接的光谱](analysis/normalization.md#如何选择归一化方法)。比较 AFS 和 RASSINE 时，先查论文中输入光谱的处理阶段。比较速度时，先确认两篇论文采用相同的参考系和速度零点。
 
 - Cretignier et al. (2020). [*RASSINE: Interactive tool for normalising stellar spectra. I. Description and performance of the code*](https://doi.org/10.1051/0004-6361/202037722). A&A, 640, A42. [作者公开稿](https://arxiv.org/abs/2006.13098)的第 2 节介绍平滑、局部极大值和连续谱点的筛选。
-- Barklem et al. (2000). [*Self-broadening in Balmer line wing formation in stellar atmospheres*](https://arxiv.org/abs/astro-ph/0010022). A&A, 363, 1091–1105. [氢线翼的碰撞展宽](physics/broadening.md)。
+- Barklem et al. (2000). [*Self-broadening in Balmer line wing formation in stellar atmospheres*](https://articles.adsabs.harvard.edu/pdf/2000A%26A...363.1091B). A&A, 363, 1091–1105. [氢线翼的碰撞展宽](physics/broadening.md)。
 
 - Xu et al. (2019). [*Modeling the Echelle Spectra Continuum with Alpha Shapes and Local Regression Fitting*](https://doi.org/10.3847/1538-3881/ab1b47). AJ, 157, 243. 算法 1 和图 2 展示了[两次局部拟合](analysis/afs.md)的选点过程。
 - Wright & Eastman (2014). [*Barycentric Corrections at 1 cm s⁻¹ for Precise Doppler Velocities*](https://doi.org/10.1086/678541). PASP, 126, 838–852. [质心速度修正](analysis/frames.md)中的交叉项。
@@ -71,6 +71,9 @@
 - Zechmeister et al. (2018). [*Spectrum radial velocity analyser (SERVAL). High-precision radial velocities and two alternative spectral indicators*](https://doi.org/10.1051/0004-6361/201731483). A&A, 609, A12.
 
 ## 模型大气、光谱合成与拟合
+
+- Mészáros et al. (2024). [*The updated BOSZ synthetic stellar spectral library*](https://doi.org/10.1051/0004-6361/202449306). A&A, 688, A197. [模型光谱与参考图集](resources/spectral_atlases.md)。
+- Tsantaki et al. (2020). [*FASMA 2.0: A Python package for stellar parameters and chemical abundances*](https://doi.org/10.21105/joss.02048). JOSS, 5, 2048.
 
 - Blanco-Cuaresma et al. (2014a). [*Determining stellar atmospheric parameters and chemical abundances of FGK stars with iSpec*](https://doi.org/10.1051/0004-6361/201423945). A&A, 569, A111. [作者公开稿](https://arxiv.org/abs/1407.2608)介绍 iSpec 的分析方法。安装步骤见 [iSpec 安装与入门](resources/ispec.md)。
 - Blanco-Cuaresma (2019). [*Modern stellar spectroscopy caveats*](https://doi.org/10.1093/mnras/stz549). MNRAS, 486, 2075–2101. [作者公开稿](https://arxiv.org/abs/1902.09558)比较合成程序、拟合方法和谱线选择的影响，可配合[更换合成程序的实验方案](tutorials/synthesis_codes.md)阅读。

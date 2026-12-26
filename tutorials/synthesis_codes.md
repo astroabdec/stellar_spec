@@ -26,6 +26,6 @@
 | MOOG | 待记录 | 待测 | 待拟合 |
 | Turbospectrum | 待记录 | 待测 | 待拟合 |
 
-> **参考：** 程序间的文献比较见 [Blanco-Cuaresma (2019)](https://doi.org/10.1093/mnras/stz549)。合成菜单于 2026 年 12 月 26 日对照 [iSpec 合成说明](https://www.blancocuaresma.com/s/iSpec/manual/usage/synthesis)核对。上表供本实验填写，文献中的结果取决于原作者的样本和配置。
+> **参考：** 程序间的文献比较见 [Blanco-Cuaresma (2019)](https://doi.org/10.1093/mnras/stz549)。菜单和输入参数见 [iSpec 合成说明](https://www.blancocuaresma.com/s/iSpec/manual/usage/synthesis)。上表供本实验填写，文献中的结果取决于原作者的样本和配置。
 
 [下一步：怎样读拟合残差](../analysis/fitting.md) · [动手练习](README.md#对照实验) · [首页](../README.md)

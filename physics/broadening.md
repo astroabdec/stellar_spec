@@ -38,7 +38,7 @@
 
 仪器展宽作用于已经形成的光谱，碰撞展宽则发生在恒星大气中。改变 Na I D 双线的碰撞阻尼参数会影响吸收系数，饱和线的等效宽度也可能改变。比较 Hα（约 656.28 nm）的宽翼时，还要核对氢原子自展宽和斯塔克展宽。先匹配仪器分辨率，再检查[线表中的展宽参数](../resources/line_lists.md)。
 
-> **参考：** [Barklem et al. (2000)](https://arxiv.org/abs/astro-ph/0010022)，*Self-broadening in Balmer line wing formation in stellar atmospheres*（作者公开稿），A&A, 363, 1091–1105。
+> **参考：** [Barklem et al. (2000)](https://articles.adsabs.harvard.edu/pdf/2000A%26A...363.1091B)，*Self-broadening in Balmer line wing formation in stellar atmospheres*（期刊原文），A&A, 363, 1091–1105。
 
 [继续对照实验：换一份线表](../tutorials/line_list_comparison.md)
 
@@ -85,7 +85,7 @@ $$\int (K\ast d)(\lambda)\ \mathrm d\lambda =\int d(u)\left[\int K(\lambda-u)\ \
 
 </details>
 
-> **参考：** [Gray, *The Observation and Analysis of Stellar Photospheres*](https://www.cambridge.org/highereducation/books/the-observation-and-analysis-of-stellar-photospheres/67B340445C56F4421BCBA0AFFAAFDEE0)
+> **参考：** [Gray, *The Observation and Analysis of Stellar Photospheres*](https://doi.org/10.1017/9781009082136)
 
 如果仪器和速度场都能解释线宽，线强却一直对不上，还可以检查[能级布居是否偏离 LTE](lte.md)。
 

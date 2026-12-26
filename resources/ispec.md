@@ -66,7 +66,7 @@ bash iSpec.command
 
 编译后先选一个小波段，配好[模型大气](atmospheres.md)和[线表](line_lists.md)，试着合成一条铁线。记下程序版本和输入文件，方便复算。想先了解温度和丰度怎样改变线深，可以用[练习三的模拟光谱](../tutorials/synthetic.md)做比较。
 
-> **参考：** 2026 年 12 月 26 日核对了 iSpec [安装手册](https://www.blancocuaresma.com/s/iSpec/manual/installation)、[连续谱拟合说明](https://www.blancocuaresma.com/s/iSpec/manual/usage/continuum)、v2023.08.04 的[示例菜单](https://github.com/marblestation/iSpec/blob/v2023.08.04/test.command)和[编译目标](https://github.com/marblestation/iSpec/blob/v2023.08.04/Makefile)。上述安装步骤尚未在本地实测。
+> **参考：** iSpec [安装手册](https://www.blancocuaresma.com/s/iSpec/manual/installation)、[Linux 虚拟环境与编译命令](https://www.blancocuaresma.com/s/iSpec/manual/installation/linux/virtualenv)和[连续谱拟合说明](https://www.blancocuaresma.com/s/iSpec/manual/usage/continuum)。示例菜单的编号以 [v2023.08.04 发布包](https://github.com/marblestation/iSpec/releases/tag/v2023.08.04)中的 `test.command` 为准。
 
 > **方法文献：** [Blanco-Cuaresma et al. (2014a)](https://doi.org/10.1051/0004-6361/201423945)，*Determining stellar atmospheric parameters and chemical abundances of FGK stars with iSpec*。从归一化步骤读起，再比较等效宽度法和合成光谱拟合各用到了哪些观测信息。
 

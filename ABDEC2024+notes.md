@@ -32,7 +32,7 @@
         It integrates with various radiative transfer codes and supports the SAMP protocol for interoperability with astronomical software.
         See the [official installation guide](https://www.blancocuaresma.com/s/iSpec/manual/installation) or the [Chinese guide](resources/ispec.md), now maintained here as a continuation of the original Notion notes.
 
-    - SME (Spectroscopy Made Easy) 与 pySME：早期版本的 SME 见 [Valenti & Piskunov (1996)](https://aas.aanda.org/articles/aas/abs/1996/12/dst6803/dst6803.html)，演化见 [Piskunov & Valenti (2017)](https://doi.org/10.1051/0004-6361/201629124)，Python 版本见 [Wehrhahn et al. (2023)](https://doi.org/10.1051/0004-6361/202244482)。
+    - SME (Spectroscopy Made Easy) 与 pySME：早期版本的 SME 见 [Valenti & Piskunov (1996)](https://doi.org/10.1051/aas:1996222)，演化见 [Piskunov & Valenti (2017)](https://doi.org/10.1051/0004-6361/201629124)，Python 版本见 [Wehrhahn et al. (2023)](https://doi.org/10.1051/0004-6361/202244482)。
 
         [SME](https://www.stsci.edu/~valenti/sme.html) 是一款基于 IDL 的光谱分析软件，集成于 iSpec 中。其具有如下特色：
 
@@ -44,26 +44,26 @@
 
           > **校注：** 大型巡天各有自己的分析流程。GALAH DR3 用 SME 做光谱分析，DR4 再用 SME 生成的合成光谱训练神经网络，同时拟合参数与丰度（详见：[GALAH Analysis](https://www.galah-survey.org/details/analysis/)、[GALAH DR4 Overview](https://www.galah-survey.org/dr4/overview/)）。APOGEE 则由 ASPCAP 用 FERRE 把观测谱与预先算好的合成光谱格做卡方拟合（详见：[SDSS DR17 ASPCAP](https://www.sdss4.org/dr17/irspec/aspcap)）。
 
-        在此基础上，学者们开发了[pySME](https://github.com/SpectroscopyMadeEasy/PySME)。 pySME 重构了原始 SME 中基于商业软件 IDL 的代码，同时保留了 SME 基于 C++ 和 FORTRAN 的核心计算功能，使研究人员可以更自由地访问和利用这一工具。
+        在此基础上，学者们开发了[pySME](https://pysme-astro.readthedocs.io/en/latest/)。 pySME 重构了原始 SME 中基于商业软件 IDL 的代码，同时保留了 SME 基于 C++ 和 FORTRAN 的核心计算功能，使研究人员可以更自由地访问和利用这一工具。
         在本次研讨班中，我们使用 pySME 进行光谱分析。
-        有关 PySME 的安装和使用，请参阅[PySME 快速上手指南](slides/ABDEC2024-pySME_quick_guide-Jian.pdf)或[PySME GitHub](https://github.com/SpectroscopyMadeEasy/PySME)。
+        有关 PySME 的安装和使用，请参阅[PySME 快速上手指南](slides/ABDEC2024-pySME_quick_guide-Jian.pdf)或[PySME 官方文档](https://pysme-astro.readthedocs.io/en/latest/)。
 
     - MOOG 与 pyMOOG
 
         [MOOG](https://www.as.utexas.edu/~chris/moog.html) 是一款基于 Fortran 和 SM 的光谱分析软件，可以执行 LTE 计算，同样集成于 iSpec 中。
-        [pyMOOG](https://github.com/MingjieJian/pymoog)是 MOOG 的 Python 封装，其基于解耦了原始 MOOG 程序中用于绘图的商业代码 SM 的[MOOG_NOSM](https://github.com/MingjieJian/moog_nosm)，让使用者可以更自由地使用 MOOG 进行光谱分析。此外，pyMOOG 能够为单条谱线生成生长曲线 (curve-of-growth, cog)，有助于研究特定谱线的等效宽度在不同丰度水平下的变化。
+        [pyMOOG](https://pymoog.readthedocs.io/en/latest/)是 MOOG 的 Python 封装，其基于解耦了原始 MOOG 程序中用于绘图的商业代码 SM 的[MOOG_NOSM](https://github.com/MingjieJian/moog_nosm)，让使用者可以更自由地使用 MOOG 进行光谱分析。此外，pyMOOG 能够为单条谱线生成生长曲线 (curve-of-growth, cog)，有助于研究特定谱线的等效宽度在不同丰度水平下的变化。
         有关 pyMOOG 的安装和使用，请参阅[pyMOOG文档](https://pymoog.readthedocs.io/en/latest/)。
 
     其他辐射转移与光谱分析工具：
-    - [KORG](https://github.com/ajwheeler/Korg.jl)
+    - [KORG](https://ajwheeler.github.io/Korg.jl/stable/)
 
-        基于 Julia 实现的辐射转移代码，支持 LTE 计算。同时，KORG 支持 VALD、Kurucz 等线表。Python 中可用 [korg.py](https://github.com/Korg-project/korg.py) 调用，它经 juliacall 驱动 Korg.jl（详见：[Korg 安装说明](https://ajwheeler.github.io/Korg.jl/stable/install/)）。
+        基于 Julia 实现的辐射转移代码，支持 LTE 计算。同时，KORG 支持 VALD、Kurucz 等线表。在 Python 中可通过 juliacall 调用 Korg.jl，详见 [Korg 官方安装说明](https://ajwheeler.github.io/Korg.jl/stable/install/#Using-Korg-from-Python)。
 
-    - [SPECTRUM](https://www.appstate.edu/~grayro/spectrum/spectrum.html)
+    - [SPECTRUM](https://ascl.net/9910.002)
 
         iSpec 内置的辐射转移代码之一，支持 LTE 计算。
 
-    - [Turbospectrum](https://github.com/bertrandplez/Turbospectrum_NLTE)
+    - [Turbospectrum](https://doi.org/10.1051/0004-6361/202243673)
 
         iSpec 内置的辐射转移代码之一，支持 LTE 计算；v20 起支持 NLTE 计算（详见：[Gerber et al. 2023](https://doi.org/10.1051/0004-6361/202243673)）。
 
@@ -71,7 +71,7 @@
 
         基于 Fortran 和 IDL 的光谱分析软件，支持 NLTE 计算。
 
-        > **校注：** SIU 由 Reetz (1991) 开发，是运行在 IDL 环境中的 Fortran 代码；NLTE 计算则是把 DETAIL 算出的偏离系数输入 SIU（详见：[Zhang et al. 2016](https://doi.org/10.3847/1538-4357/833/2/137)；[*Spectral Synthesis Codes and Methods of Analysis*](https://link.springer.com/chapter/10.1007/978-3-319-06956-2_24)，Springer，2014）。
+        > **校注：** SIU 由 Reetz (1991) 开发，是运行在 IDL 环境中的 Fortran 代码；NLTE 计算则是把 DETAIL 算出的偏离系数输入 SIU（详见：[Zhang et al. 2016](https://doi.org/10.3847/1538-4357/833/2/137)；[*Spectral Synthesis Codes and Methods of Analysis*](https://doi.org/10.1007/978-3-319-06956-2_24)，Springer，2014）。
 
 - **恒星大气模型与线表 Stellar Atmosphere Model & Line List**
 
@@ -79,7 +79,7 @@
     线表则是用于描述恒星大气中各种元素和分子的吸收线的位置和强度的数据表格。通常线表中包含了各种元素和分子的吸收线的波长、强度等信息。
 
     常见的恒星大气模型有
-    - [ATLAS](https://wwwuser.oats.inaf.it/castelli/grids.html)
+    - [ATLAS](https://wwwuser.oats.inaf.it/fiorella.castelli/grids.html)
 
     - [MARCS](https://marcs.astro.uu.se/)
 
@@ -87,10 +87,10 @@
     - [PHOENIX](https://phoenix.astro.physik.uni-goettingen.de/)
 
     常见的线表有
-    - [VALD (Vienna Atomic Line Database)](http://vald.astro.uu.se/~vald/php/vald.php)
+    - [VALD (Vienna Atomic Line Database)](https://vald.astro.uu.se/)
 
         VALD 是原子与分子线表数据库，用户可以按需要筛选谱线。
-        下载 VALD 线表需要提前注册账号，请访问[VALD注册界面](http://vald.astro.uu.se/~vald/php/vald.php?docpage=contact.html)，注册账号并下载。
+        下载 VALD 线表需要提前注册账号，请访问[VALD注册界面](https://vald.astro.uu.se/contact/)，注册账号并下载。
         VALD 线表的使用可参考[pySME 使用指南](slides/ABDEC2024-pySME_quick_guide-Jian.pdf)中与 VALD 相关的介绍。
 
     - [Kurucz 线表](http://kurucz.harvard.edu/linelists.html)
@@ -100,7 +100,7 @@
     **拓展阅读**
     - Jofré et al. (2019). [*Accuracy and Precision of Industrial Stellar Abundances*](https://doi.org/10.1146/annurev-astro-091918-104509)
     - Hansen et al. (2013). [*LTE or non-LTE, that is the question. The NLTE chemical evolution of strontium in extremely metal-poor stars*](https://doi.org/10.1051/0004-6361/201220584)
-    - [*NLTE-Basic concepts*](https://home.ifa.hawaii.edu/users/kud/teaching_16/7_Non_LTE.pdf)
+    - [非局部热动平衡基础](physics/lte.md)
 
 ## 恒星参数估算与提取 Stellar Parameters Estimation & Extraction
 
@@ -112,7 +112,7 @@
 
 ~~总的来说，大部分恒星的 $T_\mathrm{eff}$ 和 $\log{g}$ 可以通过 Balmer 线的等效宽度和形状来确定。~~ 对于有效温度约为 4500–8000 K 的矮星和巨星，常用归一化的巴耳末线翼拟合有效温度。线翼对表面重力的敏感性通常较弱（[Amarsi et al. 2018](https://doi.org/10.1051/0004-6361/201732546)）。
 
-~~对于高温恒星，由于氢原子的电离平衡性不再成立，因此需要使用其他方法来确定 $T_\mathrm{eff}$ 和 $\log{g}$。~~ 对较热的恒星，巴耳末线翼对表面重力也很敏感。结合独立的温度估计，有助于用线翼约束表面重力（[Effective Temperature Determination](https://link.springer.com/chapter/10.1007/978-3-319-06956-2_8)）。
+~~对于高温恒星，由于氢原子的电离平衡性不再成立，因此需要使用其他方法来确定 $T_\mathrm{eff}$ 和 $\log{g}$。~~ 对较热的恒星，巴耳末线翼对表面重力也很敏感。结合独立的温度估计，有助于用线翼约束表面重力（[Effective Temperature Determination](https://doi.org/10.1007/978-3-319-06956-2_8)）。
 
 金属丰度 $\mathrm{[M/H]}$ 可以通过各种金属元素的吸收线的等效宽度和形状来确定。
 
@@ -178,15 +178,15 @@ $$
 
 ## [相关文件 Related Documents](slides/README.md)
 
-- 会前准备：[讲义（2024.7.18）](slides/ABDEC2024-preparation.pdf) · [金山文档](https://kdocs.cn/l/cqvAuLQPTNFz)
-- 小组综合信息：[讲义（2024.7.18）](slides/ABDEC2024-stellar_spec_bulletin.pdf) · [金山文档](https://www.kdocs.cn/l/cjs58rcICzKN)
+- 会前准备：[讲义（2024.7.18）](slides/ABDEC2024-preparation.pdf) · [金山文档（可能需要登录）](https://kdocs.cn/l/cqvAuLQPTNFz)
+- 小组综合信息：[讲义（2024.7.18）](slides/ABDEC2024-stellar_spec_bulletin.pdf) · [金山文档（可能需要登录）](https://www.kdocs.cn/l/cjs58rcICzKN)
 - 光谱分析讲义：[PDF（2024.7.18）](slides/ABDEC2024-stellar_spec_intro-Shi.pdf)
-- pySME 快速上手指南：[PDF（2024.7.18）](slides/ABDEC2024-pySME_quick_guide-Jian.pdf) · [金山文档](https://kdocs.cn/l/cmhZefQSzzg1)
-- 恒星参数估计：[PDF（2024.7.18）](slides/ABDEC2024-stellar_para_misc-Jian.pdf) · [金山文档](https://kdocs.cn/l/ceExgv48wkvg)
+- pySME 快速上手指南：[PDF（2024.7.18）](slides/ABDEC2024-pySME_quick_guide-Jian.pdf) · [金山文档（可能需要登录）](https://kdocs.cn/l/cmhZefQSzzg1)
+- 恒星参数估计：[PDF（2024.7.18）](slides/ABDEC2024-stellar_para_misc-Jian.pdf) · [金山文档（可能需要登录）](https://kdocs.cn/l/ceExgv48wkvg)
 
 **延伸阅读 Further Reading**
 
-- [*The Observation and Analysis of Stellar Photospheres*](https://www.cambridge.org/highereducation/books/the-observation-and-analysis-of-stellar-photospheres/67B340445C56F4421BCBA0AFFAAFDEE0#overview)
+- [*The Observation and Analysis of Stellar Photospheres*](https://doi.org/10.1017/9781009082136)
 
     > Easy, Practical, No NLTE
 

@@ -21,7 +21,7 @@
 | --- | --- | --- |
 | 恒星大气模型 Model atmospheres | 不同深度的温度、压强等物理量 | [MARCS](https://marcs.astro.uu.se/) |
 | 线表 Line lists | 跃迁波长、激发能、振子强度等 | [VALD](https://www.astro.uu.se/valdwiki/)、[NIST ASD](https://www.nist.gov/pml/atomic-spectra-database) |
-| 分析软件 Software | 处理观测数据、计算合成光谱或拟合参数 | [iSpec](ispec.md)、[PySME](https://github.com/SpectroscopyMadeEasy/PySME)、[Korg](https://github.com/ajwheeler/Korg.jl) |
+| 分析软件 Software | 处理观测数据、计算合成光谱或拟合参数 | [iSpec](ispec.md)、[PySME](https://pysme-astro.readthedocs.io/en/latest/)、[Korg](https://ajwheeler.github.io/Korg.jl/stable/) |
 
 ## 一个谱级内的连续谱为什么两端低、中间高？
 
@@ -35,11 +35,11 @@
 
 | 任务 | 工具或方法 | 用什么检查结果？ |
 | --- | --- | --- |
-| 逐谱级拟合连续谱 | 用 [pyAFS](https://github.com/fengshun124/pyAFS) 的 `afs(..., mode="classic")` 检查选出的连续谱点 | 对照 [AFS 的太阳示例](../analysis/afs.md)，比较线翼和等效宽度 |
-| 把光谱换到另一组波长格点 | [specutils 的守恒重采样](https://specutils.readthedocs.io/en/stable/api/specutils.manipulation.FluxConservingResampler.html)按波长区间重新分配流量 | 在共同覆盖区比较流量积分。重采样只换格点，[匹配分辨率](../basics/resolution.md)还需处理仪器轮廓 |
+| 逐谱级拟合连续谱 | 用 [pyAFS](https://fengshun124.github.io/pyAFS/zh-cn/) 的 `afs(..., mode="classic")` 检查选出的连续谱点 | 对照 [AFS 的太阳示例](../analysis/afs.md)，比较线翼和等效宽度 |
+| 把光谱换到另一组波长格点 | [specutils 的守恒重采样](https://docs.astropy.org/projects/specutils/en/stable/api/specutils.manipulation.FluxConservingResampler.html)按波长区间重新分配流量 | 在共同覆盖区比较流量积分。重采样只换格点，[匹配分辨率](../basics/resolution.md)还需处理仪器轮廓 |
 | 计算太阳系质心修正 | [Astropy 的速度修正](https://docs.astropy.org/en/stable/api/astropy.coordinates.SkyCoord.html#astropy.coordinates.SkyCoord.radial_velocity_correction)用目标方向、观测时间和台址计算修正量 | 先查[波长参考系](../analysis/frames.md)，避免给已经修正的产品再加一次 |
-| 比较模板和观测谱 | [specutils 的模板互相关](https://specutils.readthedocs.io/en/stable/api/specutils.analysis.template_correlate.html)和 [laspec 的测速代码](https://github.com/hypergravity/laspec/blob/master/laspec/ccf.py)采用不同的采样和相关计算方法 | 给模板加已知红移，检查返回的位移方向、峰位和归一化约定 |
-| 同一颗星有多次曝光 | [SERVAL](https://github.com/mzechmeister/serval) 把多次观测对齐、叠加成高信噪比模板，再逐次拟合相对速度（[Zechmeister et al. 2018](https://doi.org/10.1051/0004-6361/201731483)） | 分谱级检查速度随波长的变化，并单独确定绝对速度零点 |
+| 比较模板和观测谱 | [specutils 的模板互相关](https://docs.astropy.org/projects/specutils/en/stable/api/specutils.analysis.template_correlate.html)和 [laspec 的互相关接口](https://laspec.readthedocs.io/en/latest/api.html#module-laspec.ccf)采用不同的采样和相关计算方法 | 给模板加已知红移，检查返回的位移方向、峰位和归一化约定 |
+| 同一颗星有多次曝光 | SERVAL 把多次观测对齐、叠加成高信噪比模板，再逐次拟合相对速度（[Zechmeister et al. 2018](https://doi.org/10.1051/0004-6361/201731483)） | 分谱级检查速度随波长的变化，并单独确定绝对速度零点 |
 | 多参数模型拟合 | [SciPy 的非线性最小二乘](https://docs.scipy.org/doc/scipy/reference/generated/scipy.optimize.least_squares.html)允许设置参数边界和[雅可比矩阵](../analysis/responses.md) | 换初值重算，检查是否停在边界，以及残差是否有规律 |
 | 反复预测不同参数下的合成光谱 | The Payne 用预先计算的合成光谱训练插值模型，快速预测不同参数组合下的光谱（[Ting et al. 2019](https://doi.org/10.3847/1538-4357/ab2331)） | 留出未参与训练的模型逐线比较，尤其检查参数范围边缘 |
 
