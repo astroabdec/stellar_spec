@@ -39,4 +39,4 @@
 >
 > **参考：** OpenStax，*Astronomy 2e*，[§5.3 Spectroscopy in Astronomy](https://openstax.org/books/astronomy-2e/pages/5-3-spectroscopy-in-astronomy)；线宽与面积的定义见 [Gray 的恒星光球光谱教材](../references.md#谱线物理与辐射转移)。
 
-[下一步：画出太阳钠双线](README.md#练习一辨认太阳钠双线) · [光谱基础](README.md) · [首页](../README.md)
+[画出太阳钠双线](README.md#练习一辨认太阳钠双线) · [光谱基础](README.md) · [首页](../README.md)

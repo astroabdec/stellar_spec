@@ -70,4 +70,4 @@ bash iSpec.command
 
 > **方法文献：** [Blanco-Cuaresma et al. (2014a)](https://doi.org/10.1051/0004-6361/201423945)，*Determining stellar atmospheric parameters and chemical abundances of FGK stars with iSpec*。从归一化步骤读起，再比较等效宽度法和合成光谱拟合各用到了哪些观测信息。
 
-[下一步：比较合成程序](synthesis_codes.md) · [工具与数据](README.md) · [首页](../README.md)
+[比较合成程序](synthesis_codes.md) · [工具与数据](README.md) · [首页](../README.md)

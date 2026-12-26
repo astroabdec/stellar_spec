@@ -59,4 +59,4 @@
 
 相邻谱级有重叠时，在拼接前分别归一化，比较重叠波段内同一条谱线两侧的归一化流量。换方法时，固定掩膜和积分窗口，[比较线翼和等效宽度](../tutorials/normalization.md)。
 
-[下一步：测量等效宽度](equivalent_width.md) · [分析方法](README.md) · [首页](../README.md)
+[测量等效宽度](equivalent_width.md) · [分析方法](README.md) · [首页](../README.md)

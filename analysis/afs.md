@@ -139,4 +139,4 @@ pyAFS 1.0.0（提交 `1df1f9a`）的 `classic` 模式默认取谱段波长跨度
 
 对照论文图 2 和[原论文配套的 R 实现](https://github.com/xinxuyale/AFS)，可以逐步查看哪些点入选。pyAFS 的[用户指南](https://github.com/fengshun124/pyAFS/blob/main/docs/en/user-guide.md)介绍了怎样读取拟合结果。[分窗选点](https://github.com/fengshun124/pyAFS/blob/1df1f9ab8e03330744171552af18d82e63bfe13c/pyafs/fitting.py#L171-L189)时，比较 `fit.vertex_mask` 和 `fit.continuum_mask`，就能看出哪些点划分了窗口，哪些点参与了第二次拟合。
 
-[下一步：连续谱归一化对照](../tutorials/normalization.md) · [分析方法](README.md) · [首页](../README.md)
+[连续谱归一化对照](../tutorials/normalization.md) · [分析方法](README.md) · [首页](../README.md)

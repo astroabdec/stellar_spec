@@ -21,4 +21,4 @@
 
 > **参考：** 光谱库的建立与处理见 [Blanco-Cuaresma et al. (2014b)](https://doi.org/10.1051/0004-6361/201323153)。基准星温度和重力的测定方法见 [Heiter et al. (2015)](https://doi.org/10.1051/0004-6361/201526319)。
 
-[下一步：查原子与分子线表](line_lists.md) · [工具与数据](README.md) · [首页](../README.md)
+[查原子与分子线表](line_lists.md) · [工具与数据](README.md) · [首页](../README.md)

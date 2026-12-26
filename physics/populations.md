@@ -59,4 +59,4 @@ $\displaystyle n_{\mathrm I,l}=\frac{n_{\mathrm{Fe}}}{1+R} \frac{g_l}{U_{\mathrm
 
 > **参考：** Rutten 的 [*Radiative Transfer in Stellar Atmospheres*](https://robrutten.nl/Radiative_Transfer.html)（能级布居与电离平衡） · [Scott et al. (2015)](https://doi.org/10.1051/0004-6361/201424110)，*The elemental composition of the Sun. II. The iron group elements Sc to Ni*
 
-[下一步：谱线展宽](broadening.md) · [谱线物理](README.md) · [首页](../README.md)
+[谱线展宽](broadening.md) · [谱线物理](README.md) · [首页](../README.md)

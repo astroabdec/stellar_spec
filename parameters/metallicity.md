@@ -72,4 +72,4 @@ $$
 
 > **参考：** [Asplund et al. (2009)](https://doi.org/10.1146/annurev.astro.46.060407.145222) 介绍了太阳参考丰度的测定方法。[Jofré et al. (2019)](https://doi.org/10.1146/annurev-astro-091918-104509) 比较了不同分析方法带来的系统差异。
 
-[下一步：元素丰度与丰度标度](elemental_abundances.md) · [恒星参数](README.md) · [首页](../README.md)
+[元素丰度与丰度标度](elemental_abundances.md) · [恒星参数](README.md) · [首页](../README.md)

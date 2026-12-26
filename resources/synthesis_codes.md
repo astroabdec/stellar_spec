@@ -20,4 +20,4 @@
 
 > **参考：** Turbospectrum 的 NLTE 计算见 [Gerber et al. (2023)](https://doi.org/10.1051/0004-6361/202243673)，*Non-LTE radiative transfer with Turbospectrum*。软件入口核对日期：2026 年 12 月 26 日。
 
-[下一步：更换合成程序的实验方案](../tutorials/synthesis_codes.md) · [工具与数据](README.md) · [首页](../README.md)
+[更换合成程序的实验方案](../tutorials/synthesis_codes.md) · [工具与数据](README.md) · [首页](../README.md)

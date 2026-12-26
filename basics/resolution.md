@@ -53,4 +53,4 @@ $\displaystyle W_{\mathrm{add}}=c\sqrt{R_2^{-2}-R_1^{-2}}.$
 
 谱线的本征宽度取决于[恒星大气](../physics/atmosphere.md)中的热运动、碰撞等[展宽机制](../physics/broadening.md)。
 
-[下一步：谱线展宽](../physics/broadening.md) · [光谱基础](README.md) · [首页](../README.md)
+[谱线展宽](../physics/broadening.md) · [光谱基础](README.md) · [首页](../README.md)

@@ -37,4 +37,4 @@ $$
 
 > **参考：** [Rutten, *Radiative Transfer in Stellar Atmospheres*](https://robrutten.nl/Radiative_Transfer.html) · [Blanco-Cuaresma et al. (2014b)](https://doi.org/10.1051/0004-6361/201323153)，*The Gaia FGK benchmark stars: High resolution spectral library*
 
-[下一步：辨认谱线](identification.md) · [光谱基础](README.md) · [首页](../README.md)
+[辨认谱线](identification.md) · [光谱基础](README.md) · [首页](../README.md)

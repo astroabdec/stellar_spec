@@ -111,4 +111,4 @@ $$
 
 如果太阳参考值已经统一，同一颗星的强铁线却总比弱铁线给出更高的丰度，可以检查[微观湍流速度](turbulence.md)。
 
-[下一步：微观与宏观湍流](turbulence.md) · [恒星参数](README.md) · [首页](../README.md)
+[微观与宏观湍流](turbulence.md) · [恒星参数](README.md) · [首页](../README.md)

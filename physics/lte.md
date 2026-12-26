@@ -51,4 +51,4 @@ $$
 
 查修正表时常要输入恒星的[有效温度](../parameters/temperature.md)和[表面重力](../parameters/gravity.md)。这两个量怎样从观测中得到？
 
-[下一步：有效温度](../parameters/temperature.md) · [谱线物理](README.md) · [首页](../README.md)
+[有效温度](../parameters/temperature.md) · [谱线物理](README.md) · [首页](../README.md)

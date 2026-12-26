@@ -47,4 +47,4 @@ $\displaystyle K(v)=\frac{2(1-\epsilon)\sqrt{1-x^2}+\tfrac{\pi}{2}\epsilon(1-x^2
 
 > **参考：** Gray 的 [*The Observation and Analysis of Stellar Photospheres*](https://www.cambridge.org/highereducation/books/the-observation-and-analysis-of-stellar-photospheres/67B340445C56F4421BCBA0AFFAAFDEE0)，其中讨论了恒星光球的速度场与线形。
 
-[下一步：互相关与展宽函数](../analysis/broadening_function.md) · [恒星参数](README.md) · [首页](../README.md)
+[互相关与展宽函数](../analysis/broadening_function.md) · [恒星参数](README.md) · [首页](../README.md)

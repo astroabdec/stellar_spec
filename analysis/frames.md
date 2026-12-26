@@ -35,4 +35,4 @@ $\displaystyle 1+z=\sqrt{\frac{1+\beta}{1-\beta}},\qquad \beta=\frac{(1+z)^2-1}{
 
 > **参考：** [Blanco-Cuaresma et al. (2014b)](https://doi.org/10.1051/0004-6361/201323153)，*The Gaia FGK benchmark stars: High resolution spectral library* · [NIST Atomic Spectra Database](https://www.nist.gov/pml/atomic-spectra-database)
 
-[下一步：估计连续谱](normalization.md) · [分析方法](README.md) · [首页](../README.md)
+[估计连续谱](normalization.md) · [分析方法](README.md) · [首页](../README.md)

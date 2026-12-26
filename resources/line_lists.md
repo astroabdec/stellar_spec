@@ -35,4 +35,4 @@
 
 > **参考：** [Heiter et al. (2021)](https://doi.org/10.1051/0004-6361/201936291)，*Atomic data for the Gaia-ESO Survey*
 
-[下一步：选模型大气](atmospheres.md) · [工具与数据](README.md) · [首页](../README.md)
+[选模型大气](atmospheres.md) · [工具与数据](README.md) · [首页](../README.md)

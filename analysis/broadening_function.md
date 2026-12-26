@@ -40,4 +40,4 @@ $$
 
 > **参考：** [Rucinski (1999)](https://doi.org/10.1017/S0252921100048405)，*Determination of Broadening Functions using the Singular Value Decomposition (SVD) Technique*
 
-[下一步：误差与验证](uncertainties.md) · [分析方法](README.md) · [首页](../README.md)
+[误差与验证](uncertainties.md) · [分析方法](README.md) · [首页](../README.md)

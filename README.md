@@ -45,6 +45,6 @@
 
 这本迷你百科源自 2024 年 7 月在云南大学中国西南天文研究所（SWIFAR）举办的 ABDEC 研讨班。[小组笔记和五份讲义](slides/README.md)收录了研讨班的原始资料。感谢恒星参数与元素丰度小组的讲师和成员。
 
-特别感谢 GPT-6.3 Astra 大人和 DeepSeek V4.1 Flash 1214 大人，帮我完成了这项鸽了许久、迟到两年的整理。
+特别感谢 GPT-6.3 Astra 大人和 DeepSeek V4.1 Flash 1214 大人，帮我完成了这项🐦了许久、迟到两年的整理。
 
 [全部词条与学习路线](OUTLINE.md) · [延伸阅读](references.md) · [参与编写](CONTRIBUTING.md)
