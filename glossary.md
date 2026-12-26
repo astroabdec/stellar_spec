@@ -2,13 +2,13 @@
 
 第一次遇到 nm、Å、mÅ 和归一化流量？用[五行数据](basics/first_steps.md)做一次换算。看论文里的参数表时，先查[恒星参数的单位和物理意义](parameters/README.md)。
 
-按英文词或缩写查找。公式中 $\ln$ 表示自然对数， $\log_{10}$ 表示常用对数， $\exp(x)=e^x$。 $\Delta$ 常表示两个值之差， $\delta$ 常表示小改变量，帽号如 $\hat v$ 表示估计值。 $\propto$ 表示成正比， $\simeq$ 表示近似相等。上下文会决定同一个字母的含义，例如 $g$ 在恒星参数里是重力加速度，在原子能级表里是统计权重。
+下表按英文全称排列。查缩写时可用页内搜索，例如输入 `EW` 可找到等效宽度。中文栏先列本书用语，括号内列出其他译名或说明。译名参考[英汉天文学名词数据库](https://nadc.china-vo.org/astrodict/)，取舍见[术语核对说明](CONTRIBUTING.md#中英文术语怎么核对)。
 
-| 英文与缩写                                | 中文           | 查阅                              |
-| ----------------------------------------- | -------------- | --------------------------------- |
+| 英文与缩写 | 中文 | 查阅 |
+| --- | --- | --- |
 | Abundance / Elemental abundance | 丰度 / 元素丰度 | [丰度标度](parameters/elemental_abundances.md) |
 | Air / vacuum wavelength | 空气波长与真空波长 | [统一波长标度](analysis/frames.md) |
-| Alpha-shape and Lab Source Fitting to Spectrum, ALSFS | 用连续光源的参考光谱约束闪耀函数 | [逐谱级归一化](analysis/normalization.md#如何选择归一化方法) |
+| Alpha-shape and Lab Source Fitting to Spectrum, ALSFS | 用实验室光源谱辅助拟合连续谱（方法说明） | [逐谱级归一化](analysis/normalization.md#如何选择归一化方法) |
 | Alpha-shape Fitting to Spectrum, AFS | 基于 α 形状的连续谱拟合 | [从上边界筛选连续谱点](analysis/afs.md) |
 | Autocorrelation | 自相关 | [模板和自身比较](analysis/broadening_function.md) |
 | Barycentric correction | 太阳系质心修正 | [速度参考系](analysis/frames.md) |
@@ -19,73 +19,89 @@
 | Broadening function, BF | 展宽函数 | [不同速度的模板各占多少](analysis/broadening_function.md) |
 | Chi-square | 卡方 | [误差加权的残差平方和](analysis/fitting.md) |
 | Column density | 柱密度 | [沿光路累积的粒子数面密度](analysis/abundance.md) |
-| Continuum                                 | 连续谱         | [物理背景](basics/continuum.md) |
+| Continuum | 连续谱 | [物理背景](basics/continuum.md) |
 | Continuum normalization | 连续谱归一化 | [用窗口估计背景](analysis/normalization.md) |
 | Convolution | 卷积 | [加权叠加平移后的轮廓](physics/broadening.md) |
 | Covariance | 协方差 | [两个量怎样一起变化](analysis/uncertainties.md) |
 | Cross-correlation function, CCF | 互相关函数 | [相似程度随位移怎样变化](analysis/ccf.md) |
-| Curve of growth                           | 生长曲线       | [从线强到丰度](analysis/abundance.md) |
+| Curve of growth | 生长曲线 | [从线强到丰度](analysis/abundance.md) |
 | Data reduction | 数据归算 | [检查观测产品](analysis/quality.md) |
+| Decimal exponent, dex | 对数增量（以 10 为底） | [从对数差换算倍数](parameters/elemental_abundances.md) |
 | Degrees of freedom | 自由度 | [拟合后剩余的独立约束](analysis/fitting.md) |
 | Departure coefficient | 偏离系数 | [实际布居与 LTE 布居之比](physics/lte.md) |
-| dex | 十进对数差的单位 | [从对数差换算倍数](parameters/elemental_abundances.md) |
+| Doppler effect | 多普勒效应 | [从波长位移求速度](parameters/radial_velocity.md) |
 | Effective temperature | 有效温度 | [测温方法](parameters/temperature.md) |
-| Equivalent width, EW                      | 等效宽度       | [定义与测量](analysis/equivalent_width.md) |
+| Equivalent width, EW | 等效宽度（等值宽度） | [定义与测量](analysis/equivalent_width.md) |
 | Excitation | 激发 | [能级布居](physics/populations.md) |
+| Extinction | 消光 | [吸收和散射](physics/transfer.md) |
 | Fast Fourier transform, FFT | 快速傅里叶变换 | [加速互相关计算](analysis/ccf.md#怎样用快速傅里叶变换加速互相关计算) |
-| FITS | 灵活图像传输系统 | [文件头与坐标](basics/files.md) |
+| Flexible Image Transport System, FITS | 普适图像传输系统 | [文件头与坐标](basics/files.md) |
 | Flux density | 流量密度 | [光谱文件中的流量与坐标](basics/spectrum.md) |
-| Full width at half maximum, FWHM | 半高全宽 | [线形测量](basics/identification.md) |
+| Fourier transform spectrometer, FTS | 傅里叶变换分光仪 | [太阳光谱图集](resources/spectral_atlases.md) |
+| Full width at half-maximum, FWHM | 半高全宽（半峰全宽） | [线形测量](basics/identification.md) |
+| Infrared flux method, IRFM | 红外流量法 | [用多波段测光估计温度](parameters/temperature.md) |
 | Instrumental profile / Line spread function, LSF | 仪器轮廓（线扩散函数） | [仪器展宽](basics/resolution.md) |
 | Ionization | 电离 | [电离平衡](physics/populations.md) |
 | iSpec | 恒星光谱分析软件 | [安装与太阳光谱测试](resources/ispec.md) |
 | Jacobian matrix | 雅可比矩阵 | [每个像素对各参数的响应](analysis/responses.md) |
 | Level population | 能级布居 | [处于某个能级的粒子数](physics/populations.md) |
-| Likelihood | 似然 | [固定观测后比较参数](analysis/fitting.md) |
+| Likelihood | 似然（似然度） | [固定观测后比较参数](analysis/fitting.md) |
 | Limb darkening | 临边昏暗 | [日面边缘为什么较暗](physics/atmosphere.md) |
-| Line broadening | 谱线展宽 | [线宽和面积](physics/broadening.md) |
+| Line broadening / Spectral line broadening | 谱线展宽（谱线变宽） | [线宽和面积](physics/broadening.md) |
 | Line centre / Line core | 线心 | [谱线轮廓](basics/identification.md) |
 | Line depth | 线深（吸收深度） | [连续谱与归一化](basics/continuum.md) |
-| Line identification | 谱线辨认 | [钠双线](basics/identification.md) |
+| Line identification | 谱线证认（谱线辨认） | [钠双线](basics/identification.md) |
 | Line list | 线表 | [原子与分子线表](resources/line_lists.md) |
-| Local thermodynamic equilibrium, LTE | 局部热动平衡 | [适用条件](physics/lte.md) |
+| Line profile | 谱线轮廓 | [从线心到线翼](basics/identification.md) |
+| Line wing / Line wings | 线翼 | [辨认线翼](basics/identification.md) · [用线翼测速](analysis/velocity_precision.md) |
 | Local regression, LOESS | 局部回归 | [在每个波长附近拟合](analysis/afs.md) |
+| Local thermodynamic equilibrium, LTE | 局部热动平衡 | [适用条件](physics/lte.md) |
 | Macroturbulence | 宏观湍流 | [轮廓卷积](parameters/turbulence.md) |
 | Mask | 掩膜 | [选择参与比较的点](analysis/quality.md) |
-| Maximum likelihood estimation, MLE | 最大似然估计 | [互相关峰的统计解释](analysis/ccf.md) |
-| Metallicity                               | 金属丰度       | [丰度标度](parameters/metallicity.md) |
+| Mass fraction | 质量分数（用百分数表示时为质量百分比） | [从原子数换算质量占比](parameters/elemental_abundances.md) |
+| Maximum likelihood estimation, MLE | 最大似然估计（极大似然估计） | [互相关峰的统计解释](analysis/ccf.md) |
+| Measurement error | 测量误差 | [误差与不确定度](analysis/uncertainties.md) |
+| Measurement uncertainty | 测量不确定度 | [怎样报告测量结果](analysis/uncertainties.md) |
+| Metallicity | 金属丰度（金属度） | [丰度标度](parameters/metallicity.md) |
 | Microturbulence | 微观湍流 | [强弱线检验](parameters/turbulence.md) |
 | Model atmosphere | 模型大气 | [选择网格](resources/atmospheres.md) |
 | NLTE abundance correction | 非局部热动平衡丰度修正 | [检查修正量的符号和标度](physics/lte.md) |
 | Non-local thermodynamic equilibrium, NLTE | 非局部热动平衡 | [丰度修正](physics/lte.md) |
-| Optical depth | 光学深度 | [光能穿过多远](physics/transfer.md) |
+| Opacity | 不透明度 | [单位质量的消光截面](physics/transfer.md) |
+| Optical depth | 光学深度（光深） | [光能穿过多远](physics/transfer.md) |
 | Oscillator strength | 振子强度 | [读线表](resources/line_lists.md) |
 | Parameter degeneracy | 参数简并 | [不同参数组合给出相似的谱](analysis/responses.md) |
 | Partition function | 配分函数 | [把能级权重换成粒子比例](physics/populations.md) |
 | Projected rotational velocity | 投影自转速度 | [倾角](parameters/rotation.md) |
+| Pseudo-continuum | 伪连续谱 | [谱线密集时怎样估计背景](basics/continuum.md) |
+| Radial velocity precision | 视向速度精度 | [哪些像素最有助于测速](analysis/velocity_precision.md) |
 | Radial velocity, RV | 视向速度 | [多普勒位移](parameters/radial_velocity.md) |
 | Radiative transfer | 辐射转移 | [吸收与发射](physics/transfer.md) |
 | Reduced chi-square | 约化卡方 | [每个自由度分到的卡方](analysis/fitting.md) |
 | Residual | 残差 | [观测减模型](analysis/fitting.md) |
 | Resolving power, R | 分辨本领 | [分辨单元](basics/resolution.md) |
 | Saha equation | 萨哈方程 | [相邻电离级的粒子数比](physics/populations.md) |
-| Signal-to-noise ratio, S/N | 信噪比 | [识别噪声](basics/resolution.md) |
-| Solar reference abundances                | 太阳参考丰度   | [换算零点](parameters/elemental_abundances.md) |
+| Signal-to-noise ratio, S/N 或 SNR | 信噪比 | [识别噪声](basics/resolution.md) |
+| Solar reference abundances | 太阳参考丰度 | [换算零点](parameters/elemental_abundances.md) |
 | Source function | 源函数 | [气层的发射](physics/transfer.md) |
+| Spectral analysis | 光谱分析 | [按测量目标选软件](resources/software.md) |
 | Spectral atlas | 光谱图集 | [参考光谱与太阳光谱图集](resources/spectral_atlases.md) |
+| Spectral resolution | 谱分辨率 | [分辨本领与波长间隔](basics/resolution.md) |
 | Spectral synthesis | 光谱合成 | [模型与拟合](analysis/fitting.md) · [合成程序](resources/synthesis_codes.md) |
-| Synthetic spectrum | 合成光谱 | [基准星与光谱库](resources/benchmarks.md) |
 | Statistical equilibrium | 统计平衡 | [能级的流入与流出](physics/lte.md) |
 | Stellar atmosphere | 恒星大气 | [光的来源](physics/atmosphere.md) |
-| Stellar spectrum                          | 恒星光谱       | [如何读谱](basics/spectrum.md)    |
+| Stellar spectrum | 恒星光谱 | [如何读谱](basics/spectrum.md) |
 | Surface gravity | 表面重力 | [压强与电离](parameters/gravity.md) |
+| Synthetic spectrum | 合成光谱 | [基准星与光谱库](resources/benchmarks.md) |
 | Telluric absorption | 地球大气吸收 | [质量检查](analysis/quality.md) |
-| Template | 模板光谱 | [作为位移参照的光谱](parameters/radial_velocity.md) |
-| Uncertainty | 不确定度 | [测量误差](analysis/uncertainties.md) |
-| Voigt profile | 沃伊特轮廓 | [高斯和洛伦兹轮廓的卷积](physics/broadening.md) |
+| Template spectrum / Template | 模板光谱（模板） | [作为位移参照的光谱](parameters/radial_velocity.md) |
+| Uncertainty | 不确定性（测量中常说“不确定度”） | [测量不确定度](analysis/uncertainties.md) |
+| Voigt profile | 沃伊特轮廓（福格特轮廓） | [高斯和洛伦兹轮廓的卷积](physics/broadening.md) |
 | Weighted least squares | 加权最小二乘 | [按各点精度拟合](analysis/fitting.md) |
 
 ## 符号与宽度
+
+公式中 $\ln$ 表示自然对数， $\log_{10}$ 表示常用对数， $\exp(x)=e^x$。 $\Delta$ 常表示两个值之差， $\delta$ 常表示小改变量，帽号如 $\hat v$ 表示估计值。 $\propto$ 表示成正比， $\simeq$ 表示近似相等。上下文会决定同一个字母的含义，例如 $g$ 在恒星参数里是重力加速度，在原子能级表里是统计权重。
 
 | 符号 | 可能含义 |
 | --- | --- |

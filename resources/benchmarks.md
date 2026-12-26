@@ -4,6 +4,8 @@
 
 ## 找同一目标的观测谱和合成光谱
 
+观测光谱来自仪器记录，**合成光谱**（synthetic spectrum）由模型计算得到。两者相减之前，先检查波长、分辨本领和归一化方式。
+
 在 [Gaia FGK Benchmark Stars](https://www.blancocuaresma.com/s/benchmarkstars) 页面找 `Sun`。下面两份光谱都已归一化，波长单位为 nm，分辨本领均为 42 000：
 
 | 文件 | 下载 | 615.162 nm 处的归一化流量 |

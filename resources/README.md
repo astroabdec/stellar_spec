@@ -10,7 +10,7 @@
 
 ## 从哪里找光谱？
 
-第一次下载？跟着[太阳钠双线练习](../basics/README.md)画一条观测光谱。同页的波段表列出了从 X 射线到厘米波的常用仪器与数据入口。想对照模型，直接下载[同一波段的一对太阳光谱](benchmarks.md)。
+第一次下载？跟着[太阳钠双线练习](../basics/README.md#练习一辨认太阳钠双线)画一条观测光谱。同页的波段表列出了从 X 射线到厘米波的常用仪器与数据入口。想对照模型，直接下载[同一波段的一对太阳光谱](benchmarks.md)。
 
 - **基准星**（benchmark stars）：[Gaia FGK Benchmark Stars](https://www.blancocuaresma.com/s/benchmarkstars) 提供观测光谱、合成光谱和参考参数。初次练习可以选同一颗星、同一波段，先检查两份光谱的分辨率和波长标度。
 - **巡天数据**（spectroscopic surveys）：[GALAH](https://www.galah-survey.org/)、[APOGEE](https://www.sdss4.org/surveys/apogee-2/) 和 [LAMOST](https://www.lamost.org/) 各有不同的波段、分辨率和数据产品。使用时记下数据发布版本和质量标记。
@@ -29,7 +29,7 @@
 
 ## 选软件之前
 
-做[三个入门练习](../tutorials/README.md)只需电子表格。准备测丰度时，先读[分析软件与合成程序的区别](software.md)。想复现不同程序之间的差异，可按[对照实验](../tutorials/README.md#对照实验)逐步检查。
+做[三个入门练习](../tutorials/README.md#入门练习)只需电子表格。准备测丰度时，先读[分析软件与合成程序的区别](software.md)。想复现不同程序之间的差异，可按[对照实验](../tutorials/README.md#对照实验)逐步检查。
 
 ## 处理一批光谱时，哪些步骤可以复用？
 

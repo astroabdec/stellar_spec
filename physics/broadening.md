@@ -1,6 +1,6 @@
 # 谱线展宽
 
-即使能把望远镜和恒星之间的相对运动完全扣掉，谱线仍有宽度。同一跃迁的吸收或发射信号在波长上铺开，叫**谱线展宽**（line broadening）。要判断宽度从哪里来，先看[线心和线翼](../basics/identification.md)。
+即使能把望远镜和恒星之间的相对运动完全扣掉，谱线仍有宽度。同一跃迁的吸收或发射信号在波长上铺开，叫**谱线展宽**（spectral line broadening，常简写为 line broadening）。要判断宽度从哪里来，先看[线心和线翼](../basics/identification.md)。
 
 | 机制 | 在轮廓上找什么？ | 怎样交叉检查？ |
 | --- | --- | --- |
@@ -23,7 +23,7 @@
 
 ### 窗口太窄会漏掉多少吸收？
 
-把 HARPS 的同一次太阳观测降到分辨本领 42 000，Fe I 615.162 nm 的线深从 0.309 降至 0.228，减少约 26%。用[练习二的梯形法](../tutorials/README.md)分别量两次，先只取线心附近的 21 个点，再扩到 61 个点：
+把 HARPS 的同一次太阳观测降到分辨本领 42 000，Fe I 615.162 nm 的线深从 0.309 降至 0.228，减少约 26%。用[练习二的梯形法](../tutorials/README.md#换成太阳光谱)分别量两次，先只取线心附近的 21 个点，再扩到 61 个点：
 
 | 积分窗口（nm，含两端） | 原分辨率的等效宽度（mÅ） | 降低分辨率后的等效宽度（mÅ） |
 | --- | ---: | ---: |
@@ -59,7 +59,7 @@ $\displaystyle G(v)=\frac{1}{\sqrt{2\pi}\sigma}\exp\left(-\frac{v^2}{2\sigma^2}\
 
 $\displaystyle L(v)=\frac{\gamma}{\pi(v^2+\gamma^2)},\qquad V(v)=\int_{-\infty}^\infty G(u)L(v-u)\ \mathrm du .$
 
-右式把各群粒子的洛伦兹轮廓按视向速度 $u$ 平移，再按速度分布加权求和。这种运算叫卷积，得到的 $V$ 叫**沃伊特轮廓**（Voigt profile）。
+右式把各群粒子的洛伦兹轮廓按视向速度 $u$ 平移，再按速度分布加权求和。这种运算叫卷积，得到的 $V$ 叫**沃伊特轮廓**（Voigt profile），也译作福格特轮廓。
 
 <p align="center">
   <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/VoigtPDF.svg/500px-VoigtPDF.svg.png" alt="四条面积相同的轮廓曲线，品红色高斯轮廓远翼下降最快，红色洛伦兹轮廓的远翼最强" width="430"><br>

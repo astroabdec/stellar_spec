@@ -24,7 +24,7 @@ $$
 +(T\star\epsilon)(s).
 $$
 
-方括号内是模板与自身的相关，称为**自相关**。于是
+方括号内是模板与自身的相关，称为**自相关**（autocorrelation）。于是
 
 $$
 T\star F=(T\star T)*B+T\star\epsilon.

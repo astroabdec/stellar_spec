@@ -2,7 +2,7 @@
 
 两颗星的铁氢比相同，为什么其中一颗的 Fe I 线弱得多？要算出有多少铁原子能吸收这个波长的光，先求出中性铁所占的比例，再看其中有多少处在这条跃迁的下能级。
 
-中性铁原子（Fe I）失去一个电子，变成一价铁离子（Fe II），这叫**电离**（ionization）。如果电子跃迁到较高能级，依然束缚在原子里，就发生了**激发**（excitation）。每个能级上有多少粒子，称为该能级的**布居**（population）。
+中性铁原子（Fe I）失去一个电子，变成一价铁离子（Fe II），这叫**电离**（ionization）。如果电子跃迁到较高能级，依然束缚在原子里，就发生了**激发**（excitation）。某个能级上的粒子数称为**能级布居**（level population）。
 
 <p align="center">
   <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Energy-Level_Diagrams_for_Hydrogen.png/960px-Energy-Level_Diagrams_for_Hydrogen.png" alt="氢原子的能级和跃迁，右图中指向同一能级的一组向下箭头对应一个发射线系" width="720"><br>
@@ -15,7 +15,7 @@
 
 [局部热动平衡](lte.md)（local thermodynamic equilibrium，LTE）中的“局部”指逐层用当地的温度和电子密度计算布居。不同层的温度可以不同。热运动的粒子碰撞时能把原子激发到高能级，也能使它退回低能级。若这些碰撞比辐射过程更快地恢复平衡，各能级的布居就接近当地的热平衡值。
 
-在 LTE 下，同一电离级内两个能级的粒子数密度之比为
+在 LTE 下，**玻尔兹曼分布**（Boltzmann distribution）给出同一电离级内两个能级的粒子数密度之比：
 
 $$
 \frac{n_2}{n_1}=\frac{g_2}{g_1}
@@ -28,12 +28,12 @@ $n$ 是单位体积内的粒子数， $g$ 是能级的统计权重，即同一�
 
 ## 相邻电离级之间：萨哈方程
 
-在局部热动平衡（LTE）下，萨哈方程给出相邻电离级的比例。固定温度时，Fe II 与 Fe I 的数密度之比和电子数密度成反比。电子越多，离子俘获电子而复合的机会越多。固定电子密度时，在太阳光球的典型条件附近，升温会提高这个电离比。
+在局部热动平衡（LTE）下，**萨哈方程**（Saha equation）给出相邻电离级的比例。固定温度时，Fe II 与 Fe I 的数密度之比和电子数密度成反比。电子越多，离子俘获电子而复合的机会越多。固定电子密度时，在太阳光球的典型条件附近，升温会提高这个电离比。
 
 <details>
 <summary>给定总铁丰度，怎样算出下能级上有多少铁？</summary>
 
-同一电离级 $r$ 内，各能级的相对权重为 $g_i\exp(-\frac{E_i}{kT})$，其中 $E_i$ 从该级最低能量的基态算起。把权重加起来叫**配分函数** $U_r$。用每项除以总和，就把相对权重换成了比例：
+同一电离级 $r$ 内，各能级的相对权重为 $g_i\exp(-\frac{E_i}{kT})$，其中 $E_i$ 从该级最低能量的基态算起。把权重加起来叫**配分函数**（partition function） $U_r$。用每项除以总和，就把相对权重换成了比例：
 
 $\displaystyle U_r(T)=\sum_i g_i\exp\left(-\frac{E_i}{kT}\right),\qquad n_{r,i}=n_r\frac{g_i}{U_r}\exp\left(-\frac{E_i}{kT}\right).$
 

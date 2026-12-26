@@ -1,6 +1,6 @@
 # 从线强到丰度
 
-把[连续谱归一化](../basics/continuum.md)到 1，沿波长积分线深，就得到[等效宽度](equivalent_width.md)（EW）。这里用等效宽度衡量线强，而不是线深：线变宽时，即使线心变浅，面积仍可能不变。同一条太阳铁线在[降低分辨率](../basics/resolution.md)后，最低点的归一化流量从 0.691 升到 0.772；吸收明显变浅，等效宽度却只从 48.0 mÅ 变到 48.1 mÅ。
+把[连续谱归一化](../basics/continuum.md)到 1，沿波长积分线深，就得到[等效宽度](equivalent_width.md)（equivalent width，EW）。这里用等效宽度衡量线强，而不是线深：线变宽时，即使线心变浅，面积仍可能不变。同一条太阳铁线在[降低分辨率](../basics/resolution.md)后，最低点的归一化流量从 0.691 升到 0.772；吸收明显变浅，等效宽度却只从 48.0 mÅ 变到 48.1 mÅ。
 
 假如另一颗星的同一条 Fe I 线只有 24 mÅ，能直接说它的铁氢比只有太阳的一半吗？这取决于谱线是否饱和，也取决于两颗星的大气条件。
 
@@ -42,7 +42,7 @@ Fe I 表示中性铁。已经失去一个电子的 Fe II 离子不会参与这�
 <details>
 <summary>生长曲线为什么有三段？</summary>
 
-沿用[模拟铁线](../tutorials/synthetic.md)的简化气层：只有吸收，背景归一化到 1。设 $N_l$ 是沿光路每单位面积处于下能级的粒子数（柱密度）， $s_\lambda$ 是单个粒子的吸收截面。光学深度 $\tau_\lambda=N_l s_\lambda$，于是
+沿用[模拟铁线](../tutorials/synthetic.md)的简化气层：只有吸收，背景归一化到 1。设 $N_l$ 是沿光路每单位面积处于下能级的粒子数，即下能级的**柱密度**（column density）， $s_\lambda$ 是单个粒子的吸收截面。光学深度 $\tau_\lambda=N_l s_\lambda$，于是
 
 $\displaystyle W_\lambda=\int[1-\exp(-N_l s_\lambda)]\ \mathrm d\lambda .$
 

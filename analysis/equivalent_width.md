@@ -2,7 +2,7 @@
 
 一条吸收线又深又窄，另一条又浅又宽。哪条线更强？先把各自的连续谱归一化到 1，再比较两个凹口的面积。
 
-把凹口换成一个深度为 1、面积相等的矩形。这个矩形沿波长轴的宽度，就是谱线的**等效宽度**（equivalent width，EW）。
+把凹口换成一个深度为 1、面积相等的矩形。这个矩形沿波长轴的宽度，就是谱线的**等效宽度**（equivalent width，EW），也称等值宽度。
 
 <p align="center">
   <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Definition_of_equivalent_width.jpg/500px-Definition_of_equivalent_width.jpg" alt="等效宽度示意图，红色吸收线与连续谱之间的面积等于斜线矩形的面积" width="430"><br>
@@ -36,11 +36,11 @@ W_\lambda = \frac{1}{2} \times 0.04\ \mathrm{nm} \times 0.20
 = 0.004\ \mathrm{nm}.
 $$
 
-把三角形的底宽加倍、深度减半，面积不变，等效宽度仍是 40 mÅ。在一半深度处量得的宽度叫作半高全宽（full width at half maximum，FWHM）。它倒是从 0.02 nm 翻到了 0.04 nm。
+把三角形的底宽加倍、深度减半，面积不变，等效宽度仍是 40 mÅ。在一半深度处量得的宽度叫作**半高全宽**（full width at half-maximum，FWHM，又称半峰全宽）。它倒是从 0.02 nm 翻到了 0.04 nm。
 
 换一台分辨率较低的仪器观测，也可能看到更宽、更浅的吸收线。假设这条线附近的连续谱平坦，没有其他谱线混入，仪器展宽又可以用积分为 1 的卷积核描述。只要积分时把展宽后的线翼也算全，等效宽度就不变。
 
-[动手算一算：五个采样点的等效宽度](../tutorials/README.md)
+[动手算一算：五个采样点的等效宽度](../tutorials/README.md#先用五个点算面积)
 
 ## 实测时容易漏掉什么？
 

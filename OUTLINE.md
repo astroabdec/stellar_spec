@@ -5,7 +5,7 @@
 | 手头的问题 | 相关词条和练习 |
 | --- | --- |
 | 怎样从一份太阳光谱画出两条钠线？ | [用五个点读懂坐标](basics/first_steps.md) · [下载数据并画图](basics/README.md#练习一辨认太阳钠双线) · [读懂纵轴](basics/spectrum.md) |
-| 一条吸收线有多强？ | [用五个点算面积](tutorials/README.md) · [比较两种分辨率](basics/resolution.md) |
+| 一条吸收线有多强？ | [用五个点算面积](tutorials/README.md#先用五个点算面积) · [比较两种分辨率](basics/resolution.md) |
 | 观测文件里的波长和流量能直接用吗？ | [文件格式](basics/files.md) · [分析前的检查](analysis/README.md) |
 | 论文里的符号和缩写是什么意思？ | [中英术语表](glossary.md) · [恒星参数表](parameters/README.md) |
 
@@ -17,7 +17,7 @@
 
 太阳光谱里，两条钠线相隔约 0.6 nm。知道其中一条的位置，就能用实验室测得的间距[预测另一条的位置](basics/identification.md)。这对暗线很醒目，线翼却延伸得很远，量面积时很难判断该在哪里停。
 
-[第二个练习](tutorials/README.md)换用一条边界较清楚的铁线。从线深换成面积，能减小仪器展宽的影响。可即使两颗星的铁氢比相同，温度也能改变吸收面积。[两条模拟铁线](tutorials/synthetic.md)展示了怎样利用不同的激发能区分温度和丰度的影响。
+[练习二](tutorials/README.md#练习二量一条吸收线)换用一条边界较清楚的铁线。从线深换成面积，能减小仪器展宽的影响。可即使两颗星的铁氢比相同，温度也能改变吸收面积。[练习三](tutorials/synthetic.md)用两条激发能不同的模拟铁线区分温度和丰度的影响。
 
 先用[激发与电离](physics/populations.md)解释哪些铁原子能吸收，再看[生长曲线](analysis/abundance.md)在哪一段接近正比。报告结果前，要核对[太阳丰度零点](parameters/elemental_abundances.md)和[不确定度](analysis/uncertainties.md)。
 
@@ -92,8 +92,8 @@
 
 | 练习 | 怎么做？ | 怎么核对？ |
 | --- | --- | --- |
-| 1. [找太阳钠双线](basics/README.md) | 用 HARPS 观测，选 `waveobs` 和 `flux`，画局部光谱 | 在图上标明坐标、单位和双线位置。谱线过于密集时，缩小横轴范围 |
-| 2. [量一条吸收线](tutorials/README.md) | 先算五点模拟线，再缩窄窗口，最后换一条太阳铁线 | 列表记录窗口、连续谱和等效宽度。40 mÅ 只对应完整的模拟线 |
+| 1. [辨认太阳钠双线](basics/README.md#练习一辨认太阳钠双线) | 从 HARPS 太阳光谱中选出 `waveobs` 和 `flux` 两列，画局部光谱 | 在图上标明坐标、单位和双线位置。谱线过于密集时，缩小横轴范围 |
+| 2. [量一条吸收线](tutorials/README.md#练习二量一条吸收线) | 先算五点模拟线，再缩窄窗口，最后换一条太阳铁线 | 列表记录窗口、连续谱和等效宽度。40 mÅ 只对应完整的模拟线 |
 | 3. [哪颗星的铁丰度更高？](tutorials/synthetic.md) | 比较两条模拟铁线，分别改变铁丰度和激发温度 | 比较两幅图中三条模拟谱的线深排序 |
 
 前两项练习共用一份太阳光谱：先认钠双线，再量 Fe I 615.1618 nm 附近的吸收面积。做第三项练习前，可以先用[弱线近似](analysis/abundance.md)预测铁丰度翻倍时等效宽度会怎样变化。

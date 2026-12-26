@@ -31,7 +31,7 @@
 
 - Blanco-Cuaresma et al. (2014b). [*The Gaia FGK benchmark stars: High resolution spectral library*](https://doi.org/10.1051/0004-6361/201323153). A&A, 566, A98. 光谱库的建立、分辨率匹配与重采样。
 - Casamiquela et al. (2026). [*Gaia FGK benchmark stars: Spectral library and abundances of α and Fe-peak elements of the third version*](https://doi.org/10.1051/0004-6361/202555211). A&A, 705, A167. 第三版光谱库和元素丰度。
-- Scott et al. (2015). [*The elemental composition of the Sun. II. The iron group elements Sc to Ni*](https://doi.org/10.1051/0004-6361/201424110). A&A, 573, A26. [练习二](tutorials/README.md)所用的 Fe I 615.1618 nm 跃迁。
+- Scott et al. (2015). [*The elemental composition of the Sun. II. The iron group elements Sc to Ni*](https://doi.org/10.1051/0004-6361/201424110). A&A, 573, A26. [练习二](tutorials/README.md#练习二量一条吸收线)所用的 Fe I 615.1618 nm 跃迁。
 
 ### 太阳光谱图集与波长校准
 

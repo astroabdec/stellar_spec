@@ -7,7 +7,7 @@
 | [原分辨率 RmaxNorm](https://www.blancocuaresma.com/s/repository/gaia_benchmark_stars_library/2025/all/Sun_HARPS_1_RmaxNorm.txt.gz) | 0.691 | 48.0 mÅ |
 | [降至 R42KNorm](https://www.blancocuaresma.com/s/repository/gaia_benchmark_stars_library/2025/all/Sun_HARPS_1_R42KNorm.txt.gz) | 0.772 | 48.1 mÅ |
 
-两份文件都按[同一窗口、同一算法](../tutorials/README.md)积分。第二条线变浅了，面积却几乎没变。两份光谱来自同一次曝光，差别出在光谱库对数据的处理上。
+两份文件都按[同一窗口、同一算法](../tutorials/README.md#换成太阳光谱)积分。第二条线变浅了，面积却几乎没变。两份光谱来自同一次曝光，差别出在光谱库对数据的处理上。
 
 <p align="center">
   <img src="../assets/figures/resolution_fe_line.png" alt="太阳 Fe I 615.162 nm 吸收线在两个分辨率版本中的对比：原分辨率最低流量 0.691，R=42,000 版本最低流量 0.772，等效宽度分别为 48.0 和 48.1 mÅ" width="760"><br>
@@ -24,7 +24,7 @@ $$
 R=\frac{\lambda}{\Delta\lambda},\qquad \Delta v \simeq \frac{c}{R}.
 $$
 
-分辨本领 $R$ 是波长与仪器线宽之比。按[低速多普勒关系](../parameters/radial_velocity.md)，把相对线宽 $\Delta\lambda\,\lambda^{-1}=R^{-1}$ 乘以光速 $c$，就得到速度宽度 $\Delta v$。在 615 nm 处， $R=42\ 000$ 对应约 0.0146 nm，折合 $7.1\ \mathrm{km\ s^{-1}}$。相隔 0.005 nm 的两条窄线很容易混在一起。能否看出两个谷底，还取决于线强比、线形和噪声。
+**分辨本领**（resolving power） $R$ 是波长与仪器线宽之比。读到“谱分辨率”（spectral resolution）时，先看给的是无量纲的 $R$，还是有波长单位的 $\Delta\lambda$。在同一波长处， $R$ 越大， $\Delta\lambda$ 越小。按[低速多普勒关系](../parameters/radial_velocity.md)，把相对线宽 $\Delta\lambda\,\lambda^{-1}=R^{-1}$ 乘以光速 $c$，就得到速度宽度 $\Delta v$。在 615 nm 处， $R=42\ 000$ 对应约 0.0146 nm，折合 $7.1\ \mathrm{km\ s^{-1}}$。相隔 0.005 nm 的两条窄线很容易混在一起。能否看出两个谷底，还取决于线强比、线形和噪声。
 
 <details>
 <summary>怎样把两份光谱调到相同分辨率？</summary>
@@ -45,7 +45,7 @@ $\displaystyle W_{\mathrm{add}}=c\sqrt{R_2^{-2}-R_1^{-2}}.$
 
 ## 如何区分弱吸收线与噪声？
 
-**信噪比**（S/N）是信号与噪声标准差之比。连续谱归一化后，在流量约为 1 处，若单点标准差为 0.01，单点 S/N 约为 100。一个低了 2% 的点只偏离约两倍标准差。先看相邻点能否勾出合理的线形，再查另一份曝光。
+**信噪比**（signal-to-noise ratio，S/N，也写作 SNR）是信号与噪声标准差之比。连续谱归一化后，在流量约为 1 处，若单点标准差为 0.01，单点 S/N 约为 100。一个低了 2% 的点只偏离约两倍标准差。先看相邻点能否勾出合理的线形，再查另一份曝光。
 
 同一份光谱的 S/N 随波段而变，按像素和按分辨单元计算的结果也不同。只有各点噪声独立、方差相近，且信号水平大致相同时，合并 $n$ 个点才大致带来 $\sqrt n$ 倍的提升。经过平滑或重采样的点往往彼此相关。
 

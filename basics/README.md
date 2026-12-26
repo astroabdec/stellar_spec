@@ -57,7 +57,9 @@
 
 这份文件已经归一化，无需再按最高点缩放。估计背景的方法见[连续谱与归一化](continuum.md)。
 
-[只凭两个凹口的位置，能认出钠吗？](identification.md)
+用[两条线的间距](identification.md)核对钠双线的位置。现在你会量线深了。如果一条线深而窄，另一条浅而宽，怎样比较它们吸收了多少光？
+
+下一步：[练习二：量一条吸收线](../tutorials/README.md#练习二量一条吸收线)
 
 <details>
 <summary>下载页上有好几个版本，怎么选？</summary>
@@ -89,7 +91,7 @@
 > [!NOTE]
 > 第一次下载，优先找已归算的一维光谱（reduced 1D spectrum）。原始二维曝光（raw exposure）还需要[提取光谱并做波长定标](../analysis/README.md)。
 
-完成钠双线练习后，先[用两条线的间距核对元素](identification.md)，再去[解释亮线和暗线](../physics/transfer.md)。下面的仪器表供查找其他波段的数据时使用。
+想知道同一层气体为什么有时显亮、有时显暗，见[吸收、发射与辐射转移](../physics/transfer.md)。要查找其他波段的数据，可以用下面的仪器表。
 
 ## 选哪个波段？
 
