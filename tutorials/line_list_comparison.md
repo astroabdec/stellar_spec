@@ -7,7 +7,8 @@
 ## 先认准同一条跃迁
 
 以太阳 Fe I 615.1618 nm 为例。
-在 [VALD](https://www.astro.uu.se/valdwiki/) 提取目标波段，到 [NIST ASD](https://www.nist.gov/pml/atomic-spectra-database) 核对能级。
+在[维也纳原子线数据库（Vienna Atomic Line Database，VALD）](https://www.astro.uu.se/valdwiki/)提取目标波段，
+到[原子光谱数据库（NIST Atomic Spectra Database，NIST ASD）](https://www.nist.gov/pml/atomic-spectra-database)核对能级。
 记下电离级、上下能级、波长标度和振子强度的文献来源。
 若两处引用同一测量，保留这一条记录即可。
 可另查 [Gaia-ESO 的评估](https://doi.org/10.1051/0004-6361/201936291)。

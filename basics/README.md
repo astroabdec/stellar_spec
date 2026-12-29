@@ -162,19 +162,24 @@ CO 是一氧化碳分子，H 和 K 是两个近红外波段的名称。
 | 紫外 UV | 比较 Si IV 双线的吸收轮廓 | HST/STIS | [MAST](https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html) |
 | 可见光 Visible | 用谱线位移测视向速度 | HARPS | [ESO](https://archive.eso.org/scienceportal/home) |
 | 可见光 Visible | 用铁线测丰度 | VLT/UVES | [ESO](https://archive.eso.org/scienceportal/home) |
+| 可见光 Visible | 查看织女星的 Hα 吸收线 | CFHT/ESPaDOnS | [CADC](https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/en/cfht/) |
 | 可见光 Visible | 用巴耳末线翼约束温度或表面重力 | LAMOST | [LAMOST DR10](https://www.lamost.org/dr10/) |
 | 近红外 NIR | 用 H 波段金属线研究受尘埃遮挡的恒星 | APOGEE | [SDSS DR17](https://www.sdss4.org/dr17/irspec/spectro_data/) |
 | 近红外 NIR | 测量冷星 K 波段的 CO 分子带 | VLT/CRIRES+ | [ESO](https://archive.eso.org/scienceportal/home) |
 | 中红外 MIR              | 从约 10 μm 处的硅酸盐特征研究星周尘埃                              | JWST/MIRI（MRS 模式）         | [MAST](https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html)                                            |
+| 中红外 MIR | 查看 10 μm 附近的宽谱带 | Spitzer/IRS | [IRSA](https://irsa.ipac.caltech.edu/data/SPITZER/Enhanced/IRS/overview.html) |
 | 毫米及亚毫米波 mm/submm | 从 CO 转动谱线的轮廓估计星周包层的膨胀速度 | 阿塔卡马大型毫米波/亚毫米波阵列（ALMA） | [ALMA Science Archive](https://almascience.eso.org/aq/) |
 | 厘米波 cm | 用水脉泽（water maser）谱线追踪星周气体的运动 | 欧洲甚长基线干涉测量网（EVN） | [EVN Data Archive](https://archive.jive.eu/scripts/portal.php)，提供干涉测量数据，需进一步处理 |
+
+已有目标名或坐标？
+跟着[织女星和红外光谱练习](../resources/archives.md)查找历史观测，选出能画谱线的文件。
 
 <details>
 <summary>搜到目标后，优先下载哪种产品？</summary>
 
 - **HST/COS**：在 MAST 中找一维提取光谱，常见文件名以 `_x1d.fits` 结尾。
 - **HST/STIS**：在 MAST 中选 `STIS`，查找 `_x1d.fits` 一维光谱。
-- **APOGEE DR17**：`apStar` 是合并光谱；想直接比较归一化观测光谱和最佳拟合模型，选 `aspcapStar`。
+- **APOGEE DR17**：`apStar` 包含叠加光谱（co-added spectrum）；想直接比较归一化观测光谱和最佳拟合模型，选 `aspcapStar`。
   `allStar` 是参数星表。
 - **JWST/MIRI**：MRS 模式的光谱立方体（spectral cube）有两个空间维和一个光谱维。
   先选定天区，再提取那里的光谱。

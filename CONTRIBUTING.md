@@ -120,6 +120,11 @@
 读者应能从原始文件复算至少一个数值。
 比如[太阳钠双线练习](basics/README.md#练习一辨认太阳钠双线)给出文件和列名，[线深算例](basics/continuum.md#回到太阳光谱)接着用最低流量计算 $1-0.108=0.892$。
 
+使用观测档案时，写明档案入口、仪器、观测编号和实际使用的文件名。
+同一次曝光可能有多份产品，同一份文件也可能有多组波长和强度。
+像[织女星练习](resources/archives.md#12-行数据画哪几行)那样，指出作图用的行或列、筛选范围和可供核对的读数。
+涉及空气与真空波长换算时，注明[折射率公式](analysis/frames.md#空气波长还是真空波长)、适用条件和换算方向。
+
 ### 设计对照实验
 
 以[比较三种连续谱处理方法](tutorials/normalization.md)为例：
@@ -172,10 +177,11 @@
 ### 中英文术语怎么核对？
 
 - **查英文全称。**
-  在国家天文科学数据中心（NADC）的[天文学名词](https://nadc.china-vo.org/astrodict/)中检索英文全称，按学科语境选取审定译名。
+  在国家天文科学数据中心（National Astronomical Data Center，NADC）的[天文学名词](https://nadc.china-vo.org/astrodict/)中检索英文全称，按学科语境选取审定译名。
 - **核对正文和术语表。**
   两处统一使用审定译名。
-  在[中英术语表](glossary.md)中按英文全称排序，列出缩写、中文译名与定义页。
+  [中英术语表](glossary.md)的概念词条按英文全称排序，列出缩写、中文译名与定义页。
+  望远镜、仪器、巡天、机构和档案按类别收入[数据页面的缩写表](glossary.md#在数据页面遇到缩写)，分列标记、英文名称、中文与说明。
 - **注明其他来源。**
   仪器名、算法名或新词查不到对应义项时，引用官方说明或原始论文。
   自行翻译的名称不得标作审定译名。
@@ -198,10 +204,13 @@
 | `**线深**（line depth）` | **线深**（line depth） |
 | `**分辨本领**（resolving power）` | **分辨本领**（resolving power） |
 | `**信噪比**（signal-to-noise ratio，S/N，也写作 SNR）` | **信噪比**（signal-to-noise ratio，S/N，也写作 SNR） |
+| `**美国国家标准与技术研究院**（National Institute of Standards and Technology，NIST）` | **美国国家标准与技术研究院**（National Institute of Standards and Technology，NIST） |
 
 </div>
 
 后文用中文或缩写即可。
+表格已分列中英文名称时，可将缩写单列，或放在中文名后的括号里。
+机构与它发布的数据库分别列名，例如 NIST 是机构，NIST ASD 是该机构的原子光谱数据库（Atomic Spectra Database）。
 其他词条提到已定义的概念时，链接到定义页，例如[分辨本领](basics/resolution.md)。
 
 ### 术语与数值写法示例
@@ -281,7 +290,8 @@ $$
 
 ### 表格与插图
 
-表头写明单位，文字左对齐，数值右对齐。
+表头直接点明列的内容，例如[速度参考系对照表](analysis/frames.md#谁在运动)用“速度参考系”和“英文名称”对应中英文两列。
+有量纲的数值在表头写明单位，文字左对齐，数值右对齐。
 表格比正文窄时，将整张表居中，保留各列的对齐方式。
 在表格与上下两行 `<div>` 标签之间各留一行空白。
 下面的模拟读数来自[连续谱与归一化](basics/continuum.md)。
@@ -374,15 +384,21 @@ $\displaystyle \ell=-\frac N2\ln(2\pi\sigma^2)-\frac{Q}{2\sigma^2}.$
 同一作者或作者组同年发表多篇论文时，按见刊先后在年份后加小写字母。
 正文沿用[延伸阅读](references.md)中的标记，例如 Blanco-Cuaresma et al. (2014a) 与 Blanco-Cuaresma et al. (2014b)。
 
-**文献表格式**
+**延伸阅读的条目格式**
+
+[延伸阅读](references.md)按读者要查的问题组织。
+每条先用中文点明主题，再用全角冒号引出书目信息，保留出版物原题。
+需要定位到某张表或某个算法时，把编号放在主题后面。
 
 ```markdown
-- 作者 (年份). [*论文原题*](DOI 链接). 期刊, 卷, 页码或文章号.
+- 中文主题：作者. [*书名*](出版社或 DOI 链接).
+- 中文主题：作者 (年份). [*论文原题*](DOI 链接). 期刊, 卷, 页码或文章号.
 ```
 
 **实例**
 
-- Xu et al. (2019). [*Modeling the Echelle Spectra Continuum with Alpha Shapes and Local Regression Fitting*](https://doi.org/10.3847/1538-3881/ab1b47). AJ, 157, 243.
+- 谱线轮廓、展宽与生长曲线：David F. Gray. [*The Observation and Analysis of Stellar Photospheres*](https://doi.org/10.1017/9781009082136).
+- [AFS 连续谱拟合算法](analysis/afs.md)的两次局部拟合与选点过程（算法 1、图 2）：Xu et al. (2019). [*Modeling the Echelle Spectra Continuum with Alpha Shapes and Local Regression Fitting*](https://doi.org/10.3847/1538-3881/ab1b47). AJ, 157, 243.
 
 ### 页末导航
 

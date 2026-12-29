@@ -14,6 +14,7 @@ done
 ```
 
 On first use, the scripts download HARPS, NARVAL and synthetic solar spectra from the Gaia FGK Benchmark Stars library.
+`make_archives.py` also requires Astropy and retrieves the [two archive examples](../../resources/archives.md) from CADC and IRSA.
 The default cache is `~/.cache/stellar_spec_figures`.
 Set `STELLAR_SPEC_FIGURE_CACHE` to use another directory.
 The spectra are not stored in this repository.
@@ -21,6 +22,7 @@ The synthetic Fe I exercise reads `tutorials/iron_demo.csv` directly.
 
 | Script | Output | Notes |
 | --- | --- | --- |
+| `make_archives.py` | `archive_vega.png`, `archive_irs.png` | First overlapping Hα order in CFHT 1116778i and quality flags in Spitzer AOR 7459328 |
 | `make_profile_comparison.py` | `profile_comparison.png` | Fe I profiles and residuals; prints minimum, FWHM and EW for three sources (NumPy ≥ 2.0) |
 | `make_afs_classic.py` | `afs_classic_profiles.png` | pyAFS classic continuum and Na I / Fe I line profiles |
 | `make_na_doublet.py` | `na_doublet.png` | sodium D doublet, 588.7–589.9 nm |

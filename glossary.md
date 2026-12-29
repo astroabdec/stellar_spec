@@ -158,45 +158,57 @@ $\propto$ 表示成正比， $\simeq$ 表示近似相等。
 
 <div align="center">
 
-| 标记 | 怎样读？ |
-| --- | --- |
-| [VLT](https://www.eso.org/public/teles-instr/paranal-observatory/vlt/) | 甚大望远镜 |
-| [LAMOST](https://www.lamost.org/) | 郭守敬望远镜 |
-| [Chandra](https://chandra.harvard.edu/) | 钱德拉 X 射线天文台 |
-| [XMM-Newton](https://www.cosmos.esa.int/web/xmm-newton) | 牛顿 X 射线多镜面卫星 |
-| [HST](https://science.nasa.gov/mission/hubble/) | 哈勃空间望远镜 |
-| [JWST](https://science.nasa.gov/mission/webb/) | 詹姆斯·韦布空间望远镜 |
-| [ALMA](https://www.almaobservatory.org/en/home/) | 阿塔卡马大型毫米波/亚毫米波阵列，由多台天线联合观测 |
-| [VLA](https://aui.edu/vla/) | 甚大阵列，由多台射电天线联合观测 |
-| [EVN](https://www.evlbi.org/) | 欧洲甚长基线干涉测量网 |
+| 标记 | 英文名称 | 中文与说明 |
+| --- | --- | --- |
+| [CFHT](https://www.cfht.hawaii.edu/) | Canada-France-Hawaii Telescope | 加拿大–法国–夏威夷望远镜，简称加法夏望远镜 |
+| [VLT](https://www.eso.org/public/teles-instr/paranal-observatory/vlt/) | Very Large Telescope | 甚大望远镜 |
+| [LAMOST](https://www.lamost.org/) | Large Sky Area Multi-Object Fiber Spectroscopic Telescope | 大天区面积多目标光纤光谱天文望远镜，又名郭守敬望远镜 |
+| [Chandra](https://chandra.harvard.edu/) | Chandra X-ray Observatory | 钱德拉 X 射线天文台 |
+| [XMM-Newton](https://www.cosmos.esa.int/web/xmm-newton) | X-ray Multi-Mirror Mission – Newton | 牛顿 X 射线多镜面卫星 |
+| [HST](https://science.nasa.gov/mission/hubble/) | Hubble Space Telescope | 哈勃空间望远镜 |
+| [JWST](https://science.nasa.gov/mission/webb/) | James Webb Space Telescope | 詹姆斯·韦布空间望远镜 |
+| [Spitzer](https://irsa.ipac.caltech.edu/Missions/spitzer.html) | Spitzer Space Telescope | 斯皮策空间望远镜 |
+| [Gaia](https://gea.esac.esa.int/archive/) | Gaia | 盖亚天体测量卫星 |
+| [ALMA](https://www.almaobservatory.org/en/home/) | Atacama Large Millimeter/submillimeter Array | 阿塔卡马大型毫米波/亚毫米波阵列，由多台天线联合观测 |
+| [VLA](https://aui.edu/vla/) | Karl G. Jansky Very Large Array | 卡尔·央斯基甚大阵列，由多台射电天线联合观测 |
+| [EVN](https://www.evlbi.org/) | European VLBI Network | 欧洲甚长基线干涉测量网 |
 
 </div>
 
 ### 仪器与观测模式
 
-| 标记 | 怎样读？ |
-| --- | --- |
-| [HARPS](https://www.eso.org/sci/facilities/lasilla/instruments/harps.html) | 安装在拉西拉天文台 3.6 米望远镜上的高分辨率可见光光谱仪。本项目的[太阳钠双线练习](basics/README.md#练习一辨认太阳钠双线)使用它观测的太阳光谱。 |
-| [UVES](https://www.eso.org/sci/facilities/paranal/instruments/uves.html) | 装在 VLT 上的紫外和可见光高分辨率光谱仪 |
-| [CRIRES+](https://www.eso.org/sci/facilities/paranal/instruments/crires.html) | 装在 VLT 上的高分辨率近红外光谱仪 |
-| [HETG](https://cxc.harvard.edu/proposer/POG/html/chap8.html) | Chandra 的高能透射光栅 |
-| [RGS](https://xmm-tools.cosmos.esa.int/external/xmm_user_support/documentation/uhb/rgs.html) | XMM-Newton 的反射光栅光谱仪 |
-| [COS](https://www.stsci.edu/hst/instrumentation/cos) | HST 的宇宙起源光谱仪 |
-| [STIS](https://www.stsci.edu/hst/instrumentation/stis) | HST 的空间望远镜成像光谱仪 |
-| [MIRI](https://jwst-docs.stsci.edu/jwst-mid-infrared-instrument) | JWST 的中红外仪器 |
-| [MRS（JWST）](https://jwst-docs.stsci.edu/jwst-mid-infrared-instrument/miri-observing-modes/miri-medium-resolution-spectroscopy) | MIRI 的中分辨率光谱模式 |
+| 标记 | 英文名称 | 中文与说明 |
+| --- | --- | --- |
+| [ESPaDOnS](resources/archives.md) | Echelle SpectroPolarimetric Device for the Observation of Stars | CFHT 的恒星阶梯光栅光谱偏振仪 |
+| [IRS](https://irsa.ipac.caltech.edu/data/SPITZER/Enhanced/IRS/overview.html) | Infrared Spectrograph | 斯皮策空间望远镜的红外光谱仪 |
+| [HARPS](https://www.eso.org/sci/facilities/lasilla/instruments/harps.html) | High Accuracy Radial velocity Planet Searcher | 高精度视向速度行星搜寻器，安装在拉西拉天文台 3.6 米望远镜上。[太阳钠双线练习](basics/README.md#练习一辨认太阳钠双线)使用它观测的太阳光谱。 |
+| [UVES](https://www.eso.org/sci/facilities/paranal/instruments/uves.html) | Ultraviolet and Visual Echelle Spectrograph | VLT 的紫外和可见光阶梯光栅光谱仪 |
+| [ESPRESSO](https://www.eso.org/sci/facilities/paranal/instruments/espresso.html) | Echelle Spectrograph for Rocky Exoplanets and Stable Spectroscopic Observations | 用于岩质系外行星研究和高稳定性观测的阶梯光栅光谱仪 |
+| [CRIRES+](https://www.eso.org/sci/facilities/paranal/instruments/crires.html) | CRyogenic high-resolution InfraRed Echelle Spectrograph | VLT 的低温高分辨率红外阶梯光栅光谱仪升级版 |
+| [HIRES](https://koa.ipac.caltech.edu/) | High Resolution Echelle Spectrometer | 凯克高分辨率阶梯光栅光谱仪 |
+| [NIRSPEC](https://koa.ipac.caltech.edu/) | Near Infrared Spectrometer | 凯克近红外光谱仪 |
+| [GMOS](https://archive.gemini.edu/) | Gemini Multi-Object Spectrograph | 双子座多目标光谱仪 |
+| [GNIRS](https://archive.gemini.edu/) | Gemini Near-Infrared Spectrograph | 双子座近红外光谱仪 |
+| [BP/RP](https://gea.esac.esa.int/archive/) | Blue Photometer / Red Photometer | 盖亚卫星的蓝光和红光测光仪 |
+| [RVS](https://gea.esac.esa.int/archive/) | Radial Velocity Spectrometer | 盖亚卫星的视向速度光谱仪 |
+| [HETG](https://cxc.harvard.edu/proposer/POG/html/chap8.html) | High Energy Transmission Grating | Chandra 的高能透射光栅 |
+| [RGS](https://xmm-tools.cosmos.esa.int/external/xmm_user_support/documentation/uhb/rgs.html) | Reflection Grating Spectrometer | XMM-Newton 的反射光栅光谱仪 |
+| [COS](https://www.stsci.edu/hst/instrumentation/cos) | Cosmic Origins Spectrograph | HST 的宇宙起源光谱仪 |
+| [STIS](https://www.stsci.edu/hst/instrumentation/stis) | Space Telescope Imaging Spectrograph | HST 的空间望远镜成像光谱仪 |
+| [MIRI](https://jwst-docs.stsci.edu/jwst-mid-infrared-instrument) | Mid-Infrared Instrument | JWST 的中红外仪器 |
+| [MRS（JWST）](https://jwst-docs.stsci.edu/jwst-mid-infrared-instrument/miri-observing-modes/miri-medium-resolution-spectroscopy) | Medium Resolution Spectroscopy | MIRI 的中分辨率光谱模式 |
 
 ### 巡天项目
 
 <div align="center">
 
-| 标记 | 怎样读？ |
-| --- | --- |
-| [LAMOST](https://www.lamost.org/dr10/) | 用郭守敬望远镜开展的光谱巡天 |
-| [MRS（LAMOST）](https://www.lamost.org/dr10/v2.0/doc/mr-data-production-description_cn) | 郭守敬望远镜中分辨率巡天 |
-| [GALAH](https://www.galah-survey.org/) | 以可见光高分辨率恒星光谱为主的巡天 |
-| [SDSS](https://www.sdss.org/) | 斯隆数字巡天 |
-| [APOGEE](https://www.sdss4.org/surveys/apogee-2/) | 在近红外 H 波段观测恒星的光谱巡天 |
+| 标记 | 英文名称 | 中文与说明 |
+| --- | --- | --- |
+| [LAMOST](https://www.lamost.org/dr10/) | LAMOST Spectroscopic Survey | 郭守敬望远镜光谱巡天 |
+| [MRS（LAMOST）](https://www.lamost.org/dr10/v2.0/doc/mr-data-production-description_cn) | Medium-Resolution Survey | 郭守敬望远镜中分辨率巡天 |
+| [GALAH](https://www.galah-survey.org/) | Galactic Archaeology with HERMES | 使用 HERMES 光谱仪的银河系考古巡天 |
+| [SDSS](https://www.sdss.org/) | Sloan Digital Sky Survey | 斯隆数字巡天 |
+| [APOGEE](https://www.sdss4.org/surveys/apogee-2/) | Apache Point Observatory Galactic Evolution Experiment | 阿帕奇点天文台银河系演化实验，在近红外 H 波段观测恒星 |
 
 </div>
 
@@ -204,10 +216,13 @@ $\propto$ 表示成正比， $\simeq$ 表示近似相等。
 
 <div align="center">
 
-| 标记 | 怎样读？ |
-| --- | --- |
-| [ESO](https://www.eso.org/) | 欧洲南方天文台 |
-| [NRAO](https://aui.edu/nrao/) | 美国国家射电天文台 |
+| 标记 | 英文名称 | 中文与说明 |
+| --- | --- | --- |
+| [ESO](https://www.eso.org/) | European Southern Observatory | 欧洲南方天文台 |
+| [NRAO](https://aui.edu/nrao/) | National Radio Astronomy Observatory | 美国国家射电天文台 |
+| [NASA](https://www.nasa.gov/) | National Aeronautics and Space Administration | 美国国家航空航天局 |
+| [NIST](https://www.nist.gov/) | National Institute of Standards and Technology | 美国国家标准与技术研究院 |
+| [NADC](https://nadc.china-vo.org/) | National Astronomical Data Center | 国家天文科学数据中心 |
 
 </div>
 
@@ -215,11 +230,17 @@ $\propto$ 表示成正比， $\simeq$ 表示近似相等。
 
 <div align="center">
 
-| 标记 | 怎样读？ |
-| --- | --- |
-| [MAST](https://archive.stsci.edu/) | 米库尔斯基空间望远镜档案 |
-| [NIST ASD](https://www.nist.gov/pml/atomic-spectra-database) | 美国国家标准与技术研究院的原子光谱数据库 |
-| [VALD](https://www.astro.uu.se/valdwiki/) | 维也纳原子线数据库 |
+| 标记 | 英文名称 | 中文与说明 |
+| --- | --- | --- |
+| [MAST](https://archive.stsci.edu/) | Mikulski Archive for Space Telescopes | 米库尔斯基空间望远镜档案 |
+| [CADC](https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/en/cfht/) | Canadian Astronomy Data Centre | 加拿大天文数据中心 |
+| [IRSA](https://irsa.ipac.caltech.edu/) | NASA/IPAC Infrared Science Archive | 红外科学档案 |
+| [KOA](https://koa.ipac.caltech.edu/) | Keck Observatory Archive | 凯克天文台档案 |
+| [GOA](https://archive.gemini.edu/) | Gemini Observatory Archive | 双子座天文台档案 |
+| [SIMBAD](https://simbad.cds.unistra.fr/) | SIMBAD Astronomical Database | SIMBAD 天体数据库 |
+| [VizieR](https://vizier.cds.unistra.fr/) | VizieR Catalogue Service | VizieR 星表服务 |
+| [NIST ASD](https://www.nist.gov/pml/atomic-spectra-database) | NIST Atomic Spectra Database | 美国国家标准与技术研究院的原子光谱数据库 |
+| [VALD](https://www.astro.uu.se/valdwiki/) | Vienna Atomic Line Database | 维也纳原子线数据库 |
 
 </div>
 
@@ -229,11 +250,13 @@ $\propto$ 表示成正比， $\simeq$ 表示近似相等。
 
 <div align="center">
 
-| 标记 | 怎样读？ |
-| --- | --- |
-| DR | 数据发布版本，例如 [SDSS DR17](https://www.sdss4.org/dr17/) 表示斯隆数字巡天第 17 次数据发布 |
-| [ASPCAP](https://www.sdss4.org/dr17/irspec/aspcap/) | 从 APOGEE 光谱推算恒星参数和元素丰度的分析管线 |
-| FGK | F、G、K 三类恒星光谱型，典型有效温度依次降低，太阳属于 G 型 |
+| 标记 | 英文名称 | 中文与说明 |
+| --- | --- | --- |
+| [ObsID](resources/archives.md) | Observation ID | 观测编号，同一次观测可有多份数据产品 |
+| [Coadd](resources/archives.md) | Co-added spectrum | 叠加光谱，由多份光谱合并而成 |
+| DR | Data Release | 数据发布版本，例如 [SDSS DR17](https://www.sdss4.org/dr17/) 表示斯隆数字巡天第 17 次数据发布 |
+| [ASPCAP](https://www.sdss4.org/dr17/irspec/aspcap/) | APOGEE Stellar Parameters and Chemical Abundances Pipeline | APOGEE 恒星参数与化学丰度分析管线 |
+| FGK | F-, G- and K-type stars | F、G、K 三类恒星光谱型，典型有效温度依次降低，太阳属于 G 型 |
 
 </div>
 

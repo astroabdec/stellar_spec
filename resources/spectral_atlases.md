@@ -11,6 +11,7 @@
 
 | 想比较什么？ | 数据入口 | 下载前先看 |
 | --- | --- | --- |
+| 同一颗星在不同夜晚的谱线 | [观测档案](archives.md) | 按观测编号和时间区分曝光，排除跨夜叠加的产品 |
 | 同一目标在不同仪器上的观测 | [Gaia FGK 基准星光谱库](https://www.blancocuaresma.com/s/benchmarkstars) | 找 `Sun` 下的 HARPS 和 NARVAL，先选相同分辨率、相同归一化状态的产品 |
 | 太阳吸收线的位置和细微不对称 | [IAG 太阳光谱图集](https://doi.org/10.1051/0004-6361/201527530) | 这是用**傅里叶变换分光仪**（Fourier transform spectrometer，FTS）取得的全日面积分光谱。先核对波长标度和地球大气吸收 |
 | 同一颗星的观测谱和现成合成光谱 | [基准星光谱库中的配对文件](benchmarks.md) | `synthetic_turbospectrum` 标记合成光谱；名字里的 `Sun` 也会出现在合成光谱中 |

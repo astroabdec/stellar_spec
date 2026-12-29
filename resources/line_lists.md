@@ -18,8 +18,8 @@
 
 | 想查什么？ | 数据来源 | 要留意的区别 |
 | --- | --- | --- |
-| 原子能级、波长和跃迁几率 | [NIST ASD](https://www.nist.gov/pml/atomic-spectra-database) | 区分观测波长与 Ritz 波长，查看跃迁几率的精度等级 |
-| 一段恒星光谱中可能出现的跃迁 | [VALD](https://www.astro.uu.se/valdwiki/) | 记录提取条件和每条线的原始文献 |
+| 原子能级、波长和跃迁几率 | [原子光谱数据库（NIST Atomic Spectra Database，NIST ASD）](https://www.nist.gov/pml/atomic-spectra-database) | 区分观测波长与 Ritz 波长，查看跃迁几率的精度等级 |
+| 一段恒星光谱中可能出现的跃迁 | [维也纳原子线数据库（Vienna Atomic Line Database，VALD）](https://www.astro.uu.se/valdwiki/) | 记录提取条件和每条线的原始文献 |
 | 理论计算补充了哪些候选线 | [VALD 收录的 Kurucz 数据](https://www.astro.uu.se/valdwiki/VALD3linelists#R._Kurucz_calculations) | 分清实验已知能级与理论预言能级，辨认单线时核对波长精度 |
 | 哪些线适合测丰度 | [Gaia-ESO 线表](https://doi.org/10.1051/0004-6361/201936291) | 分别看振子强度的可靠性与谱线混合程度 |
 | 冷星中的分子吸收 | [ExoMol](https://www.exomol.com/) | 查分子种类、同位素组成、适用温度和配分函数 |

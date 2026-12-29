@@ -99,6 +99,7 @@
 ### 工具与数据
 
 - [波段、仪器与档案](basics/README.md#选哪个波段) · 从 X 射线到厘米波，找哪台仪器、下载哪种产品？
+- [查找历史观测光谱](resources/archives.md) · 从 CADC 下载织女星的强度谱，在 IRSA 读一份红外光谱。
 - [基准星与光谱库](resources/benchmarks.md) · 怎样找到同一目标的观测光谱、合成光谱和参考参数？
 - [原子与分子线表](resources/line_lists.md) · 查到多个候选跃迁怎么办？
 - [模型大气](resources/atmospheres.md) · 目标星落在网格外怎么办？

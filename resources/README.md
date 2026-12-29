@@ -8,6 +8,7 @@
 
 | 你手里有什么？ | 从这里开始 |
 | --- | --- |
+| 一颗星的名字或坐标 | [查找历史观测光谱](archives.md) → [读 FITS 文件](../basics/files.md) → [检查数据质量](../analysis/quality.md) |
 | 一个目标或一条谱线 | [找参考光谱](spectral_atlases.md) → [下载基准星数据](benchmarks.md) → [叠加三份太阳光谱](../tutorials/observed_synthetic.md) |
 | 一份观测谱 | [选归一化方法](../analysis/normalization.md#如何选择归一化方法) → [选分析软件](software.md) → [安装 iSpec](ispec.md) |
 | 一组恒星参数 | [选模型大气](atmospheres.md) → [查线表](line_lists.md) → [选合成程序](synthesis_codes.md) |
@@ -21,6 +22,7 @@
 同页的波段表列出了从 X 射线到厘米波的常用仪器与数据入口。
 想对照模型，直接下载[同一波段的一对太阳光谱](benchmarks.md)。
 
+- **观测档案**（observational archives）：[从 CADC 和 IRSA 下载光谱](archives.md)，核对观测编号、波长数组和质量标记。
 - **基准星**（benchmark stars）：[Gaia FGK Benchmark Stars](https://www.blancocuaresma.com/s/benchmarkstars) 提供观测光谱、合成光谱和参考参数。
   初次练习可以选同一颗星、同一波段，先检查两份光谱的分辨率和波长标度。
 - **巡天数据**（spectroscopic surveys）：[GALAH](https://www.galah-survey.org/)、[APOGEE](https://www.sdss4.org/surveys/apogee-2/) 和 [LAMOST](https://www.lamost.org/) 各有不同的波段、分辨率和数据产品。

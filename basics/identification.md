@@ -8,7 +8,7 @@
 
 ## 先遮住第二条线
 
-先查 [NIST 的中性钠线表](https://physics.nist.gov/PhysRefData/Handbook/Tables/sodiumtable3.htm)。
+先查美国国家标准与技术研究院（National Institute of Standards and Technology，NIST）发布的[中性钠线表](https://physics.nist.gov/PhysRefData/Handbook/Tables/sodiumtable3.htm)。
 元素符号后的罗马数字 I 表示中性原子，II 表示失去一个电子的离子。
 这里查的是 Na I。
 表中这两条线用空气波长，单位是 Å；太阳文件的空气波长以 nm 为单位，换算时除以 10。

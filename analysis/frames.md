@@ -25,15 +25,44 @@ $$
 由于空气折射率随波长变化，宽波段的空气波长不能处处按同一个因子缩放。
 先把模板和观测谱换到一致的真空波长标度，再计算位移。
 
+### 同样写着空气波长，为什么末几位还会不同？
+
+星表和线表通常把空气波长约定在标准条件下。
+复现一份线表时，要查它采用的标准空气和色散公式，不能直接代入观测当晚山顶的气压。
+即使温度、气压和成分相同，不同研究对折射率随波长变化的拟合也会给出略有差别的结果。
+
+以 15 °C、101.325 kPa、二氧化碳体积分数为 450 ppm 的干燥空气为例。
+把真空波长换成 μm 后取数值的倒数，记为 $s$，例如 600 nm 对应 $s=1/0.6$。
+维也纳原子线数据库（Vienna Atomic Line Database，VALD）采用下表第一种公式。
+下表把两套公式都写成 $10^8(n-1)$，便于核对系数。
+
+| 色散关系 | $10^8(n-1)$ | 真空 600 nm 对应的空气波长 |
+| --- | --- | --- |
+| [VALD 采用的 Morton（2000）公式](https://www.astro.uu.se/valdwiki/Air-to-vacuum%20conversion) | $8342.54 + \frac{2406147}{130-s^2} + \frac{15998}{38.9-s^2}$ | 599.83385579 nm |
+| [Ciddor（1996）标准空气公式](https://doi.org/10.1364/AO.35.001566) | $\frac{5792105}{238.0185-s^2} + \frac{167917}{57.362-s^2}$ | 599.83385607 nm |
+
+用未舍入的结果计算，两者在这里相差约 $2.73\times10^{-7}$ nm，折合约 0.14 m/s。
+表中多写几位是为了比较公式，不能据此推断观测精度。
+这项差异随波长变化，不能给整条光谱统一加上 0.14 m/s。
+
+从真空转到空气，直接用真空波长算出 $n$，再除以它。
+从空气转回真空时，公式右边也需要真空波长。
+可以先用空气波长作初值，反复用 $\lambda_{\mathrm{air}}\,n(\lambda_{\mathrm{vac}})$ 更新真空波长，直到变化量低于所需精度。
+若要复现某个数据库的末位数字，还要核对它是否另用了逆变换拟合式。
+换到[中红外](../resources/archives.md#在-irsa-找一份红外光谱)时，先查公式的适用波段，不能把表中的可见光算例直接外推。
+
+> **参考：** [色散公式、标准空气与适用条件](../references.md#空气折射率与波长换算)。
+
 ## 谁在运动？
 
 <div align="center">
 
-| 文件说明 | 横轴相对哪个参考系？ | 还能从线心读出什么？ |
+| 速度参考系 | 英文名称 | 谱线位移中还包含哪些运动？ |
 | --- | --- | --- |
-| Topocentric | 观测站 | 包含观测站自转和地球公转等运动的投影 |
-| Heliocentric / barycentric | 日心或太阳系质心 | 已分别换到相应参考系，两者在精密测量中有区别 |
-| Stellar rest frame | 恒星静止系 | 处理时采用的整体速度已经扣除，剩下的是残余位移 |
+| 观测站系 | Topocentric | 除恒星运动外，还包含地球自转和公转使观测站沿视线运动的影响 |
+| 日心系 | Heliocentric | 反映恒星相对太阳中心的视向运动，仍受太阳绕太阳系质心运动的影响 |
+| 太阳系质心系 | Barycentric | 反映恒星相对太阳系质心的视向运动，已扣除观测站相对该质心的运动 |
+| 恒星静止系 | Stellar rest frame | 已扣除处理时采用的恒星整体速度，仍可能看见恒星大气运动造成的位移 |
 
 </div>
 
@@ -78,6 +107,6 @@ $\displaystyle z_{\mathrm{corr}}=z+z_B+zz_B.$
 如果所有线一齐偏移，再查参考系、速度符号和修正是否重复。
 每次转换都保留原始波长列。
 
-> **参考：** [Blanco-Cuaresma et al. (2014a)](https://doi.org/10.1051/0004-6361/201323153)，*The Gaia FGK benchmark stars: High resolution spectral library* · [NIST Atomic Spectra Database](https://www.nist.gov/pml/atomic-spectra-database)
+> **参考：** [Blanco-Cuaresma et al. (2014a)](https://doi.org/10.1051/0004-6361/201323153)，*The Gaia FGK benchmark stars: High resolution spectral library* · [原子光谱数据库（NIST Atomic Spectra Database，NIST ASD）](https://www.nist.gov/pml/atomic-spectra-database)
 
 参见：[视向速度](../parameters/radial_velocity.md) · 栏目：[分析方法](README.md) · [首页](../README.md)
