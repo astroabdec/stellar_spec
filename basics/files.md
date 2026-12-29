@@ -18,6 +18,16 @@
 文件头用关键词描述数据内容。
 光看扩展名，无法判断连续谱是否已经归一化。
 
+## 不写程序，怎样查看 FITS 文件？
+
+用 NASA 的 [fv 图形查看器](https://heasarc.gsfc.nasa.gov/ftools/fv/)打开文件。
+在 `Summary` 窗口找到主数组所在的第一行，点 `Header` 查看文件头，点 `Table` 查看数组里的数值。
+两个按钮的位置见 [fv 官方图解](https://heasarc.gsfc.nasa.gov/docs/software/ftools/fv/tutorial/node4.html)。
+
+可以先打开[织女星的强度谱](../resources/archives.md#在-cadc-找织女星)，在文件头里搜索 `COL1` 和 `COL2`。
+这两项分别说明第 1 行是波长、第 2 行是归一化强度。
+下面的太阳光谱只存了一行流量，波长要从文件头算出来。
+
 ## 如何从文件头还原波长轴？
 
 打开[练习用太阳光谱的 FITS 版](https://www.blancocuaresma.com/s/repository/gaia_benchmark_stars_library/2025/all/Sun_HARPS_1_R42KNorm.fits.gz)，主数组里只有一排流量。

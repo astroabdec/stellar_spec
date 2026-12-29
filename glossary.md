@@ -56,10 +56,11 @@
 | Ionization | 电离 | [电离平衡](physics/populations.md) |
 | iSpec | 恒星光谱分析软件 | [安装与太阳光谱测试](resources/ispec.md) |
 | Jacobian matrix | 雅可比矩阵 | [每个像素对各参数的响应](analysis/responses.md) |
+| J, H, K bands | J、H、K 近红外波段 | [与 Ca II H、K 谱线的区别](basics/README.md#选哪个波段) |
 | Level population | 能级布居 | [处于某个能级的粒子数](physics/populations.md) |
 | Likelihood | 似然（似然度） | [固定观测后比较参数](analysis/fitting.md) |
 | Limb darkening | 临边昏暗 | [日面边缘为什么较暗](physics/atmosphere.md) |
-| Line broadening | 谱线变宽 | [线宽和面积](physics/broadening.md) |
+| Line broadening / Spectral line broadening | [谱线展宽](https://nadc.china-vo.org/astrodict/termdetails?id=17524) | [谱线展宽的成因](physics/broadening.md) |
 | Line centre / Line core | 线心 | [谱线轮廓](basics/identification.md) |
 | Line depth | 线深（吸收深度） | [连续谱与归一化](basics/continuum.md) |
 | Line identification | 谱线证认（谱线辨认） | [钠双线](basics/identification.md) |
@@ -98,7 +99,6 @@
 | Source function | 源函数 | [气层的发射](physics/transfer.md) |
 | Spectral analysis | 光谱分析 | [按测量目标选软件](resources/software.md) |
 | Spectral atlas | 光谱图集 | [参考光谱与太阳光谱图集](resources/spectral_atlases.md) |
-| Spectral line broadening | 谱线展宽 | [线宽和面积](physics/broadening.md) |
 | Spectral resolution | 谱分辨率 | [分辨本领与波长间隔](basics/resolution.md) |
 | Spectral synthesis | 光谱合成 | [模型与拟合](analysis/fitting.md) · [合成程序](resources/synthesis_codes.md) |
 | Statistical equilibrium | 统计平衡 | [能级的流入与流出](physics/lte.md) |
@@ -253,11 +253,19 @@ $\propto$ 表示成正比， $\simeq$ 表示近似相等。
 | 标记 | 英文名称 | 中文与说明 |
 | --- | --- | --- |
 | [ObsID](resources/archives.md) | Observation ID | 观测编号，同一次观测可有多份数据产品 |
+| JD | Julian Date | 儒略日，以日为单位连续计时 |
+| MJD | Modified Julian Date | 修正儒略日，MJD = JD − 2 400 000.5 |
+| HJD | Heliocentric Julian Date | 日心儒略日，将光到达的时刻换算到太阳中心 |
+| BJD | Barycentric Julian Date | 太阳系质心儒略日，将光到达的时刻换算到太阳系质心 |
+| [SPECSYS](analysis/frames.md#谁在运动) | Spectral reference frame | FITS 光谱坐标的参考系，例如 `BARYCENT` 表示太阳系质心系 |
 | [Coadd](resources/archives.md) | Co-added spectrum | 叠加光谱，由多份光谱合并而成 |
 | DR | Data Release | 数据发布版本，例如 [SDSS DR17](https://www.sdss4.org/dr17/) 表示斯隆数字巡天第 17 次数据发布 |
 | [ASPCAP](https://www.sdss4.org/dr17/irspec/aspcap/) | APOGEE Stellar Parameters and Chemical Abundances Pipeline | APOGEE 恒星参数与化学丰度分析管线 |
 | FGK | F-, G- and K-type stars | F、G、K 三类恒星光谱型，典型有效温度依次降低，太阳属于 G 型 |
 
 </div>
+
+比较两次曝光的时间，先查记录的是曝光开始、中点还是结束时刻，再核对时间尺度，如协调世界时（Coordinated Universal Time，UTC）或质心动力学时（Barycentric Dynamical Time，TDB）。
+即使两份数据都写着 BJD，也要确认时间尺度相同。
 
 总目：[全部词条与学习路线](OUTLINE.md) · [首页](README.md)

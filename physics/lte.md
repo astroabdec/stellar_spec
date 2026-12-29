@@ -1,7 +1,8 @@
 # 局部热动平衡与偏离
 
 两篇论文研究同一颗星，用同一条铁线，测出的[等值宽度](../analysis/equivalent_width.md)也一样，为什么报出的铁丰度还会相差 [0.1 dex](../parameters/elemental_abundances.md)？
-这意味着其中一篇的铁氢比另一篇高约 26%。
+dex 表示以 10 为底的对数差。
+相差 0.1 dex，意味着较高的铁氢比是较低的 $10^{0.1}\approx1.26$ 倍，也就是高约 26%。
 
 **局部热动平衡**（local thermodynamic equilibrium，LTE）用当地温度、电子密度等求出[激发和电离分布](populations.md)。
 一个大气层可以满足这套近似，同时接收到来自更深、更热区域的辐射。
@@ -34,7 +35,9 @@ $$
 例如， $b_i=0.8$ 表示这个能级的布居低了 20%，线深还要看上能级和源函数。
 
 判断线深时，要分清三个量。
-上能级布居决定单位路程内的自发发射；发射系数除以净消光系数才是谱线源函数。
+上能级布居决定自发发射的强弱。
+这里把受激发射从吸收中扣除，计入净消光系数。
+谱线源函数等于自发发射系数除以净消光系数。
 最终看到的线深还取决于沿途各层的净消光、发射和连续谱。
 
 <details>
@@ -107,6 +110,10 @@ $$
 同一颗星的不同谱线可能有不同的修正量。
 若报告的是相对太阳的铁丰度 $[\mathrm{Fe/H}]$，还要核对太阳参考值。
 按[方括号的定义](../parameters/elemental_abundances.md)，当目标星和太阳都从 LTE 换到 NLTE 时，铁丰度的变化是目标星的修正量减去太阳的修正量。
+
+想查具体谱线的修正量，可以从[钠、镁和铝的修正表](https://doi.org/10.1051/0004-6361/202142195)入手。
+再对照[极贫金属星中的锶](https://doi.org/10.1051/0004-6361/201220584)和 [H 波段的中性硅](https://doi.org/10.3847/1538-4357/833/2/137)，看各篇论文选了哪些恒星和谱线。
+三篇论文的出处见[延伸阅读](../references.md#谱线物理与辐射转移)。
 
 > **参考：** [Gerber et al. (2023)](https://doi.org/10.1051/0004-6361/202243673)，*Non-LTE radiative transfer with Turbospectrum* · [Amarsi et al. (2018)](https://doi.org/10.1051/0004-6361/201732546)，
 > *Effective temperature determinations of late-type stars based on 3D non-LTE Balmer line formation*

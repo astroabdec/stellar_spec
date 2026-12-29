@@ -23,9 +23,9 @@
 - 谱线轮廓、展宽与生长曲线：David F. Gray. [*The Observation and Analysis of Stellar Photospheres*](https://doi.org/10.1017/9781009082136).
 - 源函数、辐射场与能级布居：Robert J. Rutten. [*Radiative Transfer in Stellar Atmospheres*](https://robrutten.nl/Radiative_Transfer.html).
 - [出射强度与光深](physics/transfer.md)的关系：Paletou (2018). [*On Milne–Barbier–Unsöld relationships*](https://doi.org/10.1515/astro-2018-0018). Open Astronomy, 27, 76–79.
-- 极贫金属星中锶丰度的非局部热动平衡分析：Hansen et al. (2013). [*LTE or non-LTE, that is the question. The NLTE chemical evolution of strontium in extremely metal-poor stars*](https://doi.org/10.1051/0004-6361/201220584). A&A, 551, A57.
+- 极贫金属星中锶丰度的[非局部热动平衡分析](physics/lte.md#修正量往哪边加)：Hansen et al. (2013). [*LTE or non-LTE, that is the question. The NLTE chemical evolution of strontium in extremely metal-poor stars*](https://doi.org/10.1051/0004-6361/201220584). A&A, 551, A57.
 - 钠、镁和铝的[非局部热动平衡丰度修正](physics/lte.md)：Lind et al. (2022). [*Non-LTE abundance corrections for late-type stars from 2000 Å to 3 µm. I. Na, Mg, and Al*](https://doi.org/10.1051/0004-6361/202142195). A&A, 665, A33.
-- H 波段中性硅谱线的非局部热动平衡分析：Zhang et al. (2016). [*NLTE Analysis of High-resolution H-band Spectra. I. Neutral Silicon*](https://doi.org/10.3847/1538-4357/833/2/137). ApJ, 833, 137.
+- H 波段中性硅谱线的[非局部热动平衡分析](physics/lte.md#修正量往哪边加)：Zhang et al. (2016). [*NLTE Analysis of High-resolution H-band Spectra. I. Neutral Silicon*](https://doi.org/10.3847/1538-4357/833/2/137). ApJ, 833, 137.
 
 ## 太阳练习的数据来源
 
