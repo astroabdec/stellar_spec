@@ -52,7 +52,7 @@
 | Full width at half-maximum, FWHM | 半峰全宽 | [线形测量](basics/identification.md#线宽从哪里量) |
 | Gravitational redshift | 引力红移 | [恒星表面到远处的波长变化](parameters/radial_velocity.md#这是谁相对谁的速度) |
 | Infrared flux method, IRFM | 红外流量法 | [用多波段测光估计温度](parameters/temperature.md) |
-| Instrumental profile / Line spread function, LSF | 仪器轮廓（线扩散函数） | [仪器展宽](basics/resolution.md) |
+| Instrumental profile | 仪器轮廓 | [单色光经光谱仪记录后呈现的谱线形状](basics/resolution.md#能分开多近的两条线) |
 | Ionization | 电离 | [电离平衡](physics/populations.md) |
 | iSpec | 恒星光谱分析软件 | [安装与太阳光谱测试](resources/ispec.md) |
 | Jacobian matrix | 雅可比矩阵 | [每个像素对各参数的响应](analysis/responses.md) |
@@ -66,6 +66,7 @@
 | Line identification | 谱线证认（谱线辨认） | [钠双线](basics/identification.md) |
 | Line list | 线表 | [原子与分子线表](resources/line_lists.md) |
 | Line profile | 谱线轮廓 | [从线心到线翼](basics/identification.md) |
+| Line spread function, LSF | 线扩散函数 | [描述仪器轮廓的函数](basics/resolution.md#能分开多近的两条线) |
 | Line wing / Line wings | 线翼 | [辨认线翼](basics/identification.md) · [用线翼测速](analysis/velocity_precision.md) |
 | Local regression, LOESS | 局部回归 | [在每个波长附近拟合](analysis/afs.md) |
 | Local thermodynamic equilibrium, LTE | 局部热动平衡 | [适用条件](physics/lte.md) |
@@ -181,7 +182,7 @@ $\propto$ 表示成正比， $\simeq$ 表示近似相等。
 | --- | --- | --- |
 | [ESPaDOnS](resources/archives.md) | Echelle SpectroPolarimetric Device for the Observation of Stars | CFHT 的恒星阶梯光栅光谱偏振仪 |
 | [IRS](https://irsa.ipac.caltech.edu/data/SPITZER/Enhanced/IRS/overview.html) | Infrared Spectrograph | 斯皮策空间望远镜的红外光谱仪 |
-| [HARPS](https://www.eso.org/sci/facilities/lasilla/instruments/harps.html) | High Accuracy Radial velocity Planet Searcher | 高精度视向速度行星搜寻器，安装在拉西拉天文台 3.6 米望远镜上。[太阳钠双线练习](basics/README.md#练习一辨认太阳钠双线)使用它观测的太阳光谱。 |
+| [HARPS](https://www.eso.org/sci/facilities/lasilla/instruments/harps.html) | High Accuracy Radial velocity Planet Searcher | 高精度视向速度行星搜寻器，安装在拉西拉天文台 3.6 米望远镜上。[太阳钠双线练习](basics/README.md#怎样认出太阳光谱中的钠双线)使用它观测的太阳光谱。 |
 | [UVES](https://www.eso.org/sci/facilities/paranal/instruments/uves.html) | Ultraviolet and Visual Echelle Spectrograph | VLT 的紫外和可见光阶梯光栅光谱仪 |
 | [ESPRESSO](https://www.eso.org/sci/facilities/paranal/instruments/espresso.html) | Echelle Spectrograph for Rocky Exoplanets and Stable Spectroscopic Observations | 用于岩质系外行星研究和高稳定性观测的阶梯光栅光谱仪 |
 | [CRIRES+](https://www.eso.org/sci/facilities/paranal/instruments/crires.html) | CRyogenic high-resolution InfraRed Echelle Spectrograph | VLT 的低温高分辨率红外阶梯光栅光谱仪升级版 |

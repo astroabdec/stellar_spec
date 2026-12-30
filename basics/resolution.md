@@ -25,9 +25,12 @@
 
 ## 能分开多近的两条线？
 
-给光谱仪送入一束波长极集中的光，仪器仍会把它记录成有宽度的峰。
-这个轮廓叫**仪器轮廓**（instrumental profile，即线扩散函数 line spread function，LSF）。
-常用它的半峰全宽 $\Delta\lambda$ 估计一个分辨单元的宽度。
+即使送入光谱仪的是单色光，记录下来的谱线也有一定的宽度。
+这条谱线的形状称为**仪器轮廓**（instrumental profile）。
+在一维光谱中，我们用**线扩散函数**（line spread function，LSF）描述单色光的信号沿波长轴的分布。
+把这个函数画出来，看到的就是仪器轮廓。
+
+我们常用仪器轮廓的半峰全宽 $\Delta\lambda$ 估计一个分辨单元的宽度。
 
 $$
 R=\frac{\lambda}{\Delta\lambda},\qquad \Delta v \simeq \frac{c}{R}.

@@ -29,14 +29,14 @@
 
 ## 太阳练习的数据来源
 
-练习一和练习二使用 [Gaia FGK Benchmark Stars 光谱库](https://www.blancocuaresma.com/s/benchmarkstars)于 2025 年发布的太阳光谱。
+辨认钠双线和测量铁线等值宽度时，用的都是 [Gaia FGK Benchmark Stars 光谱库](https://www.blancocuaresma.com/s/benchmarkstars)于 2025 年发布的太阳光谱。
 
 [四份 HARPS 光谱](tutorials/project.md)的编号对应库中的文件名。
 表内的积分结果由本百科按指定窗口复算。
 
 - 光谱库的建立、分辨率匹配与重采样：Blanco-Cuaresma et al. (2014a). [*The Gaia FGK benchmark stars: High resolution spectral library*](https://doi.org/10.1051/0004-6361/201323153). A&A, 566, A98.
 - 第三版光谱库和元素丰度：Casamiquela et al. (2026). [*Gaia FGK benchmark stars: Spectral library and abundances of α and Fe-peak elements of the third version*](https://doi.org/10.1051/0004-6361/202555211). A&A, 705, A167.
-- [练习二](tutorials/README.md#练习二量一条吸收线)所用的 Fe I 615.1618 nm 跃迁：Scott et al. (2015). [*The elemental composition of the Sun. II. The iron group elements Sc to Ni*](https://doi.org/10.1051/0004-6361/201424110). A&A, 573, A26.
+- [测量等值宽度](tutorials/README.md#怎样测量吸收线的等值宽度)时选用的 Fe I 615.1618 nm 跃迁：Scott et al. (2015). [*The elemental composition of the Sun. II. The iron group elements Sc to Ni*](https://doi.org/10.1051/0004-6361/201424110). A&A, 573, A26.
 
 ### 太阳光谱图集与波长校准
 

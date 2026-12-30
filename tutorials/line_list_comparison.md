@@ -48,6 +48,6 @@
 线心饱和后，面积的增幅会减小。
 若只有 C 和 D 的一侧线翼有明显差别，回到[线表](../resources/line_lists.md)检查该处的邻线。
 
-> **参考：** [太阳铁线的波长和测量窗口](README.md#练习二量一条吸收线)；[Heiter et al. (2021)](https://doi.org/10.1051/0004-6361/201936291)，*Atomic data for the Gaia-ESO Survey*。
+> **参考：** [太阳铁线的波长和测量窗口](README.md#怎样测量吸收线的等值宽度)；[Heiter et al. (2021)](https://doi.org/10.1051/0004-6361/201936291)，*Atomic data for the Gaia-ESO Survey*。
 
 [下一步：换一个合成程序](synthesis_codes.md) · [动手练习](README.md#对照实验) · [首页](../README.md)

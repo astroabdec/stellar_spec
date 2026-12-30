@@ -68,7 +68,7 @@
 要认出元素，还得知道实验室波长，并检查同一元素的其他线是否也出现。
 接下来就用这个办法找太阳光谱里的钠。
 
-> **数据来源：** 与[练习二](../tutorials/README.md#先用五个点算面积)相同的教学模拟，未指定真实跃迁。
+> **数据来源：** 与[用五个点算吸收面积](../tutorials/README.md#先用五个点算面积)时相同的模拟数据，未指定真实跃迁。
 > 没有网络时，可继续用仓库中的[模拟铁线数据](../tutorials/iron_demo.csv)。
 >
 > **参考：** OpenStax，*Astronomy 2e*，[§5.3 Spectroscopy in Astronomy](https://openstax.org/books/astronomy-2e/pages/5-3-spectroscopy-in-astronomy)；线宽与面积的定义见 [Gray 的恒星光球光谱教材](../references.md#谱线物理与辐射转移)。

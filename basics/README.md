@@ -1,7 +1,7 @@
 # 光谱基础
 
 第一次画图，先用[五个点读懂坐标和单位](first_steps.md)。
-准备好电子表格后，直接做[练习一](#练习一辨认太阳钠双线)。
+准备好电子表格，就可以[在太阳光谱中找钠双线](#怎样认出太阳光谱中的钠双线)。
 如果已有自己的数据，先[认文件格式](files.md)。
 
 ## 从一束阳光说起
@@ -38,7 +38,7 @@
 > **参考：** OpenStax，*Astronomy 2e*，[§5.3 光谱学](https://openstax.org/books/astronomy-2e/pages/5-3-spectroscopy-in-astronomy)和 [§5.5 谱线的形成](https://openstax.org/books/astronomy-2e/pages/5-5-formation-of-spectral-lines)。
 > 可以对照图中的光源、气体和观测者，判断哪条光路产生吸收线。
 
-## 练习一：辨认太阳钠双线
+## 怎样认出太阳光谱中的钠双线？
 
 下载高分辨率光谱仪 HARPS 观测的[太阳光谱](https://www.blancocuaresma.com/s/repository/gaia_benchmark_stars_library/2025/all/Sun_HARPS_1_R42KNorm.txt.gz)。
 文件名中的 `R42K` 表示光谱库已把[分辨本领](resolution.md)调到 42 000，`Norm` 表示已用估计的背景做过归一化。
@@ -95,10 +95,9 @@
 估计背景的方法见[连续谱与归一化](continuum.md)。
 
 用[两条线的间距](identification.md)核对钠双线的位置。
-现在你会量线深了。
 如果一条线深而窄，另一条浅而宽，怎样比较它们吸收了多少光？
 
-下一步：[练习二：量一条吸收线](../tutorials/README.md#练习二量一条吸收线)
+下一步：[怎样测量吸收线的等值宽度？](../tutorials/README.md#怎样测量吸收线的等值宽度)
 
 <details>
 <summary>下载页上有好几个版本，怎么选？</summary>

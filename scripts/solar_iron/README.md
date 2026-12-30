@@ -1,6 +1,6 @@
 # 怎样复算太阳 Fe I 615.162 nm 的结果？
 
-[反演练习](../../tutorials/iron_abundance.md) · [不确定度算例](../../analysis/uncertainties.md#一条太阳铁线能报告到哪一位) · [数据出处](../../references.md#太阳练习的数据来源)
+[反演练习](../../tutorials/iron_abundance.md) · [不确定度算例](../../analysis/uncertainties.md#用一条太阳铁线测丰度该保留几位小数) · [数据出处](../../references.md#太阳练习的数据来源)
 
 以下命令都从仓库根目录运行。
 只核对插值、积分和误差预算时，第一步就够了。

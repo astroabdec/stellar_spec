@@ -1,6 +1,6 @@
-# 小课题：量太阳铁线，积分窗口取多宽才够？
+# 量太阳铁线，积分窗口取多宽才够？
 
-在[练习二](README.md#练习二量一条吸收线)中，积分窗口从 615.142–615.182 nm 扩大到 615.132–615.192 nm，
+[测量太阳铁线的等值宽度](README.md#怎样测量吸收线的等值宽度)时，把积分窗口从 615.142–615.182 nm 扩大到 615.132–615.192 nm，
 等值宽度只变了约 0.2 mÅ。
 换一份太阳光谱，还能放心用较窄的窗口吗？
 
@@ -31,7 +31,7 @@ $$
 
 > [!TIP]
 > 这张表从 `C2` 开始存面积，每格已经换算成 mÅ。
-> 沿用练习二的表格时，请更新起始行，求和后无需再乘 10 000。
+> 如果沿用测量等值宽度时的表格，记得调整起始行，求和后无需再乘 10 000。
 
 > **数据来源：** [Gaia FGK 基准星光谱库](https://www.blancocuaresma.com/s/benchmarkstars)，2025 目录，目标 `Sun`、仪器 HARPS、分辨本领 42 000、已归一化。
 > 下载文本文件：[编号 1](https://www.blancocuaresma.com/s/repository/gaia_benchmark_stars_library/2025/all/Sun_HARPS_1_R42KNorm.txt.gz) · [编号 2](https://www.blancocuaresma.com/s/repository/gaia_benchmark_stars_library/2025/all/Sun_HARPS_2_R42KNorm.txt.gz) · [编号 3](https://www.blancocuaresma.com/s/repository/gaia_benchmark_stars_library/2025/all/Sun_HARPS_3_R42KNorm.txt.gz) · [编号 4](https://www.blancocuaresma.com/s/repository/gaia_benchmark_stars_library/2025/all/Sun_HARPS_4_R42KNorm.txt.gz)。
@@ -108,11 +108,16 @@ $$
   在同一文件中选另一条吸收线。
   先在图上说明窗口为什么能避开邻线，再讨论 0.50 mÅ 对这条线是否仍是合适的容许差。
 
-**报告写法：** “我用……数据，固定……，只改变……。
-原先约定……。
-实测范围为……，其中……不符合预测。
-现有数据还不能排除……，下一步我会用……区分这两种解释。”
-附上原文件名、筛选条件和一行可复算的算式。
+**测量报告示例（仅供参考）**
+
+> 本研究采用……的观测光谱，保持……不变，仅改变……，以考察其对……的影响。
+> 根据……，预计……。
+> 为检验这一预测，事先将判据设定为……。
+> 实测值介于……与……之间，其中……不符合上述判据。
+> 这一偏差可能源于……，但现有数据尚不能排除……的影响。
+> 为区分这两种解释，可进一步比较……与……。
+
+为便于他人复算，请注明原始文件名和数据筛选条件，并选取一组实测数据，列出含数值和单位的完整算式。
 
 > **参考：** [光谱库的处理与版本说明、太阳铁线的文献来源](../references.md#太阳练习的数据来源)；[Jofré et al. (2019)](https://doi.org/10.1146/annurev-astro-091918-104509)，*Accuracy and Precision of Industrial Stellar Abundances*。
 > 窗口、阈值与上表数值均为本练习的设定和计算结果。

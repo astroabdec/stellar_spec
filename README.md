@@ -29,9 +29,9 @@
 
 | 问题 | 读什么、做什么 | 做完能交出什么？ |
 | --- | --- | --- |
-| 两条暗线是钠吗？ | [画太阳光谱](basics/README.md#练习一辨认太阳钠双线)，用实验室波长[预言第二条线的位置](basics/identification.md) | 一张标出波长、流量和预测位置的图 |
+| 两条暗线是钠吗？ | [画太阳光谱](basics/README.md#怎样认出太阳光谱中的钠双线)，用实验室波长[预言第二条线的位置](basics/identification.md) | 一张标出波长、流量和预测位置的图 |
 | 为什么这里少了光？ | [看一层气体怎样吸收和发光](physics/transfer.md)，再看[哪些原子参与吸收](physics/populations.md) | 一幅光路图，说明同一种气体何时显亮、何时显暗 |
-| 吸收有多强？ | [量一条太阳铁线](tutorials/README.md#练习二量一条吸收线)，再[改变分辨率和积分窗口](physics/broadening.md#窗口太窄会漏掉多少吸收) | 带单位、窗口和连续谱取法的测量记录 |
+| 吸收有多强？ | [量一条太阳铁线](tutorials/README.md#怎样测量吸收线的等值宽度)，再[改变分辨率和积分窗口](physics/broadening.md#窗口太窄会漏掉多少吸收) | 带单位、窗口和连续谱取法的测量记录 |
 | 更深就意味着铁更多吗？ | [比较两条模拟铁线](tutorials/synthetic.md)，用[激发温度与能级布居](physics/populations.md)解释排序 | 一项判断和一条能区分两种解释的证据 |
 | 换一份数据还成立吗？ | [对照三份光谱](tutorials/observed_synthetic.md)，再[自己设计一次测量](tutorials/project.md) | 一张残差图和一份可复算的小报告 |
 

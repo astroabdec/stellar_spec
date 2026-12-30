@@ -12,7 +12,7 @@
 若连续谱估高了 2%，算出的流量就只有 $\frac{0.80}{1.02}\approx0.784$，线深从 20% 增到约 21.6%。
 若整个积分窗口的连续谱都估高了，线就显得更深，[等值宽度](equivalent_width.md)也会偏大。
 
-在[练习二](../tutorials/README.md#练习二量一条吸收线)中，采用光谱库给出的归一化流量，测得太阳铁线的等值宽度为 48.1 mÅ。
+用光谱库给出的归一化流量[测量太阳铁线的等值宽度](../tutorials/README.md#怎样测量吸收线的等值宽度)，结果是 48.1 mÅ。
 换用同一次观测的[未归一化光谱](https://www.blancocuaresma.com/s/repository/gaia_benchmark_stars_library/2025/all/Sun_HARPS_1_R42K.txt.gz) `Sun_HARPS_1_R42K.txt.gz`，可以利用铁线两侧的波段估计局部连续谱，比较两种归一化方法对测量结果的影响。
 
 ## 先看线翼延伸到哪里

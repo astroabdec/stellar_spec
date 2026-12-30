@@ -50,7 +50,7 @@ bash test.command
 
 输入 `2`，按回车，打开 NARVAL 观测的太阳光谱。
 把横轴放大到 588–591 nm，找一找 589.0 和 589.6 nm 附近的两条钠吸收线。
-可以对照[太阳钠双线练习](../basics/README.md#练习一辨认太阳钠双线)认线。
+可以对照[太阳钠双线练习](../basics/README.md#怎样认出太阳光谱中的钠双线)认线。
 练习用的是 HARPS 数据，两份光谱的分辨本领不同，线深也可能不同。
 
 如果菜单出现了，选 `2` 后却提示找不到文件，先核对上面的示例数据路径。
@@ -93,7 +93,7 @@ bash iSpec.command
 
 编译后先选一个小波段，配好[模型大气](atmospheres.md)和[线表](line_lists.md)，试着合成一条铁线。
 记下程序版本和输入文件，方便复算。
-想先了解温度和丰度怎样改变线深，可以用[练习三的模拟光谱](../tutorials/synthetic.md)做比较。
+想知道温度和丰度怎样改变线深，可以先[比较两条模拟铁线](../tutorials/synthetic.md)。
 
 > **参考：** iSpec [安装手册](https://www.blancocuaresma.com/s/iSpec/manual/installation)、[Linux 虚拟环境与编译命令](https://www.blancocuaresma.com/s/iSpec/manual/installation/linux/virtualenv)和[连续谱拟合说明](https://www.blancocuaresma.com/s/iSpec/manual/usage/continuum)。
 > 示例菜单的编号以 [v2023.08.04 发布包](https://github.com/marblestation/iSpec/releases/tag/v2023.08.04)中的 `test.command` 为准。

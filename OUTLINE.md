@@ -6,7 +6,7 @@
 
 | 手头的问题 | 相关词条和练习 |
 | --- | --- |
-| 怎样从一份太阳光谱画出两条钠线？ | [用五个点读懂坐标](basics/first_steps.md) · [下载数据并画图](basics/README.md#练习一辨认太阳钠双线) · [读懂纵轴](basics/spectrum.md) |
+| 怎样从一份太阳光谱画出两条钠线？ | [用五个点读懂坐标](basics/first_steps.md) · [下载数据并画图](basics/README.md#怎样认出太阳光谱中的钠双线) · [读懂纵轴](basics/spectrum.md) |
 | 一条吸收线有多强？ | [用五个点算面积](tutorials/README.md#先用五个点算面积) · [比较两种分辨率](basics/resolution.md) |
 | 观测文件里的波长和流量能直接用吗？ | [文件格式](basics/files.md) · [分析前的检查](analysis/README.md) |
 | 论文里的符号和缩写是什么意思？ | [中英术语表](glossary.md) · [恒星参数表](parameters/README.md) |
@@ -25,14 +25,14 @@
 知道其中一条的位置，就能用实验室测得的间距[预测另一条的位置](basics/identification.md)。
 这对暗线很醒目，线翼却延伸得很远，量面积时很难判断该在哪里停。
 
-[练习二](tutorials/README.md#练习二量一条吸收线)换用一条边界较清楚的铁线。
+[测量等值宽度](tutorials/README.md#怎样测量吸收线的等值宽度)时，我们换用一条边界较清楚的铁线。
 从线深换成面积，能减小仪器展宽的影响。
 可即使两颗星的铁氢比相同，温度也能改变吸收面积。
-[练习三](tutorials/synthetic.md)用两条激发能不同的模拟铁线区分温度和丰度的影响。
+比较[两条激发能不同的模拟铁线](tutorials/synthetic.md)，就能看出温度和丰度对线强的影响有何不同。
 
 先用[激发与电离](physics/populations.md)解释哪些铁原子能吸收，再看[生长曲线](analysis/abundance.md)在哪一段接近正比。
-把练习二量到的 48.1 mÅ 带入[太阳铁线的合成表](tutorials/iron_abundance.md#先用两行数据反演)，先做一次插值，再用局部斜率检查弱线近似。
-报告结果前，核对[太阳丰度零点](parameters/elemental_abundances.md)，再把[随机不确定度与方法差异分开写](analysis/uncertainties.md#一条太阳铁线能报告到哪一位)。
+在[太阳铁线的合成表](tutorials/iron_abundance.md#先用两行数据反演)中找出夹住观测值 48.1 mÅ 的两行，先插值估算铁丰度，再用局部斜率检查弱线近似。
+报告结果前，核对[太阳丰度零点](parameters/elemental_abundances.md)，再把[随机不确定度与方法差异分开写](analysis/uncertainties.md#用一条太阳铁线测丰度该保留几位小数)。
 
 ### 测速度：从一条线到一段光谱
 
@@ -65,7 +65,7 @@
 
 ### 光谱基础
 
-起步：[看懂纵轴与波长单位](basics/first_steps.md) · [第一次画图](basics/README.md#练习一辨认太阳钠双线)
+起步：[看懂纵轴与波长单位](basics/first_steps.md) · [第一次画图](basics/README.md#怎样认出太阳光谱中的钠双线)
 
 - [恒星光谱](basics/spectrum.md) · 彩色光带、暗线和流量曲线怎样对应？
 - [光谱文件与坐标](basics/files.md) · 拿到的是星表、二维曝光还是一维光谱？
@@ -117,18 +117,18 @@
 
 | 练习 | 怎么做？ | 怎么核对？ |
 | --- | --- | --- |
-| [辨认太阳钠双线](basics/README.md#练习一辨认太阳钠双线) | 从 HARPS 太阳光谱中选出 `waveobs` 和 `flux` 两列，画局部光谱 | 在图上标明坐标、单位和双线位置。谱线过于密集时，缩小横轴范围 |
-| [量一条吸收线](tutorials/README.md#练习二量一条吸收线) | 先算五点模拟线，再缩窄窗口，最后换一条太阳铁线 | 列表记录窗口、连续谱和等值宽度。40 mÅ 只对应完整的模拟线 |
+| [怎样认出太阳光谱中的钠双线？](basics/README.md#怎样认出太阳光谱中的钠双线) | 从 HARPS 太阳光谱中选出 `waveobs` 和 `flux` 两列，画局部光谱 | 在图上标明坐标、单位和双线位置。谱线挤在一起时，缩小横轴范围 |
+| [怎样测量吸收线的等值宽度？](tutorials/README.md#怎样测量吸收线的等值宽度) | 先用五个模拟点算面积，再缩窄窗口，最后换一条太阳铁线 | 记下积分窗口、连续谱取值和等值宽度。40 mÅ 只对应完整的模拟线 |
 | [哪颗星的铁丰度更高？](tutorials/synthetic.md) | 比较两条模拟铁线，分别改变铁丰度和激发温度 | 比较两幅图中三条模拟谱的线深排序 |
 
 前两项练习共用一份太阳光谱：先认钠双线，再量 Fe I 615.1618 nm 附近的吸收面积。
-做第三项练习前，可以先用[弱线近似](analysis/abundance.md)预测铁丰度翻倍时等值宽度会怎样变化。
+比较模拟铁线前，可以先用[弱线近似](analysis/abundance.md)预测铁丰度翻倍时等值宽度会怎样变化。
 
 #### 从观测到报告
 
-- [量织女星的 Hα](tutorials/archive_to_measurement.md) · 用图形工具或 Python 检查谱级、掩膜与波长校正，比较两个谱级在同一窗口内的吸收面积。
-- [反演太阳铁丰度](tutorials/iron_abundance.md) · 插值、重新合成、看残差，再[报告不确定度](analysis/uncertainties.md#一条太阳铁线能报告到哪一位)。
-- [独立小课题](tutorials/README.md#独立小课题) · 选一个能独立核对的目标。
+- [织女星的 Hα 落在两个谱级上，该量哪一个？](tutorials/archive_to_measurement.md) 用图形工具或 Python 检查掩膜与波长校正，再选定同一个窗口，分别积分。
+- [太阳铁线的等值宽度是 48.1 mÅ，铁丰度是多少？](tutorials/iron_abundance.md) 先插值估算丰度，再重新合成光谱、检查残差，最后[报告不确定度](analysis/uncertainties.md#用一条太阳铁线测丰度该保留几位小数)。
+- [量太阳铁线，积分窗口取多宽才够？](tutorials/README.md#独立小课题) 自己定一个容许差，用四份观测逐一检验。
 
 #### 对照实验
 
