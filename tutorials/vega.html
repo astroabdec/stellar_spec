@@ -1,0 +1,275 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:">
+<title>织女星的两段 Hα · 恒星光谱分析迷你百科</title>
+<style>
+:root{--ink:#162e3f;--muted:#486072;--a:#00747d;--b:#a9530e;--line:#d2dee2;--surface:#fff;--pale:#edf6f5}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:#f4f7f8;font:16px/1.65 system-ui,"Microsoft YaHei",sans-serif}
+main{max-width:1030px;margin:0 auto;padding:32px 24px 48px}
+header{display:flex;justify-content:space-between;align-items:center;gap:10px;border-bottom:1px solid var(--line);padding-bottom:12px;color:var(--muted);font-size:14px}
+strong,th,h1,h2{font-weight:650}header strong{color:var(--a);letter-spacing:.05em}
+h1{font-size:clamp(25px,4vw,37px);letter-spacing:-.04em;line-height:1.28;margin:24px 0 8px}h2{font-size:19px;margin:0 0 6px}
+p{margin:6px 0 14px}a{color:var(--a);text-underline-offset:3px}code,.num,td,output{font-variant-numeric:tabular-nums}
+small,footer,.hint{color:var(--muted);font-size:14px}
+section{background:var(--surface);border:1px solid var(--line);border-radius:12px;margin:18px 0;padding:22px}
+.controls,.tools,.file{display:flex;align-items:center;flex-wrap:wrap;gap:12px}.tools{justify-content:space-between;margin-bottom:14px}
+.file{padding:14px 0;gap:16px}button,input,select{font:inherit;color:inherit}button,select,input::file-selector-button{background:white;padding:7px 13px;border:1px solid #9fb4bd;border-radius:6px;font-size:15px;cursor:pointer}
+button:hover,select:hover{background:var(--pale)}:focus-visible{outline:3px solid #057482;outline-offset:3px}
+input[type=file]{font-size:14px;max-width:100%;width:285px}
+input::file-selector-button{color:white;background:var(--a);border:1px solid var(--a);margin-right:12px}
+#status{padding:10px 14px;border-left:4px solid var(--a);background:var(--pale);font-size:15px;overflow-wrap:anywhere}
+#status.error{border-color:#b03045;background:#ffeff1;color:#7d1430}
+#drop.hit{outline:3px dashed var(--a)}
+ol{padding-left:1.4em}li{padding:4px 0}
+#plot{width:100%;height:auto;display:block}svg text{font-family:system-ui,sans-serif;font-size:14px;fill:var(--muted)}
+.table{overflow:auto;margin:10px 0}table{border-collapse:collapse;width:100%;white-space:nowrap;font-size:15px}
+th,td{padding:10px;border-bottom:1px solid var(--line);text-align:right}th{font-size:14px;color:var(--muted)}
+td:first-child,th:first-child{text-align:left;font-weight:650}.teal{color:var(--a)}.orange{color:var(--b)}
+#delta{display:block;font-size:18px;font-weight:600;margin-top:8px}
+details{border-top:1px solid var(--line);margin-top:14px;padding-top:12px}summary{cursor:pointer;color:var(--a);font-weight:600}details p{margin:12px 0}
+footer{padding-top:10px}label{display:flex;align-items:center;gap:8px;font-size:14px}input[type=checkbox]{width:18px;height:18px;accent-color:var(--a)}
+@media(max-width:650px){main{padding:18px 12px}section{padding:14px}header{font-size:12px}.file{gap:8px}label{flex-wrap:wrap}th,td{padding:7px}table,tbody{display:block}thead{position:absolute;clip:rect(0 0 0 0)}tr{display:grid;grid-template-columns:1fr 1fr;gap:4px;margin:10px 0}td:first-child{grid-column:1/-1}td,td:first-child{text-align:left}td::before{content:attr(data-name);color:var(--muted);font-size:12px;display:block}td:first-child::before{display:inline;margin-right:8px}td:last-child{background:var(--pale);font-weight:650}}
+</style>
+<main>
+<header><strong>恒星光谱分析迷你百科</strong><span>CFHT · ESPaDOnS　/　09BC15</span></header>
+<h1>同一次曝光，为什么有两段 Hα？</h1>
+<p>找出织女星光谱里重叠的谱级，分别量一次线心附近的吸收面积。</p>
+<section id="drop">
+<h2>读入强度谱</h2>
+<div class="file">
+<a href="https://ws.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/data/pub/CFHT/1116778i.fits" download="1116778i.fits">从 CADC 下载 1116778i.fits</a>
+<input id="pick" type="file" accept=".fits" aria-label="选取织女星强度谱">
+</div>
+<div id="status" role="status" aria-live="polite">选择或拖入约 10 MB 的 FITS 文件。计算只在浏览器本地进行。</div>
+<div id="intro">
+<ol>
+<li>文件中每三行一组。先取第 1–3 行，查看归一化强度和误差。</li>
+<li>波长往回跳时，新的谱级开始了。分开测量两段光谱。</li>
+<li>把窗口从 0.3 nm 放宽到 0.5 nm。两次新增的面积相同吗？</li>
+</ol>
+</div>
+</section>
+<section hidden id="lab">
+<div class="tools">
+<div class="controls">
+<label>波长组<select id="group"><option value="0">1–3 行 · 已自动校正</option><option value="6">7–9 行 · 未自动校正</option></select></label>
+<label>窗口 / nm<select id="band"><option value="0">656.100 – 656.400</option><option value="1">656.000 – 656.500</option><option value="2">655.800 – 656.700</option></select></label>
+</div>
+<button id="reset" type="button">恢复初始值</button>
+</div>
+<div class="tools">
+<label>显示<select id="visible"><option value="AB">A、B 叠加</option><option>A</option><option>B</option></select></label>
+<label><input type="checkbox" id="zoom">放大最低点附近</label>
+<label><input type="checkbox" id="bad">模拟遮掉 A 的最低点</label>
+</div>
+<svg id="plot" role="img" aria-label="织女星 Hα 的两个谱级及积分范围"></svg>
+<p class="hint" id="caption"></p>
+<div class="table">
+<table>
+<thead><tr><th>谱段</th><th>有效 / 总点数</th><th>最低点 / nm</th><th>强度</th><th>窗内点数</th><th>面积 / pm</th></tr></thead>
+<tbody id="results"></tbody>
+</table>
+</div>
+<output id="delta" aria-live="polite"></output>
+<p class="hint">点数按 655–657 nm 统计。窗内点数只计严格在两端之间的原采样点。先用原值求差，再分别舍入。1 pm = 10 mÅ。</p>
+<details><summary>核对数组、端点和第一个梯形</summary><div id="audit" class="num"></div></details>
+<details><summary>管线做了什么校正？</summary><p id="history"></p>
+<p>每组强度只配本组波长。关闭自动波长校正仍需读日心修正记录。这里直接使用文件坐标，不重复施加速度修正，也不推算绝对视向速度。</p></details>
+</section>
+<footer>本页仅读取观测 1116778 的 Upena 1.0 强度产品。两段来自同一次曝光，差值只用于检查一致性。Hα 线翼延伸到窗口之外。<br>
+数据来自 <a href="https://www.cadc-ccda.hia-iha.nrc-cnrc.gc.ca/en/cfht/">CADC / CFHT</a>，不上传、不保存所选文件。</footer>
+</main>
+<script>
+"use strict";
+const $=id=>document.getElementById(id);
+const windows=[[656.1,656.4],[656.0,656.5],[655.8,656.7]];
+const colors={A:"#00747d", B:"#a9530e"};
+let spectrum=null, selection=0;
+
+// This reader deliberately handles only the named, big-endian primary image.
+function parseFITS(buffer){
+  const v=new DataView(buffer), decoder=new TextDecoder("ascii");
+  const keys=Object.create(null), notes=[];
+  let offset=0;
+  for(let at=0;at+80<=Math.min(2880*30,v.byteLength);at+=80){
+    const line=decoder.decode(new Uint8Array(buffer,at,80)), k=line.slice(0,8).trim();
+    if(k==="END"){offset=Math.ceil((at+80)/2880)*2880;break}
+    if(k==="COMMENT")notes.push(line.slice(8).trim());
+    if(line[8]==="=")keys[k]=line.slice(10).split("/")[0].trim().replace(/^'|'$/g,"").trim();
+  }
+  const n=Number(keys.NAXIS1);
+  if(!offset||keys.SIMPLE!=="T"||keys.BITPIX!=="-32"||keys.NAXIS!=="2"||n!==213578||
+     keys.NAXIS2!=="12"||keys.OBSID!=="1116778"||keys.FILENAME!=="1116778i"||
+     keys.REDUCTIO!=="Intensity"||keys.INSTRUME!=="ESPaDOnS"||
+     Number(keys.BSCALE??1)!==1||Number(keys.BZERO??0)!==0||
+     !notes.includes("Upena version 1.0")||offset+12*n*4>v.byteLength)
+     throw Error("文件头、版本或长度不符。请选用档案中未经改写的 1116778i.fits。");
+  for(let i=0;i<12;i++){
+    if(keys["COL"+(i+1)]!==["Wavelength","Intensity","ErrorBar"][i%3])
+      throw Error("列定义不匹配，已停止读取。");
+  }
+  const value=(r,i)=>v.getFloat32(offset+4*(r*n+i),false);
+  const groups={};
+  for(const row of [0,6]){
+    let prev=-Infinity, start=0;
+    const runs=[];
+    function finish(end){
+      if(start>=end||value(row,start)>655||value(row,end-1)<657)return;
+      const pts=[];
+      for(let i=start;i<end;i++){
+        const x=value(row,i);
+        if(x<655||x>657)continue;
+        const f=value(row+1,i),e=value(row+2,i);
+        pts.push({i:i+1,x,f,e,ok:Number.isFinite(f)&&Number.isFinite(e)&&e>0});
+      }
+      if(pts.length>2)runs.push(pts);
+    }
+    for(let i=0;i<n;i++){
+      const x=value(row,i);
+      if(!Number.isFinite(x))throw Error("波长含有无效值，请核查原文件。");
+      if(x<=prev){finish(i);start=i}
+      prev=x;
+    }
+    finish(n);
+    if(runs.length!==2)throw Error("未找到两段完整的重叠谱级。");
+    groups[row]=runs;
+  }
+  return {groups,keys,notes,same:[0,3,6,9].map(r=>value(r,126705))};
+}
+function analyse(input,label,L,R,mask){
+  const pts=input.map(p=>({...p}));
+  const minOf=list=>list.reduce((a,p)=>p.ok&&(!a||p.f<a.f)?p:a,null);
+  const lowest=minOf(pts);
+  if(!lowest)throw Error("没有可用的强度点。");
+  if(mask&&label==="A")lowest.ok=false;
+  const low=minOf(pts);
+  const inner=pts.filter(p=>p.x>L&&p.x<R);
+  const a=pts.findLastIndex(p=>p.x<=L),b=pts.findIndex(p=>p.x>=R);
+  const gaps=pts.slice(1).map((p,i)=>p.x-pts[i].x).sort((u,v)=>u-v);
+  const med=(gaps[Math.floor(gaps.length/2)]+gaps[Math.ceil(gaps.length/2)-1])/2;
+  const out={label,pts,low,inside:inner.length,good:pts.filter(p=>p.ok).length,area:null};
+  if(a<0||b<0||!low||pts.slice(a,b+1).some((p,i)=>!p.ok||(i&&p.x-pts[a+i-1].x>2*med)))return out;
+  const edge=(x,p,q)=>({x,f:p.f+(x-p.x)*(q.f-p.f)/(q.x-p.x)});
+  const samples=[edge(L,pts[a],pts[a+1]),...inner,edge(R,pts[b-1],pts[b])];
+  const parts=samples.slice(1).map((p,i)=>1000*(p.x-samples[i].x)*(1-(p.f+samples[i].f)/2));
+  return {...out,area:parts.reduce((s,d)=>s+d,0),samples,parts};
+}
+function draw(list,L,R){
+  const svg=$("plot"), z=$("zoom").checked;
+  const width=Math.max(280,svg.clientWidth),height=width>600?310:275;
+  const left=44,top=36,bottom=height-48,right=width-18;
+  const [lo,hi,m,M]=z?[656.21,656.29,.18,.305]:[655,657,.12,1.04];
+  const X=x=>left+(x-lo)/(hi-lo)*(right-left),Y=y=>bottom-(y-m)/(M-m)*(bottom-top);
+  svg.setAttribute("viewBox","0 0 "+width+" "+height);
+  let s='<defs><clipPath id="clip"><rect x="'+left+'" y="'+top+'" width="'+(right-left)+'" height="'+(bottom-top)+'"/></clipPath></defs>';
+  const text=(x,y,str,anchor="middle",color="")=>'<text x="'+x+'" y="'+y+'" text-anchor="'+anchor+'" style="fill:'+color+'">'+str+'</text>';
+  const line=(x1,y1,x2,y2,color,style="")=>'<line x1="'+x1+'" y1="'+y1+'" x2="'+x2+'" y2="'+y2+'" stroke="'+color+'" '+style+'/>';
+  s+=text(0,18,"归一化强度","start");
+  for(const y of (z?[.18,.21,.24,.27,.30]:[.2,.4,.6,.8,1])){
+    s+=line(left,Y(y),right,Y(y),y===1?"#7e97a5":"#e0e7eb");
+    s+=text(left-8,Y(y)+5,y.toFixed(z?2:1),"end");
+  }
+  const steps=width>650?8:(width<420&&z?2:4);
+  for(let i=0;i<=steps;i++){
+    const a=lo+(hi-lo)*i/steps;
+    s+=text(X(a),bottom+20,a.toFixed(z?2:steps===8?2:1),i===steps?"end":i===0?"start":"middle");
+  }
+  s+=text((left+right)/2,height-3,"波长 / nm");
+  let id=0;
+  for(const o of list){
+    const x=right-110+id++*60,c=colors[o.label];
+    s+=line(x,13,x+25,13,c,'stroke-width="2.4" '+(o.label==="B"?'stroke-dasharray="5 2"':""));
+    s+=text(x+38,18,o.label,"middle",c);
+  }
+  s+='<g clip-path="url(#clip)">';
+  if(!z){
+    const first=list.find(o=>o.area!==null);
+    if(first){
+      const coords=first.samples.map(p=>X(p.x)+","+Y(p.f)).join(" ");
+      s+='<polygon fill="'+colors[first.label]+'" opacity=".13" points="'+X(L)+','+Y(1)+' '+coords+' '+X(R)+','+Y(1)+'"/>';
+    }
+    for(const x of [L,R])s+=line(X(x),top,X(x),bottom,"#6c8695",'stroke-dasharray="4 4"');
+  }
+  for(const o of list){
+    let d="",newPath=true;
+    for(const p of o.pts){
+      if(!p.ok){newPath=true;continue}
+      d+=(newPath?"M":"L")+X(p.x).toFixed(2)+" "+Y(p.f).toFixed(2);
+      newPath=false;
+      if(z&&p.x>lo&&p.x<hi){
+        s+='<circle cx="'+X(p.x)+'" cy="'+Y(p.f)+'" r="3" fill="'+colors[o.label]+'"><title>'+o.label+" · "+p.x.toFixed(5)+" nm · "+p.f.toFixed(5)+'</title></circle>';
+      }
+    }
+    s+='<path d="'+d+'" stroke="'+colors[o.label]+'" stroke-width="1.75" fill="none" '+(o.label==="B"?'stroke-dasharray="5 3"':"")+'/>';
+  }
+  svg.innerHTML=s+"</g>";
+  const fill=list.find(o=>o.area!==null);
+  $("caption").textContent=z?"放大图只改变显示范围。圆点是原采样点，虚线代表 B 段。":fill?"竖虚线标出边界，阴影为 "+fill.label+" 段计入的面积。两段分别积分。":"存在缺口，不画积分面积。";
+}
+function render(){
+  const row=Number($("group").value), [L,R]=windows[Number($("band").value)];
+  const list=spectrum.groups[row].map((pts,i)=>analyse(pts,"AB"[i],L,R,$("bad").checked));
+  draw(list.filter(o=>$("visible").value.includes(o.label)),L,R);
+  $("results").replaceChildren();
+  $("audit").replaceChildren();
+  for(const o of list){
+    const tr=$("results").insertRow();
+    const cols=[o.label,o.good+" / "+o.pts.length,o.low?o.low.x.toFixed(5):"—",o.low?o.low.f.toFixed(5):"—",o.inside,o.area===null?"暂停":o.area.toFixed(3)];
+    cols.forEach((value,k)=>{const cell=tr.insertCell(); cell.textContent=value; cell.dataset.name=document.querySelectorAll("thead th")[k].textContent});
+    tr.cells[0].className=o.label==="A"?"teal":"orange";
+    const p=document.createElement("p");
+    p.textContent=o.label+" 段从样本 "+o.pts[0].i+" 到 "+o.pts.at(-1).i+"（从 1 起算）。"+
+      (o.area===null?"请检查缺口和掩膜。":"最低点序号 "+o.low.i+"，误差列 "+o.low.e.toFixed(7)+"。端点强度 "+o.samples[0].f.toFixed(6)+" 和 "+o.samples.at(-1).f.toFixed(6)+"。共 "+o.parts.length+" 个梯形，第一块 "+o.parts[0].toFixed(6)+" pm。");
+    $("audit").append(p);
+  }
+  $("delta").textContent=list.some(o=>o.area===null)?"掩膜或采样缺口阻断了积分，保留可用谱段，暂停求差。":
+    "A 减 B　"+(list[0].area-list[1].area).toFixed(3)+" pm";
+}
+function reset(){
+  for(const id of ["group","band","visible"])$(id).selectedIndex=0;
+  $("bad").checked=$("zoom").checked=false;
+  if(spectrum)render();
+}
+async function loadFile(file){
+  if(!file)return;
+  const current=++selection;
+  $("lab").hidden=true;
+  $("intro").hidden=false;
+  spectrum=null;
+  $("status").className="";
+  $("status").textContent="正在检查文件头和波长……";
+  try{
+    if(file.size>15000000)throw Error("文件过大，请选取原始下载的强度产品。");
+    const bytes=await file.arrayBuffer();
+    if(current!==selection)return;
+    spectrum=parseFITS(bytes);
+    const h=spectrum.keys;
+    $("status").textContent=h.OBJECT+"　·　"+h["DATE-OBS"]+"　·　"+Number(h.EXPTIME)+" s　·　"+h.NAXIS2+" 行 × "+h.NAXIS1+" 点";
+    $("history").textContent="第 126706 列的四组波长（nm）依次为 "+spectrum.same.map(v=>v.toFixed(5)).join("、")+"。"+
+       spectrum.notes.filter(t=>/velocity of observer|correction from telluric/i.test(t)).join("　");
+    $("lab").hidden=false;
+    $("intro").hidden=true;
+    reset();
+  }catch(error){
+    if(current!==selection)return;
+    spectrum=null;
+    $("lab").hidden=true;
+    $("intro").hidden=false;
+    $("status").className="error";
+    $("status").textContent="读取失败。"+error.message;
+  }
+}
+$("pick").onchange=e=>loadFile(e.target.files[0]);
+$("drop").ondragover=e=>{e.preventDefault();$("drop").classList.add("hit")};
+$("drop").ondragleave=()=>$("drop").classList.remove("hit");
+$("drop").ondrop=e=>{
+  e.preventDefault();$("drop").classList.remove("hit");$("pick").value="";
+  loadFile(e.dataTransfer.files[0]);
+};
+for(const id of ["group","band","visible","bad","zoom"])$(id).onchange=render;
+$("reset").onclick=reset;
+window.addEventListener("resize",()=>{if(spectrum)render()});
+</script>
+</html>

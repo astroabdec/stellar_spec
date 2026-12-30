@@ -149,6 +149,7 @@ $\displaystyle =\int d(u)\ \mathrm du .$
 
 > **参考：** [Gray, *The Observation and Analysis of Stellar Photospheres*](https://doi.org/10.1017/9781009082136)
 
+已知半径和周期时，可以[检查两个相同的投影速度对应哪些自转](../parameters/rotation.md#两种自转速度同一个投影)。
 如果仪器和速度场都能解释线宽，线强却一直对不上，还可以检查[能级布居是否偏离 LTE](lte.md)。
 
 参见：[分辨本领、采样与信噪比](../basics/resolution.md) · 栏目：[谱线物理](README.md) · [首页](../README.md)

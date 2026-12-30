@@ -95,6 +95,11 @@
 
 ## 模型大气、光谱合成与拟合
 
+- [太阳单线反演](tutorials/iron_abundance.md)使用的 [Castelli 太阳模型](https://wwwuser.oats.inaf.it/fiorella.castelli/sun.html)与 [ATLAS9 大气网格](https://wwwuser.oats.inaf.it/fiorella.castelli/grids.html)。
+  组成取自 Grevesse & Sauval (1998). [*Standard Solar Composition*](https://doi.org/10.1023/A:1005161325181). Space Science Reviews, 85, 161–174.
+- Gray 的 [SPECTRUM 软件记录](https://ascl.net/9910.002)与 [iSpec v2023.08.04 发布包](https://github.com/marblestation/iSpec/releases/tag/v2023.08.04)。
+  [本次程序与输入](scripts/solar_iron/README.md)采用其中的 SPECTRUM 2.77 和 GESv6 原子线表。
+
 - [模型光谱与参考图集](resources/spectral_atlases.md)：Mészáros et al. (2024). [*The updated BOSZ synthetic stellar spectral library*](https://doi.org/10.1051/0004-6361/202449306). A&A, 688, A197.
 - 用 FASMA 2.0 测量恒星参数和化学丰度：Tsantaki et al. (2020). [*FASMA 2.0: A Python package for stellar parameters and chemical abundances*](https://doi.org/10.21105/joss.02048). JOSS, 5, 2048.
 

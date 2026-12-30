@@ -106,6 +106,7 @@ $\displaystyle z_{\mathrm{corr}}=z+z_B+zz_B.$
 若结果随波长系统漂移，先查波长标度和定标。
 如果所有线一齐偏移，再查参考系、速度符号和修正是否重复。
 每次转换都保留原始波长列。
+核对完标度，试着[把五点模板平移一格](ccf.md#五个采样点的互相关)，检查红移的符号。
 
 > **参考：** [Blanco-Cuaresma et al. (2014a)](https://doi.org/10.1051/0004-6361/201323153)，*The Gaia FGK benchmark stars: High resolution spectral library* · [原子光谱数据库（NIST Atomic Spectra Database，NIST ASD）](https://www.nist.gov/pml/atomic-spectra-database)
 

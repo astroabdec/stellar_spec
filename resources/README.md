@@ -20,6 +20,7 @@
 第一次下载？
 跟着[太阳钠双线练习](../basics/README.md#练习一辨认太阳钠双线)画一条观测光谱。
 同页的波段表列出了从 X 射线到厘米波的常用仪器与数据入口。
+手里已有织女星的 `1116778i.fits`？用[图形工具或笔记本](../tutorials/archive_to_measurement.md)分别量两个谱级。
 想对照模型，直接下载[同一波段的一对太阳光谱](benchmarks.md)。
 
 - **观测档案**（observational archives）：[从 CADC 和 IRSA 下载光谱](archives.md)，核对观测编号、波长数组和质量标记。

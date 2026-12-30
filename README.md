@@ -35,6 +35,8 @@
 | 更深就意味着铁更多吗？ | [比较两条模拟铁线](tutorials/synthetic.md)，用[激发温度与能级布居](physics/populations.md)解释排序 | 一项判断和一条能区分两种解释的证据 |
 | 换一份数据还成立吗？ | [对照三份光谱](tutorials/observed_synthetic.md)，再[自己设计一次测量](tutorials/project.md) | 一张残差图和一份可复算的小报告 |
 
+量过太阳铁线，可以[从 48.1 mÅ 反演铁丰度](tutorials/iron_abundance.md)；想自己从档案选数据，可以[量织女星的 Hα](tutorials/archive_to_measurement.md)。
+
 - **想测恒星运动？**
   从第一步转到[用波长位移测速度](OUTLINE.md#测速度从一条线到一段光谱)。
 - **想判断线宽来自仪器还是自转？**

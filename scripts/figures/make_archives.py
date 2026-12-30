@@ -41,6 +41,42 @@ for ax, row, title, ylabel, color in [
     style_axis(ax)
 save(fig, "archive_vega.png")
 
+# Compare only the two ascending runs. A and B share the exposure.
+wave, intensity, error = data[:3].astype(np.float64)
+splits = np.flatnonzero(np.diff(wave) <= 0) + 1
+orders = []
+for group in np.split(np.arange(len(wave)), splits):
+    if wave[group[0]] <= 655 and wave[group[-1]] >= 657:
+        orders.append(group[(wave[group] >= 655) & (wave[group] <= 657)])
+if len(orders) != 2:
+    raise ValueError("Expected two overlapping orders in CFHT 1116778i")
+
+fig, (full, detail) = plt.subplots(1, 2, figsize=(10.4, 4.6), layout="constrained",
+                                   gridspec_kw={"width_ratios": [1.2, 1]})
+for tag, group, color in zip("AB", orders, (BLUE, GOLD)):
+    x, f, e = wave[group], intensity[group], error[group]
+    if not (np.isfinite(f + e).all() and (e > 0).all()):
+        raise ValueError("Recheck the flags before plotting")
+    full.plot(x, f, lw=1.3, color=color, ls="-" if tag == "A" else "--")
+    detail.plot(x, f, ".-", color=color, ms=6, lw=1, label=f"{tag}  ({len(x)} pts)")
+    if tag == "A":
+        inner = x[(x > 656.1) & (x < 656.4)]
+        t = np.r_[656.1, inner, 656.4]
+        full.fill_between(t, np.interp(t, x, f), 1, color=BLUE, alpha=.16)
+full.set(xlim=(655, 657), ylim=(.12, 1.05), ylabel="Normalized intensity")
+full.set_xticks([655, 655.5, 656, 656.5, 657])
+full.axhline(1, color=INK, lw=.9, ls=":")
+detail.set(xlim=(656.212, 656.288), ylim=(.182, .29))
+detail.set_xticks([656.22, 656.25, 656.28])
+detail.legend(loc="upper center", fontsize=10)
+for ax, title in [(full, "Vega  ·  656.1–656.4 nm"), (detail, "Hα  ·  original samples")]:
+    panel_title(ax, title)
+    ax.ticklabel_format(axis="x", useOffset=False)
+    ax.set_xlabel("Wavelength [nm]")
+    style_axis(ax)
+save(fig, "archive_vega_orders.png")
+plt.close(fig)
+
 irs = cached("https://irsa.ipac.caltech.edu/data/SPITZER/Enhanced/IRS/spectra/"
              "IRSX001800/r7459328/enhanced/SPITZER_S5_7459328_01_merge.tbl")
 order, wave, flux, error, flag = np.loadtxt(irs, comments=["\\", "|"], unpack=True)

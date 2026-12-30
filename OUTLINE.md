@@ -31,22 +31,26 @@
 [练习三](tutorials/synthetic.md)用两条激发能不同的模拟铁线区分温度和丰度的影响。
 
 先用[激发与电离](physics/populations.md)解释哪些铁原子能吸收，再看[生长曲线](analysis/abundance.md)在哪一段接近正比。
-报告结果前，要核对[太阳丰度零点](parameters/elemental_abundances.md)和[不确定度](analysis/uncertainties.md)。
+把练习二量到的 48.1 mÅ 带入[太阳铁线的合成表](tutorials/iron_abundance.md#先用两行数据反演)，先做一次插值，再用局部斜率检查弱线近似。
+报告结果前，核对[太阳丰度零点](parameters/elemental_abundances.md)，再把[随机不确定度与方法差异分开写](analysis/uncertainties.md#一条太阳铁线能报告到哪一位)。
 
 ### 测速度：从一条线到一段光谱
 
 从两条线各偏红 0.05 nm 的[视向速度算例](parameters/radial_velocity.md)出发，先算速度，再核对[波长标度和参考系](analysis/frames.md)。
 接着[把模板平移一格](analysis/ccf.md#五个采样点的互相关)，检查相关峰的位置和速度正负号。
-最后解释为什么[线翼上的像素](analysis/velocity_precision.md)有时比最暗的一点更有用。
+用[对数波长步长](analysis/ccf.md#一格是多少速度)把一格换成速度。
+最后用[两个线翼像素](analysis/velocity_precision.md)算一次速度不确定度，并注明速度相对于谁。
 
 ### 测自转：先查仪器，再看恒星
 
 用[原分辨率和低分辨率的太阳谱](basics/resolution.md)解释仪器怎样改变线宽，再看[热运动、碰撞和湍流](physics/broadening.md)。
 如果两颗星的线宽相同，能断定它们自转一样快吗？
 用[投影速度的两个例子](parameters/rotation.md)回答。
-进阶时再比较[互相关和展宽函数](analysis/broadening_function.md)。
+再用同页的半径和周期检查测量是否可能，最后用[模板的自相关](analysis/broadening_function.md#峰里还带着模板的形状)解释为什么不能直接把峰宽当作自转速度。
 
 ### 自己提出问题
+
+如果想自己找数据，先[在 CADC 定位织女星的观测](resources/archives.md#在-cadc-找织女星)，再[用两个重叠谱级量 Hα](tutorials/archive_to_measurement.md)。
 
 先用[三份太阳光谱和归一化对照](tutorials/README.md#对照实验)检查观测、合成和连续谱差异，再选一个可测量的量，提前写下判断标准。
 [四份太阳光谱的小课题](tutorials/project.md)给出从选样到报告的完整示例。
@@ -120,6 +124,12 @@
 前两项练习共用一份太阳光谱：先认钠双线，再量 Fe I 615.1618 nm 附近的吸收面积。
 做第三项练习前，可以先用[弱线近似](analysis/abundance.md)预测铁丰度翻倍时等值宽度会怎样变化。
 
+#### 从观测到报告
+
+- [量织女星的 Hα](tutorials/archive_to_measurement.md) · 用图形工具或 Python 检查谱级、掩膜与波长校正，比较两个谱级在同一窗口内的吸收面积。
+- [反演太阳铁丰度](tutorials/iron_abundance.md) · 插值、重新合成、看残差，再[报告不确定度](analysis/uncertainties.md#一条太阳铁线能报告到哪一位)。
+- [独立小课题](tutorials/README.md#独立小课题) · 选一个能独立核对的目标。
+
 #### 对照实验
 
 - [三份太阳光谱](tutorials/observed_synthetic.md) → [改变归一化方法](tutorials/normalization.md) → [检查展宽和积分窗口](physics/broadening.md#窗口太窄会漏掉多少吸收)。
@@ -128,6 +138,10 @@
   按实验方案自行合成并记录结果。
 
 ## 进阶专题
+
+每篇开头都有一道小题。
+只想读图或手算时，做完它就可以回到原路线。
+要复现算法或估计精度时，再按提示补读推导。
 
 <div align="center">
 

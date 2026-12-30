@@ -124,4 +124,8 @@ $\displaystyle f_\lambda=\exp(-\tau_\lambda).$
 > 本页波长、光深和温度均为教学设定。
 > 真实太阳铁线的选择见 [Scott et al. (2015)](https://doi.org/10.1051/0004-6361/201424110)。
 
+回到练习二的太阳铁线。
+固定太阳大气模型，只改变铁氢比，吸收面积会跟着成比例变化吗？
+用[合成谱的生长曲线](iron_abundance.md#铁氢比多一成面积也多一成吗)检验弱线近似。
+
 [下一步：比较三份太阳光谱](observed_synthetic.md) · [动手练习](README.md#入门练习) · [首页](../README.md)

@@ -22,7 +22,7 @@ The synthetic Fe I exercise reads `tutorials/iron_demo.csv` directly.
 
 | Script | Output | Notes |
 | --- | --- | --- |
-| `make_archives.py` | `archive_vega.png`, `archive_irs.png` | First overlapping Hα order in CFHT 1116778i and quality flags in Spitzer AOR 7459328 |
+| `make_archives.py` | `archive_vega.png`, `archive_vega_orders.png`, `archive_irs.png` | Overlapping Hα orders in CFHT 1116778i and quality flags in Spitzer AOR 7459328 |
 | `make_profile_comparison.py` | `profile_comparison.png` | Fe I profiles and residuals; prints minimum, FWHM and EW for three sources (NumPy ≥ 2.0) |
 | `make_afs_classic.py` | `afs_classic_profiles.png` | pyAFS classic continuum and Na I / Fe I line profiles |
 | `make_na_doublet.py` | `na_doublet.png` | sodium D doublet, 588.7–589.9 nm |
@@ -30,6 +30,7 @@ The synthetic Fe I exercise reads `tutorials/iron_demo.csv` directly.
 | `make_resolution_fe_line.py` | `resolution_fe_line.png` | Rmax vs R = 42,000 Fe I 615.162 nm |
 | `make_two_window_normalization.py` | `two_window_normalization.png` | two-window continuum and EW |
 | `make_ew_windows.py` | `ew_windows.png` | EW vs integration window |
+| `make_solar_iron.py` | `solar_iron.png` | Local curve of growth and profile residuals. Uses the [SPECTRUM results](../solar_iron/README.md) and HARPS 1. |
 | `make_synthetic_fe_lines.py` | `synthetic_fe_lines.png` | A/B/C synthetic Fe I lines |
 | `make_residual_patterns.py` | `residual_patterns.png` | five residual patterns, including additive background and continuum errors |
 | `make_excitation_balance.py` | `excitation_balance.png` | synthetic excitation-balance schematic |

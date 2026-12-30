@@ -93,6 +93,10 @@
 图中沿用文件里的波长值。
 文件头没有注明用的是空气波长还是真空波长，测速度前还需查仪器和管线文档，核对[波长标度与参考系](../analysis/frames.md)。
 
+刚才画图时，我们只保留了第一个谱级。
+第二个谱级也记录了同一条 Hα，采样点却更稀疏。
+用两个谱级分别量[同一段波长内的吸收面积](../tutorials/archive_to_measurement.md)，结果会相差多少？
+
 ## 在 IRSA 找一份红外光谱
 
 打开 [Spitzer/IRS 增强光谱测光产品（IRS Enhanced Spectrophotometric Products）](https://irsa.ipac.caltech.edu/data/SPITZER/Enhanced/IRS/overview.html)，选择 **Spectra** 下的 **Browseable Directories**。

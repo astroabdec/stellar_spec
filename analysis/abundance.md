@@ -138,6 +138,8 @@ $\displaystyle W_\lambda\propto\sqrt{N_l}.$
 
 </details>
 
+想检验 48.1 mÅ 附近能不能用弱线近似？用[实际合成的局部生长曲线](../tutorials/iron_abundance.md#铁氢比多一成面积也多一成吗)算一次斜率。
+
 ## 怎样比较两颗星？
 
 1. **统一观测条件。**
@@ -170,7 +172,8 @@ $\displaystyle W_\lambda\propto\sqrt{N_l}.$
 现在拿观测值 48 mÅ 来插值。
 在这个小区间里，直接按等值宽度做线性插值，观测值在两个预测值之间的相对位置是 $\frac{48-40}{50-40}=0.8$。
 于是 $A(\mathrm{Fe})\approx7.40+0.8\times0.10=7.48$。
-在 7.48 处重新合成，检查能否复现观测面积。
+这里的 7.48 来自假设的弱线数据。
+换用练习二量出的 48.1 mÅ 和实际合成谱，可以[反演太阳铁丰度并回代](../tutorials/iron_abundance.md)。
 
 比较不同波长的线时，先把等值宽度 $W_\lambda$ 和中心波长 $\lambda$ 换成相同单位。
 这里把 $\log_{10}\!\left(\frac{W_\lambda}{\lambda}\right)$ 称为**约化等值宽度**（reduced equivalent width，REW）。
